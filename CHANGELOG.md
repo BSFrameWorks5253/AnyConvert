@@ -1,16 +1,16 @@
 # Changelog
 
-What changed in each version of Filee, for the people using it. The release workflow puts the section of the
+What changed in each version of AnyConvert, for the people using it. The release workflow puts the section of the
 version it publishes under "What's Changed" in the GitHub release notes, above the list of pull requests.
 
-Add a `## <version>` section before tagging a release. Write what someone using Filee notices: what's new, where to
+Add a `## <version>` section before tagging a release. Write what someone using AnyConvert notices: what's new, where to
 find it, what it does and doesn't do.
 
 Start the section with an `<!-- update -->` block (hidden on GitHub). The app's update notice shows its level and its
-one-line summaries in the user's language (any language Filee ships: `ko`, `en`, `zh`, `pl`, `pt-BR`, …; a line per
+one-line summaries in the user's language (any language AnyConvert ships: `ko`, `en`, `zh`, `pl`, `pt-BR`, …; a line per
 change, a language may repeat; a language without lines shows the English ones):
 
-- `required`: wrong or lost results, security, Filee not starting. The card shows every time Filee starts.
+- `required`: wrong or lost results, security, AnyConvert not starting. The card shows every time AnyConvert starts.
 - `recommended`: bug fixes. The card shows once per version.
 - `optional`: new features only. No card, the sidebar button only.
 
@@ -27,7 +27,7 @@ ko: PDF 압축이 도면과 벡터 그림이 많은 PDF도 더 작게 줄여요
 ko: 셀을 넘치는 긴 글이나 이모지가 있어도 PDF의 표가 워드에서 표로 남아요
 ko: 인쇄용 PDF의 CMYK 색이 JPG와 TIFF에서 그대로 유지돼요
 ko: DPX 이미지와 Y4M, IVF, NUT 동영상을 열고 저장하고, OpenRaster 그림(.ora)을 열 수 있어요
-ko: 리눅스 Hyprland에서 Filee를 켠 뒤 처음 여는 도넛이 화면 구석이 아니라 커서 위치에 열려요
+ko: 리눅스 Hyprland에서 AnyConvert를 켠 뒤 처음 여는 도넛이 화면 구석이 아니라 커서 위치에 열려요
 ko: STEP 모델(.step, .stp)을 STL, 3MF, 이미지 등으로 변환해요 (윈도우나 리눅스에서 Mayo 설치 필요)
 ko: Excalidraw 그림(.excalidraw)을 SVG, PDF와 이미지로 변환할 수 있어요
 ko: 사진 프리셋에 로고 워터마크를 넣을 수 있어요. 사진이 밝은지 어두운지 보고 로고를 흰색이나 검은색으로 맞춰요
@@ -43,7 +43,7 @@ en: Compress PDF makes PDFs full of vector drawings smaller
 en: Tables in a PDF stay tables in Word when a cell holds emoji or text too long for it
 en: CMYK colours of print PDFs stay as they are in JPG and TIFF
 en: Opens and saves DPX pictures and Y4M, IVF and NUT videos, and opens OpenRaster art (.ora)
-en: On Linux with Hyprland, the first donut after Filee starts opens at the cursor, not in the corner of the screen
+en: On Linux with Hyprland, the first donut after AnyConvert starts opens at the cursor, not in the corner of the screen
 en: STEP models (.step, .stp) convert to STL, 3MF, pictures and more, with Mayo installed on Windows or Linux
 en: Excalidraw drawings (.excalidraw) convert to SVG, PDF and pictures
 en: Picture presets can put your logo on every picture, white or black to stand out where it lands
@@ -59,7 +59,7 @@ zh: “压缩 PDF”能把含大量矢量图形的 PDF 压得更小
 zh: 单元格里有表情符号或过长文字时，PDF 中的表格转换到 Word 后仍是表格
 zh: 印刷用 PDF 的 CMYK 颜色在 JPG 和 TIFF 中保持不变
 zh: 可打开和保存 DPX 图片以及 Y4M、IVF、NUT 视频，并可打开 OpenRaster 图画（.ora）
-zh: 在 Linux 的 Hyprland 上，启动 Filee 后第一次打开的圆环会出现在光标处，而不是屏幕角落
+zh: 在 Linux 的 Hyprland 上，启动 AnyConvert 后第一次打开的圆环会出现在光标处，而不是屏幕角落
 zh: STEP 模型（.step、.stp）可转换为 STL、3MF、图片等（Windows 或 Linux 上需安装 Mayo）
 zh: Excalidraw 绘图（.excalidraw）可转换为 SVG、PDF 和图片
 zh: 图片预设可以在每张图片上加上你的标志，并按所在位置的明暗自动用白色或黑色
@@ -74,7 +74,7 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
 
 - **OpenRaster layered art (`.ora`)** (by @clean99, #2057). Layered artwork saved by Krita, MyPaint or GIMP opens as
   its merged picture (`mergedimage.png`), so it converts to PNG, JPG, PDF and the other image formats as its editor
-  shows it. A file without a merged picture gives a clear error; Filee doesn't compose the layers itself.
+  shows it. A file without a merged picture gives a clear error; AnyConvert doesn't compose the layers itself.
 
 - **DPX pictures (`.dpx`)** (by @YusufMntm, #2057). Film frames of scanners and colour grading programs open and save
   like any other picture. They are in the Design & print field.
@@ -86,7 +86,7 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
   other text targets. Scripts are read as their source and never run.
 
 - **Excalidraw drawings** (`.excalidraw`, by @HarryHeYu, #2480). `.excalidraw` files convert to SVG, PDF, PNG and the
-  other vector targets. Filee draws rectangles, ellipses, diamonds, sticky notes, lines,
+  other vector targets. AnyConvert draws rectangles, ellipses, diamonds, sticky notes, lines,
   arrows, freehand strokes, text and embedded pictures in their saved order, keeping rotation, colours, opacity,
   dashes, text alignment and picture crops; clean strokes and flat fills replace the rough.js hand-drawn look. Frame
   children are clipped to their frame and take its opacity; unknown elements and missing or damaged pictures are left
@@ -114,7 +114,7 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
   Settings → Shortcuts.
 
 - **The shortcut for selected files works in other file managers** (by @YusufMntm, #2504). Turn on **Copy the
-  selection in other file managers** in Settings → Shortcuts. Where Filee knows the file manager (RustyFiles, Files,
+  selection in other file managers** in Settings → Shortcuts. Where AnyConvert knows the file manager (RustyFiles, Files,
   Total Commander and others), the shortcut then sends Ctrl + C, opens the donut with the copied files and puts your
   clipboard back. Windows only, off by default.
 
@@ -122,7 +122,7 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
   PNG, WebP or SVG logo and its place (nine spots, with the arrow keys too), size and margin (as parts of each
   picture's shorter side, so a logo looks the same on tall and wide pictures), opacity and colour. **Automatic** makes
   a white, grey or black logo white or black, whichever stands out on the part of each picture it lands on; a logo in
-  colour stays as it is, also on a black-and-white preset. Filee keeps its own copy of the logo, so the preset works
+  colour stays as it is, also on a black-and-white preset. AnyConvert keeps its own copy of the logo, so the preset works
   from the donut, watch folders and the command line. A preset shared in the gallery comes without the logo, and
   you choose your own. PDFs keep their own text watermark.
 
@@ -141,10 +141,10 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
   selected items Explorer gave, how many were files, and whether they came from the active tab, the window or the
   desktop, without paths. When the shortcut picks up fewer files than were selected, the log now shows why.
 
-- **The donut opens over Arke with a version in its name** (#2394). Arke started from its download is called `arke-0.13.2`, and Filee only
+- **The donut opens over Arke with a version in its name** (#2394). Arke started from its download is called `arke-0.13.2`, and AnyConvert only
   knew `arke`. File managers with a version in their file name now count under **File managers and desktop**.
 
-- **Conversions no longer stop until Filee is restarted**. When a program such as a virus scanner held Filee's history
+- **Conversions no longer stop until AnyConvert is restarted**. When a program such as a virus scanner held AnyConvert's history
   file, or the disk was full, just as a conversion ended, every conversion after it waited forever. They now run, and
   only that one entry is missing from the history.
 
@@ -164,11 +164,11 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
   Photoshop shows it; the pages of a multi-page TIFF are still converted one by one.
 
 - **Word text with a phonetic guide no longer disappears**. Words with small letters over them, such as Japanese kanji
-  with furigana, went missing when Filee converted a DOCX. The words are there now; the small letters over them are still
+  with furigana, went missing when AnyConvert converted a DOCX. The words are there now; the small letters over them are still
   left out.
 
 - **PDF tables with emoji or long text stay tables** (by @HarryHeYu, #1311). Text running over the edge of its cell
-  made Filee drop the whole table and write its words as paragraphs. It now stays in the cell it starts in.
+  made AnyConvert drop the whole table and write its words as paragraphs. It now stays in the cell it starts in.
 
 - **PDF forms keep their look in Word** (by @zl2237, #1311). Words whose letters have different colours keep them,
   text running across a column line goes to its own cells, a single row of fields stays on one line, a line under a
@@ -180,12 +180,12 @@ zh: 选中文件的快捷键也可用于 RustyFiles、Total Commander 等其他�
 - **CMYK colours of print PDFs stay as they are** (by @HarryHeYu, #1027). A PDF whose colours name an embedded CMYK
   profile, without an output intent, had its ink values converted on the way to CMYK JPG and TIFF.
 
-- **macOS 27.3: Filee names the right permission** (#2554). Apple moved the permission that shortcuts and dragging with
-  ⌥ Option need from **Accessibility** to **System & App Protection Override**, and Filee still sent you to the old
+- **macOS 27.3: AnyConvert names the right permission** (#2554). Apple moved the permission that shortcuts and dragging with
+  ⌥ Option need from **Accessibility** to **System & App Protection Override**, and AnyConvert still sent you to the old
   place. The texts on **Home** and **Shortcuts** now name both.
 
 - **Linux: the first donut opens at the cursor** (by @hemanthexe, #1905). On Hyprland, the
-  first donut after Filee started could open in the top left corner of the screen.
+  first donut after AnyConvert started could open in the top left corner of the screen.
 
 ## 2.8.0
 
@@ -210,7 +210,7 @@ en: Blu-ray and DVD picture subtitles go into MP4, MOV and WebM, read as text, i
 en: Export and import your app settings too: theme, shortcuts, language, engine priority and more
 en: New formats: Aseprite, SnapGene (.dna), Deluxe Paint (.lbm, .iff), DWFx, font collections (.ttc) and .tsx
 en: Pictures on a spreadsheet come along to PDF and Word, and paragraphs hidden in Word leave no stray "1." in the PDF
-en: A PDF signature drawn with Filee in Arabic or Persian is no longer saved mirrored
+en: A PDF signature drawn with AnyConvert in Arabic or Persian is no longer saved mirrored
 en: Some PDFs, such as e-invoices and encrypted ones, no longer fail to merge, split or convert to Word
 en: On a Mac, updates install in the app again, and ⌘W closes the window
 zh: 新工具“调整日期”可一次修正时钟设错的相机所拍照片的日期
@@ -258,7 +258,7 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
   zoom in on the page: Ctrl + mouse wheel or a touchpad pinch towards the pointer, Ctrl + plus / minus / 0, or the
   buttons above the page. Then scroll, or drag an empty part of the page. (#2403)
 
-- **Linux: "Convert with Filee" in Favnyr** (by @IbrahimMohamedAbouHalima). The file manager's right-click menu gets
+- **Linux: "Convert with AnyConvert" in Favnyr** (by @IbrahimMohamedAbouHalima). The file manager's right-click menu gets
   the entry, next to your own commands, which stay as they are. (#2413)
 
 - **Translate subtitles and documents into Estonian** (by @YusufMntm, #2435). **Eesti** is the last entry of the
@@ -271,9 +271,9 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
 - **Clean up PDF** (by @sharaj-shreyas, #2091). A new built-in **Clean up PDF** preset, in the library and the palette
   (on no donut), takes out what a PDF holds that isn't drawn on its pages: author, title and the rest of its document
   information, XMP, attachments, JavaScript and other actions, links, comments, form values and earlier saved
-  versions. Form fields stay, empty, and bookmarks that jump inside the document stay. Filee then reads the copy back,
+  versions. Form fields stay, empty, and bookmarks that jump inside the document stay. AnyConvert then reads the copy back,
   and if any of it is still there, nothing is written and the file says so. Cleaning breaks a digital signature, so
-  Filee asks before it cleans a signed PDF; watch folders and the command line refuse one. A PDF locked against
+  AnyConvert asks before it cleans a signed PDF; watch folders and the command line refuse one. A PDF locked against
   changes is cleaned, and the file says the copy isn't locked any more. It doesn't cover hidden layers, or text
   hidden on the page itself.
 
@@ -330,16 +330,16 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
 
 - **Encrypted PDFs made by Aspose convert to Word again** (by @cre8ive-marketing, #2470). A PDF locked with RC4 that
   opens without a password, with its objects packed in object streams, stopped with "Unable to cast object of type
-  OperatorToken". Filee now reads it from an unlocked copy of its pages.
+  OperatorToken". AnyConvert now reads it from an unlocked copy of its pages.
 
 - **No stray "1." lines in Word documents** (by @cre8ive-marketing, #2481). A numbered paragraph hidden in Word,
-  text and paragraph mark alike, came out in the PDF as its number alone. Filee now leaves it out, as Word does.
+  text and paragraph mark alike, came out in the PDF as its number alone. AnyConvert now leaves it out, as Word does.
 
 - **Calendar files and EPUBs have the right year everywhere.** With a Thai, Saudi or Iranian regional format, a
   calendar (.ics) made from a CSV or Excel table had its events in that calendar's year, such as 2569 instead of 2026,
   and an EPUB said it was changed in that year.
 
-- **PDF signatures drawn in Arabic or Persian aren't mirrored.** With Filee in one of these languages, a signature
+- **PDF signatures drawn in Arabic or Persian aren't mirrored.** With AnyConvert in one of these languages, a signature
   drawn in the **Sign PDF** window of 2.7.0 was saved the wrong way round. Please check PDFs you signed that way.
   (#2433)
 
@@ -347,8 +347,8 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
   that aren't in the file, and failed with "The given key '47 0' was not present in the dictionary". They now merge,
   split and convert like the others. (#2409)
 
-- **Mac: updates install in place again** (by @ameencaslam, #2381). The update button opened filee.sh in the browser on
-  a Mac where Filee is installed. It now downloads and installs the update itself. A portable copy still opens the
+- **Mac: updates install in place again** (by @ameencaslam, #2381). The update button opened anyconvert.sh in the browser on
+  a Mac where AnyConvert is installed. It now downloads and installs the update itself. A portable copy still opens the
   website. (#2389)
 
 - **PDF to Word: light text stays visible** (by @zl2237). White text on a dark band or page became white text on white
@@ -377,7 +377,7 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
 
 - **Raw video streams are cut on the frame chosen** (by @lightscape-jm, #2030). A Live Photo of a raw `.h264` stream
   failed, and Live Photos of raw `.m2v` and `.m4v` streams, like clips of the MPEG-1 and MPEG-2 streams the clip window
-  opens, started 4 frames early. Such a stream has no index to seek by, so Filee now reads it from its start. Raw
+  opens, started 4 frames early. Such a stream has no index to seek by, so AnyConvert now reads it from its start. Raw
   streams converted to MP4, MOV, MKV or WebM also keep each frame's own timing, so 3:2 film from a DVD and 120 fps
   H.264 keep every frame. (#2360)
 
@@ -402,7 +402,7 @@ zh: 在 Mac 上，应用内更新可再次直接安装，并可用 ⌘W 关闭�
   and notes now stay apart, the text stays upright, and Microsoft YaHei keeps its name, so Word uses that font.
 
 - **The donut's animation stops when the donut closes** (#2374). It could go on behind the hidden window; someone saw
-  Filee keep one processor core busy after a Ctrl+drag that brought no files.
+  AnyConvert keep one processor core busy after a Ctrl+drag that brought no files.
 
 - **French: the names of the built-in engines are translated** (by @Ugoyo). (#2355)
 
@@ -470,18 +470,18 @@ zh: 修复：音乐保留歌词、封面和标签，合并 PDF 保留附件，HW
 Fixes for three advisories. Please update.
 
 - **RTF files can't pull in a picture from your computer**
-  ([GHSA-q3g2-h838-2fgj](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-q3g2-h838-2fgj),
-  reported by @zachariah-mithani, thank you). Filee removes links to local pictures from an RTF file before
+  ([GHSA-q3g2-h838-2fgj](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-q3g2-h838-2fgj),
+  reported by @zachariah-mithani, thank you). AnyConvert removes links to local pictures from an RTF file before
   LibreOffice opens it; a field written in an unusual way got past that. Fields are now read the way an RTF reader
   reads them.
 - **Setup with admin rights**
-  ([GHSA-7h9x-pc2w-r3ww](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-7h9x-pc2w-r3ww),
+  ([GHSA-7h9x-pc2w-r3ww](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-7h9x-pc2w-r3ww),
   found in our own review). When Setup asks for admin rights to install for all users, it now continues from a folder
   only administrators can change, so it doesn't load a library that another program left in Downloads or in the update
   folder. Start Setup normally and let it ask, not with *Run as administrator*.
 - **PDFs built to use up memory or end a conversion**
-  ([GHSA-56ww-5426-m46r](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-56ww-5426-m46r),
-  found in our own review). Filee checks a PDF's structure before opening it and refuses one that is nested too deeply
+  ([GHSA-56ww-5426-m46r](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-56ww-5426-m46r),
+  found in our own review). AnyConvert checks a PDF's structure before opening it and refuses one that is nested too deeply
   or unpacks to far too much, with a clear message.
 
 ### New tools and features
@@ -507,13 +507,13 @@ Fixes for three advisories. Please update.
   keys and card numbers. Every box can be turned off, and you can draw your own. Metadata such as the GPS location
   always goes, and **Shrink to** fits the copy under a size you type ("200 KB") or a preset for Discord, Gmail or
   WhatsApp. It saves a copy; the original stays. Open it from the donut (add it from the palette), with **Clean with
-  Filee** in Explorer, or with a keyboard shortcut that can also clean a copied screenshot. The text is read on this
+  AnyConvert** in Explorer, or with a keyboard shortcut that can also clean a copied screenshot. The text is read on this
   computer, by Windows, macOS or Tesseract. PDFs only lose their metadata.
 
 - **Your own upscaling models** (by @cre8ive-marketing, #1869). The Upscale window and the preset editor have an **Add
   model…** button: pick an NCNN model's `.param` file (its `.bin` of the same name beside it) and say once whether it
-  upscales 2×, 3× or 4×. The model is copied into Filee's engines folder and listed after the built-in ones, under its
-  file name. Filee records its checksum and checks it before each run, so a file changed afterwards is refused; add it
+  upscales 2×, 3× or 4×. The model is copied into AnyConvert's engines folder and listed after the built-in ones, under its
+  file name. AnyConvert records its checksum and checks it before each run, so a file changed afterwards is refused; add it
   again to use the new one. A preset naming a model that isn't added on this computer is greyed out with the reason.
   The trash button removes a model of your own. Also new in the built-in list: **RealESRGAN Anime Video v3**
   (`realesr-animevideov3-x4`, BSD-3-Clause), a small, fast model for anime and cartoon pictures. (#2006)
@@ -535,37 +535,37 @@ Fixes for three advisories. Please update.
 
 - **Extra arguments for Whisper** (by @YusufMntm, #2234). **Settings → Engines → Whisper** has an *Extra arguments*
   box. What you type (for example `--vad -vm "C:\models\silero.bin" -sns`) is added to the next transcriptions. The
-  model, the sound file and the output format stay Filee's.
+  model, the sound file and the output format stay AnyConvert's.
 
 - **Longer answers from the AI server** (by @YusufMntm, #2222). The AI server window sets how long a translation waits
   for each answer (1 to 60 minutes, 2 by default), so a slow local model is no longer cut off. (#2226)
 
 - **IT admins can turn the AI features off with Group Policy (Windows)** (by @cre8ive-marketing, #1592). A DWORD
-  `DisableAiFeatures` = 1 under `HKLM\SOFTWARE\Policies\Filee` (or `HKCU`, where the machine value wins) turns off
+  `DisableAiFeatures` = 1 under `HKLM\SOFTWARE\Policies\AnyConvert` (or `HKCU`, where the machine value wins) turns off
   Whisper, the upscaler and Translate: they can't be downloaded, an installed copy doesn't run, their presets don't
   appear, and Settings → Engines is hidden. Text recognition (OCR) stays on. A Group Policy template is in
   `installer/windows/policy`, and [For IT admins](docs/FOR-IT-ADMINS.md) explains it. Without the policy nothing
   changes. (#2209)
 
-- **FFmpeg, Tesseract and Whisper from MSYS2** (by @YusufMntm, #1216). On Windows, Filee also finds these engines in
+- **FFmpeg, Tesseract and Whisper from MSYS2** (by @YusufMntm, #1216). On Windows, AnyConvert also finds these engines in
   an MSYS2 installed with its installer (`ucrt64`, `clang64`, `mingw64`; `clangarm64` first on ARM64). It looks there
   last, after `PATH` and the usual folders. An MSYS2 unpacked from the archive still needs `PATH` or *Use my copy…*.
   (#2177)
 
 ### New formats
 
-- **Outlook mailboxes (`.pst`)** (by @YusufMntm, #1056). A `.pst` opens in Filee: every message becomes an EML file,
+- **Outlook mailboxes (`.pst`)** (by @YusufMntm, #1056). A `.pst` opens in AnyConvert: every message becomes an EML file,
   in the mailbox's own folders, as a folder or a ZIP. Password-protected mailboxes and `.ost` caches are refused with
   a message. Korean mail that Outlook marked as `euc-kr` keeps all its syllables (by @RionHwang0, #2225). Add **Extract**
   or **ZIP** to the documents donut to use it.
 
 - **XMind mind maps** (by @YusufMntm, #1004). `.xmind` files (XMind Zen/2020+ and XMind 8) convert to PDF, PNG, SVG
-  and other images; Filee lays out the map itself. A PDF has a page for each sheet. Pictures inside topics show as
+  and other images; AnyConvert lays out the map itself. A PDF has a page for each sheet. Pictures inside topics show as
   placeholders, and password-protected files can't be opened. (#2204, #2317)
 
 - **draw.io diagrams** (by @YusufMntm, #1220). `.drawio` and `.dio` files convert to PDF (every page), SVG, PNG and
   other images (the first page), without a browser. Common shapes, connectors, labels and embedded pictures are drawn;
-  special icon sets come out as plain boxes. When only the first of several pages was converted, Filee says so.
+  special icon sets come out as plain boxes. When only the first of several pages was converted, AnyConvert says so.
   (#2195, #2321)
 
 - **Access databases (`.mdb`)** (by @YusufMntm, #1467). Access 2000-2003 databases convert to one JSON file, each
@@ -573,19 +573,19 @@ Fixes for three advisories. Please update.
   files are refused with a message. (#2187)
 
 - **GeoPackage (`.gpkg`) vector layers** (by @YusufMntm, #1007). A GeoPackage's feature and attribute tables convert
-  to GeoJSON, Shapefile, KML, KMZ, GPX and CSV, read with Filee's own code. Several tables come out together, with a
+  to GeoJSON, Shapefile, KML, KMZ, GPX and CSV, read with AnyConvert's own code. Several tables come out together, with a
   `layer` column naming each one. Raster tiles are not read. (#2223, #2324)
 
 - **MIDI to sheet music** (by @YusufMntm, #382). `.mid` and `.midi` files become MusicXML, which MuseScore and other
-  notation programs open. Filee works out note lengths (to a 16th), chords, staves and ties; the key and time
+  notation programs open. AnyConvert works out note lengths (to a 16th), chords, staves and ties; the key and time
   signature come from the file. Triplets aren't recognized, and no audio is made. Add "MusicXML" to the audio donut to
   use it. (#2205)
 
 - **XPS and OpenXPS documents** (by @cre8ive-marketing, #613). `.xps` and `.oxps` files, which Windows writes when you
   print to the Microsoft XPS Document Writer, now convert to PDF and, through the PDF, to PNG, JPG and the other image
-  formats. Filee draws them itself: page sizes, text in the document's own fonts (so it stays text you can select and
+  formats. AnyConvert draws them itself: page sizes, text in the document's own fonts (so it stays text you can select and
   search in the PDF), shapes, gradients, transparency and pictures. A shape filled with another drawing (VisualBrush),
-  an opacity mask and JPEG XR pictures aren't drawn yet; the file gets a notice that says so. Filee reads XPS but
+  an opacity mask and JPEG XR pictures aren't drawn yet; the file gets a notice that says so. AnyConvert reads XPS but
   doesn't write it. (#2012)
 
 - **Final Cut Pro X timelines to Premiere Pro** (by @YusufMntm, #588). `.fcpxml` converts to the Final Cut Pro 7 XML
@@ -603,7 +603,7 @@ Fixes for three advisories. Please update.
   with a message.
 
 - **Brother embroidery designs (`.pes`)** (by @cre8ive-marketing, #2116). They turn into PNG, JPG, PDF and SVG the way
-  DST and JEF do: the stitches at real size, each thread in its colour from Brother's chart. Filee reads PES but
+  DST and JEF do: the stitches at real size, each thread in its colour from Brother's chart. AnyConvert reads PES but
   doesn't write it, and it doesn't turn pictures into embroidery. PES is in the Design field. (#2117)
 
 - **Satellite receiver recordings (`.trp`)** (by @cre8ive-marketing, #1649). A `.trp` is an MPEG transport stream, the
@@ -616,7 +616,7 @@ Fixes for three advisories. Please update.
 
 - **Backup files (`.bak`)** (by @YusufMntm, #1085). A `.bak` is converted as the format its contents show: PDF,
   pictures, AutoCAD drawings, Word, Excel and PowerPoint (old and new), OpenDocument, EPUB, audio, video and archives.
-  `report.pdf.bak` comes out named after `report.pdf`; a `.bak` Filee can't recognise is refused with a message. A
+  `report.pdf.bak` comes out named after `report.pdf`; a `.bak` AnyConvert can't recognise is refused with a message. A
   camera RAW is told by the name before `.bak` (`photo.cr2.bak`). Watch folders take `.bak` files only when the rule's
   include pattern names them. (#2180, #2326)
 
@@ -638,15 +638,15 @@ Fixes for three advisories. Please update.
 - **HAP video for live visuals** (by @YusufMntm). MOV presets offer **HAP**, **HAP Alpha** (with transparency) and
   **HAP Q** (higher quality) under *Video codec*, for software such as Resolume and TouchDesigner. The picture's width
   and height are rounded to multiples of 4 and the sound is 16-bit PCM. The files are large: quality, bitrate, size
-  limit and hardware acceleration don't apply. Filee's FFmpeg download can write HAP; on macOS it needs Homebrew's
+  limit and hardware acceleration don't apply. AnyConvert's FFmpeg download can write HAP; on macOS it needs Homebrew's
   `ffmpeg-full`. (#2331)
 
 - **A DVD straight from the drive** (by @Ugoyo, #1606). Drag the DVD drive itself (`D:` in File Explorer) onto the
   donut: it opens as for a DVD folder, and MKV, MP4 or any video or audio slot shows **Choose the DVD title**. The
   film is named after the disc (`MY_FILM.mkv`, not `VIDEO_TS.mkv`) and, as a disc can't be written, saved in
   Downloads unless the preset saves elsewhere. Other files on the disc (`autorun.inf`, a PC folder) don't get in the
-  way. On the command line, `filee convert D:\ --to mkv` does the same and saves in the current folder. Copy-protected
-  (CSS) discs are refused, also when the drive won't let Filee read them. (#2313)
+  way. On the command line, `anyconvert convert D:\ --to mkv` does the same and saves in the current folder. Copy-protected
+  (CSS) discs are refused, also when the drive won't let AnyConvert read them. (#2313)
 
 - **DVD folders convert like disc images** (by @YusufMntm, #2173). Drop a VIDEO_TS folder or its `VIDEO_TS.IFO` and
   choose the title, sound and subtitles as with an ISO. Copy-protected discs are still refused. (#2192)
@@ -662,7 +662,7 @@ Fixes for three advisories. Please update.
   subtitles are pictures used to fail on **Extract subtitles**, SRT or TXT ("can't be turned into text without
   OCR"). Its subtitle track is now read with Tesseract (or Apple Vision on a Mac), the track in the preset's OCR
   language or else the first, in the track's own language. It takes longer than a text track: the whole video is read
-  once, then every caption. Without Tesseract Filee says to install it; DVB subtitles are still not read. (#2318)
+  once, then every caption. Without Tesseract AnyConvert says to install it; DVB subtitles are still not read. (#2318)
 
 - **Crop position for Crop video** (by @YusufMntm, #1602). A Crop video preset that crops to a ratio can keep the
   left, right, top, bottom or a corner of the frame instead of the centre, the same for every video of a batch.
@@ -676,7 +676,7 @@ Fixes for three advisories. Please update.
   graphics chip now also decodes HEVC (H.265) videos, such as phone recordings, not only encodes. The author measured
   about 2.4 times the speed. When the chip can't decode a file, the processor does, as before.
 
-- **Three videos at once on fast PCs** (by @bitgineer, #2171). With 16 or more logical processors, Filee converts
+- **Three videos at once on fast PCs** (by @bitgineer, #2171). With 16 or more logical processors, AnyConvert converts
   three videos or sounds at the same time instead of two.
 
 ### Documents and PDF
@@ -693,7 +693,7 @@ Fixes for three advisories. Please update.
   pages* window and `--pages`.
   The words are the same in every language; the box's tooltip explains them in yours. `reverse` turns the pages of a
   PDF made from a PDF (also split into parts) and of pages per sheet; pictures and other files named by page keep the
-  page order. A shared preset that uses a word needs this Filee in the gallery, since an older one would take every
+  page order. A shared preset that uses a word needs this AnyConvert in the gallery, since an older one would take every
   page.
 
 - **Split a PDF into one file per range** (by @thegr8dooma, #1832). **Split PDF** has **one file per range** under
@@ -752,7 +752,7 @@ Fixes for three advisories. Please update.
   are in the file: each page followed by its own profile, tracks 1 to 10. Location, Camera, Exposure, Description,
   Keywords and Document stay first, and File last. (#2319)
 
-- **Large picture batches no longer fill the memory** (by @YusufMntm, #2102). Filee looks at the free memory and the
+- **Large picture batches no longer fill the memory** (by @YusufMntm, #2102). AnyConvert looks at the free memory and the
   size of the pictures before it starts another conversion, and waits when there's too little. **Settings → General →
   Pictures converted at once** sets a fixed number instead. (#2152)
 
@@ -768,7 +768,7 @@ Fixes for three advisories. Please update.
   pill steps aside while the update downloads or installs, so the progress shows in full.
 
 - **JPEG XL pictures in Add background** (#2166). The picture picker of **Add background** didn't list `.jxl`, and a
-  JPEG XL picked anyway was refused, though Filee reads JPEG XL everywhere else. It now goes behind like a PNG or JPG,
+  JPEG XL picked anyway was refused, though AnyConvert reads JPEG XL everywhere else. It now goes behind like a PNG or JPG,
   also when it was saved under another picture's extension.
 
 - **Attachments kept when merging PDFs and in the page editor** (by @SeoJCalive, #965). Merge PDFs and the page
@@ -786,8 +786,8 @@ Fixes for three advisories. Please update.
   one line. Each row is now a line, with its cells separated by tabs, as e-books → TXT already write tables.
 
 - **Linux: a relative `XDG_DATA_HOME` is ignored** (by @cre8ive-marketing, #2125). The updater, `install.sh`,
-  `uninstall.sh` and the Yazi plugin took a relative `XDG_DATA_HOME` as it was, so Filee's folders went under the
-  folder Filee was started from. Like the rest of Filee, they now use `~/.local/share` then, as the XDG rules ask.
+  `uninstall.sh` and the Yazi plugin took a relative `XDG_DATA_HOME` as it was, so AnyConvert's folders went under the
+  folder AnyConvert was started from. Like the rest of AnyConvert, they now use `~/.local/share` then, as the XDG rules ask.
 
 - **Linux: the Meta key is called Super** (by @cre8ive-marketing, #2126). Gestures in the tray tooltip, the home page
   and **Settings → Triggers**, and the modifier button there, said "Win" on Linux. They now say "Super", as Linux
@@ -813,7 +813,7 @@ Fixes for three advisories. Please update.
   stays and is converted on its own turn.
 
 - **Overwrite doesn't leave a name taken** (by @HarryHeYu, #2289). When one conversion asked for the same output
-  twice, its name could stay taken until Filee was restarted, and the next conversion wrote "name (2)" though nothing
+  twice, its name could stay taken until AnyConvert was restarted, and the next conversion wrote "name (2)" though nothing
   was there.
 
 - **`watch --settle` refuses a number it can't wait for** (by @HarryHeYu, #2265). `--settle Infinity`, or a number
@@ -826,7 +826,7 @@ Fixes for three advisories. Please update.
   Opus as well. (#2083)
 
 - **Album art kept from more FLAC files** (by @YusufMntm, #2046). Some files leave the picture's type empty, and
-  FFmpeg then skips the picture, so the converted file had no cover. Filee now reads it itself. Clips cut to OGG, OPUS
+  FFmpeg then skips the picture, so the converted file had no cover. AnyConvert now reads it itself. Clips cut to OGG, OPUS
   and MKA keep the cover too.
 
 - **Music with a wrongly labelled cover converts** (by @YusufMntm, #2197). A WAV, AIFF or MP3 whose album art says PNG
@@ -840,7 +840,7 @@ Fixes for three advisories. Please update.
   H2Orestart 0.8.1, and calibre 9.20.0 on Windows (macOS and Linux stay on 9.17.0). ExifTool and H2Orestart include
   security fixes, so update them under **Settings → Engines**.
 
-- **More conversions are found** (by @HarryHeYu, #2283). Filee goes through at most three steps to reach a format.
+- **More conversions are found** (by @HarryHeYu, #2283). AnyConvert goes through at most three steps to reach a format.
   When the cheapest way to the format before the last one had used them all, a longer-priced way that still had a step
   left was overlooked, and the result was "No engine can do this conversion". With every engine installed, some 600
   pairs of formats work that didn't before, such as a Kindle book (`.azw`) to HEIC.
@@ -854,7 +854,7 @@ Fixes for three advisories. Please update.
 - **No missing-font notice for Courier, Helvetica and Times** (#2247). These old names are drawn with Courier New,
   Arial and Times New Roman, so there's nothing to download for them.
 
-- **Data with control characters converts to XML.** XML can't hold them, and the conversion stopped with an error. Filee
+- **Data with control characters converts to XML.** XML can't hold them, and the conversion stopped with an error. AnyConvert
   now leaves them out.
 
 - **The Donut Toolbar page scrolls while you drag** (by @SeoJCalive, #2190). Holding a preset near the top or bottom
@@ -866,7 +866,7 @@ Fixes for three advisories. Please update.
 level: required
 ko: 번역에 이 컴퓨터의 OpenAI 호환 서버(llama.cpp, LM Studio 등)를 쓸 수 있고, 자막을 만들면서 바로 다른 언어로 번역해요
 ko: 비밀번호가 걸린 압축 파일을 풀 때 비밀번호를 물어보고, "그대로 저장" 프리셋은 브라우저에서 끌어온 파일을 바꾸지 않고 저장해요
-ko: 업데이트 알림에 '나중에'와 '이 버전 건너뛰기'가 생겼고 전체 화면 게임 중에는 기다려요. GitHub가 응답하지 않으면 dl.filee.sh에서 받고, 포터블 버전과 macOS도 스스로 업데이트해요
+ko: 업데이트 알림에 '나중에'와 '이 버전 건너뛰기'가 생겼고 전체 화면 게임 중에는 기다려요. GitHub가 응답하지 않으면 dl.anyconvert.sh에서 받고, 포터블 버전과 macOS도 스스로 업데이트해요
 ko: 영상 프리셋에서 비트레이트를 정하고 휴대폰 세로 영상을 똑바로 세울 수 있어요. 영상은 움직이는 WebP로, DVD 이미지(ISO)는 영상으로 바뀌어요
 ko: 클립 자르기에서 프레임에 표시와 메모를 남겨 PDF나 PNG로 내보내고, 보이는 프레임에서 정확히 자르고, 음악을 반복할 수 있어요
 ko: PDF 흑백 변환, 크기 조정 방식 선택, 표를 Excel로 바꿀 때 똑똑한 셀 병합, 고화질 확대의 JPEG XL 저장과 타일 크기 선택
@@ -875,10 +875,10 @@ ko: 도넛 가운데에 놓으면 취소된다는 표시, 눈금 진행 링, 주
 ko: 메타데이터 창이 필드가 많은 파일(최대 10만 개)도 열고, GeoTIFF 밴드를 나누거나 쌓을 수 있어요
 ko: 휴대폰으로 찍은 종이 사진을 반듯하게 펴고 그림자를 없애 스캔한 것 같은 PDF로 만드는 "깨끗한 스캔" 프리셋
 ko: 새 언어: 우크라이나어
-ko: HTML·Word의 PDF 변환, PDF/A 양식 값, PDF 페이지 편집의 책갈피, Excel 날짜, CSV 코드, 다른 달력의 PDF 날짜 문제를 고쳤고, macOS에서 시스템 설정의 "백그라운드에서 허용"에서 Filee를 끄면 로그인 시 시작 스위치도 꺼져요
+ko: HTML·Word의 PDF 변환, PDF/A 양식 값, PDF 페이지 편집의 책갈피, Excel 날짜, CSV 코드, 다른 달력의 PDF 날짜 문제를 고쳤고, macOS에서 시스템 설정의 "백그라운드에서 허용"에서 AnyConvert를 끄면 로그인 시 시작 스위치도 꺼져요
 en: Translate with a local OpenAI-compatible server (llama.cpp, LM Studio), and generate subtitles translated into another language in one step
-en: Password-protected archives unpack (Filee asks for the password), and a "Save as it is" preset keeps files from the browser unchanged
-en: Update notices have Later and Skip this version and wait out full-screen games; updates come from dl.filee.sh when GitHub doesn't answer, and portable copies and macOS update themselves
+en: Password-protected archives unpack (AnyConvert asks for the password), and a "Save as it is" preset keeps files from the browser unchanged
+en: Update notices have Later and Skip this version and wait out full-screen games; updates come from dl.anyconvert.sh when GitHub doesn't answer, and portable copies and macOS update themselves
 en: Video presets can set a bitrate and turn phone videos upright; videos become animated WebP, and DVD images (ISO) convert to video
 en: Cut a clip marks frames with notes and exports them as PDF or PNG, cuts at the frame shown and loops its music
 en: Grayscale PDFs, a choice of resize filter, smart merged cells for tables in Excel, and Upscale to JPEG XL with a tile size for smaller GPUs
@@ -887,10 +887,10 @@ en: The donut's centre shows when a drop cancels, a progress ring with ticks, wh
 en: The Metadata window opens files with up to 100,000 fields, and GeoTIFF bands split and stack
 en: A Clean scan preset turns phone photos of paper pages into a straight, evenly lit PDF that looks scanned
 en: New language: Ukrainian
-en: Fixes for HTML and Word to PDF, PDF/A form fields, bookmarks in the PDF page editor, Excel dates, CSV codes and PDF dates under other calendars; on macOS, turning Filee off under Allow in the Background now turns off its sign-in switch too
+en: Fixes for HTML and Word to PDF, PDF/A form fields, bookmarks in the PDF page editor, Excel dates, CSV codes and PDF dates under other calendars; on macOS, turning AnyConvert off under Allow in the Background now turns off its sign-in switch too
 zh: 翻译可以使用本机上兼容 OpenAI 的服务器（llama.cpp、LM Studio 等），生成字幕时也能直接翻译成其他语言
 zh: 解压有密码的压缩文件时会询问密码，新的"原样保存"预设把从浏览器拖来的文件原样保存
-zh: 更新通知新增"稍后"和"跳过此版本"，全屏游戏时会等待；GitHub 没有响应时改从 dl.filee.sh 下载，便携版和 macOS 也能自行更新
+zh: 更新通知新增"稍后"和"跳过此版本"，全屏游戏时会等待；GitHub 没有响应时改从 dl.anyconvert.sh 下载，便携版和 macOS 也能自行更新
 zh: 视频预设可以设置码率，并在不降低画质的情况下把手机竖拍视频转正；视频可以转为动态 WebP，DVD 镜像（ISO）可以转为视频
 zh: 剪切片段可以标记帧并添加备注，导出为 PDF 或 PNG，在显示的那一帧精确剪切，并循环播放音乐
 zh: PDF 灰度转换、可选择缩放算法、表格转 Excel 时智能合并单元格，以及超分辨率放大保存为 JPEG XL 和选择分块大小
@@ -899,7 +899,7 @@ zh: 圆环中心会提示放下即取消，新增带刻度的进度环、批注�
 zh: 元数据窗口可以打开字段很多的文件（最多 10 万个），GeoTIFF 波段可以拆分和合并
 zh: 新的"清晰扫描"预设把手机拍的纸页照片拉直、去掉阴影，做成像扫描件一样的 PDF
 zh: 新语言：乌克兰语
-zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书签、Excel 日期、CSV 编码和其他历法下的 PDF 日期等问题；在 macOS 上，在"允许在后台"中关闭 Filee 后，登录时启动的开关也会关闭
+zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书签、Excel 日期、CSV 编码和其他历法下的 PDF 日期等问题；在 macOS 上，在"允许在后台"中关闭 AnyConvert 后，登录时启动的开关也会关闭
 -->
 
 ### New tools and features
@@ -921,12 +921,12 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 - **Translate with an OpenAI-compatible local server** (by @cre8ive-marketing, #1722). Settings → Engines → Translator
   → **AI server** switches translation from Ollama to a server with an OpenAI-compatible API (`/v1`), such as
   llama.cpp, LM Studio or vLLM, at an address like `http://localhost:8080/v1`. Only an address on this computer is
-  used, so documents stay here. A server that needs a key gets it from the `FILEE_AI_API_KEY` environment variable,
-  read when Filee starts and passed to no other program. Ollama stays the default, and nothing changes until you
+  used, so documents stay here. A server that needs a key gets it from the `ANYCONVERT_AI_API_KEY` environment variable,
+  read when AnyConvert starts and passed to no other program. Ollama stays the default, and nothing changes until you
   switch.
 
 - **Password-protected archives unpack** (by @cre8ive-marketing, #1791). A ZIP, 7Z, RAR or other archive with a
-  password no longer just fails: Filee asks for its password in a small window, and asks again when it is wrong.
+  password no longer just fails: AnyConvert asks for its password in a small window, and asks again when it is wrong.
   **Cancel** leaves the file failed as before. The password that worked is tried first on the other archives of the
   same conversion, so a batch locked with one password asks once. It is kept only until the conversion ends: never in
   the preset, the history or the log, and it is handed to 7-Zip without appearing on its command line. Watched folders
@@ -977,21 +977,21 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   gesture: it then opens only when the keys are already held as you press the mouse button, and a key pressed during
   the drag goes to the file manager as usual. On by default, so nothing changes until you turn it off.
 
-- **Hide the system tray icon on Windows and Linux** (by @YusufMntm, #1867). **Settings → General → Show Filee in the
-  system tray** hides Filee's tray icon while Filee keeps running in the background, like macOS's menu bar switch
-  already does. Open Filee again from the Start menu or your app launcher whenever you want its window back.
+- **Hide the system tray icon on Windows and Linux** (by @YusufMntm, #1867). **Settings → General → Show AnyConvert in the
+  system tray** hides AnyConvert's tray icon while AnyConvert keeps running in the background, like macOS's menu bar switch
+  already does. Open AnyConvert again from the Start menu or your app launcher whenever you want its window back.
 
 - **Remove one conversion from Recent conversions** (by @XXingmfy, #1678). Each card on Home has an × (*Remove from
   history*) that forgets only that entry; its files stay where they are. **Clear** still empties the whole list.
 
 - **ISO volume labels** (by @Feraris20, #1492). An ISO image's volume label (the disc name a file manager shows) now
-  comes from the folder or archive it's made from, fitted to the file system's limit, with `FILEE` when nothing usable
+  comes from the folder or archive it's made from, fitted to the file system's limit, with `ANYCONVERT` when nothing usable
   is left. The ISO preset has a **Volume label** field for a name of your own, and the command line `--iso-label`.
-  With **Ask every time** on, Filee asks for the label of each folder or archive before converting, filled in with the
+  With **Ask every time** on, AnyConvert asks for the label of each folder or archive before converting, filled in with the
   saved label or the source name; watch folders and the command line don't ask. A label that doesn't fit Joliet or UDF
   shows an error instead of being changed. Joliet labels with non-English letters are written correctly too.
 
-- **Command line: `needsEngines` and JSON errors** (by @yavuzmeteafsar, #1710, #1711). `filee formats <format> --json`
+- **Command line: `needsEngines` and JSON errors** (by @yavuzmeteafsar, #1710, #1711). `anyconvert formats <format> --json`
   names the engines each optional target needs (`"needsEngines": { "pptx": ["pandoc"] }`), and with `--json` a command
   line error is one JSON document with `error` and `errorKey` (`cli.usage`, `cli.not_found`, …); exit codes are
   unchanged.
@@ -1000,7 +1000,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   `--iso-label=My disc`); a flag without a value, such as `--json=x`, is an unknown option. An option followed by
   another option instead of its value, such as `-o --json`, now says it needs a value instead of saving into a folder
   named `--json`. Everything after `--` is a file to convert, even if it starts with `-`. The examples in
-  `filee help` use Windows paths on Windows and `~/` paths on macOS and Linux.
+  `anyconvert help` use Windows paths on Windows and `~/` paths on macOS and Linux.
 
 - **A shortcut's results are saved next to the shortcut** (by @YusufMntm, #1706). Converting a desktop shortcut
   (`.lnk`, or a Finder alias on macOS) converts the file it points to, as before, but "next to the original" now means
@@ -1014,9 +1014,9 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   scope, a Ctrl + drag out of ROX-Filer (or its pinboard) opens the donut on Linux X11.
 
 - **Linux:** [Flea](https://github.com/thisisgm/flea) counts as a file manager for gestures, and *Add "Convert with
-  Filee" to the file manager* puts a Filee script in Flea's scripts (by @manish0467). On GNOME, a copy installed with
-  `install.sh` shows Filee's icon in the taskbar and dock instead of a gear (by @lBRAHIM8323). INSTALL.txt tells
-  packagers to delete `filee.portable` from an installed copy, and the error Filee shows when its portable data
+  AnyConvert" to the file manager* puts a AnyConvert script in Flea's scripts (by @manish0467). On GNOME, a copy installed with
+  `install.sh` shows AnyConvert's icon in the taskbar and dock instead of a gear (by @lBRAHIM8323). INSTALL.txt tells
+  packagers to delete `anyconvert.portable` from an installed copy, and the error AnyConvert shows when its portable data
   folder can't be written is readable in every language and says on the terminal which folder and why (#1590).
 
 - **macOS:** the menu bar icon has no tooltip, which on macOS 27.2 could stay on screen far from the icon (#1193).
@@ -1033,49 +1033,49 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 ### Updates
 
 - **Updating from Settings → About works when GitHub's downloads don't answer** (#1593). The in-app update on Windows
-  gave up when GitHub's download link didn't answer within 20 seconds, which some networks hit every time. Filee now
-  takes the same file from its own download server (`dl.filee.sh`) instead, and the rest of that update goes there
+  gave up when GitHub's download link didn't answer within 20 seconds, which some networks hit every time. AnyConvert now
+  takes the same file from its own download server (`dl.anyconvert.sh`) instead, and the rest of that update goes there
   first. Every file is still checked as before: the signed checksum list, the installer's checksum and its publisher,
   so the server can only hand out the real installer. The log says where each file came from.
   It helps from the update after this version on: on such a network, this version itself still comes from
-  [filee.sh](https://filee.sh/).
+  [anyconvert.sh](https://anyconvert.sh/).
 
 - **No update notice over full-screen games** (#1897). The "new version" card in the bottom-right corner could appear
   on top of a full-screen game, where it looked like something that didn't belong there. While a full-screen game or
-  video, or a presentation, is in front, the card (and the one for newer engines) now waits until you next use Filee:
-  open its window, open the donut, or finish a conversion you started. It then shows once, and if you quit Filee
+  video, or a presentation, is in front, the card (and the one for newer engines) now waits until you next use AnyConvert:
+  open its window, open the donut, or finish a conversion you started. It then shows once, and if you quit AnyConvert
   before that, it shows at the next start. The **new version** button in the sidebar and the tray menu still appears
   right away. Windows and Linux on X11 can tell; on Wayland and macOS the card shows as before.
 
   The card also gives clear choices now (#1903). **Later** (or its X) brings a recommended update back after 3 days,
-  also while Filee keeps running in the tray, and a required one at the next start, as before. **Skip this version**
+  also while AnyConvert keeps running in the tray, and a required one at the next start, as before. **Skip this version**
   keeps that version's card away for good; a newer version shows as usual, and the sidebar and tray button stays. The
-  first-run window now says up front that Filee lets you know when a new version is out, with a switch to turn that
+  first-run window now says up front that AnyConvert lets you know when a new version is out, with a switch to turn that
   off (also in **Settings → About**).
 
 - **Skip any update, and no Beta as an update** (#1970). **Skip this version** is now on every update card,
-  required updates (security or wrong results) included. Filee 2.x never offers a test version, such as the coming
+  required updates (security or wrong results) included. AnyConvert 2.x never offers a test version, such as the coming
   3.0.0 Beta, as an update: a release marked as a pre-release on GitHub, or one whose version carries a suffix such as
   `-beta.1` or `-rc.1`, is left out of the update check and of the list of changes on the card.
 
 - **Portable copies on Windows update themselves** (by @PramudithaN, #1605). **Update** in Settings → About now
   downloads the new portable zip, checks it against the signed checksum list like the Setup update, and replaces the
-  app files in place. The `data` folder and `filee.portable` stay as they are, and the old files are kept in
+  app files in place. The `data` folder and `anyconvert.portable` stay as they are, and the old files are kept in
   `.backup-<pid>` until the new version has started.
 
 - **macOS: updates install themselves** (by @ashishpavan1819). **Update** in Settings → About on a Mac now downloads
-  the `osx-arm64` or `osx-x64` package, checks it against the signed checksum list, and replaces Filee in
+  the `osx-arm64` or `osx-x64` package, checks it against the signed checksum list, and replaces AnyConvert in
   `~/Applications` or `/Applications` after it quits, instead of opening the release page.
 
 ### New formats
 
 - **Zstandard archives open: `.tar.zst` / `.tzst` and `.zst`** (by @YusufMntm, #1646). Extract unpacks a `.tar.zst`
   straight into its files (no `.tar` left to open again), and it converts to ZIP, 7Z, TAR and the other archive
-  formats like a `.tar.xz`. A single `.zst` unpacks to the file inside, or becomes a `.gz`, `.bz2` or `.xz`. Filee
+  formats like a `.tar.xz`. A single `.zst` unpacks to the file inside, or becomes a `.gz`, `.bz2` or `.xz`. AnyConvert
   reads Zstandard but doesn't write it. The formats are in the Developer field, which is on by default.
 
 - **Windows Installer packages** (by @YusufMntm, #1960). `.msi` files extract to a folder or convert to ZIP, 7Z,
-  TAR and the other archive formats with their real names and folders: Filee reads the package's tables itself and
+  TAR and the other archive formats with their real names and folders: AnyConvert reads the package's tables itself and
   unpacks its embedded or neighbouring cabinets with 7-Zip. Nothing is run.
 
 - **AI agent skill packages (`.skill`) open as ZIP** (by @YusufMntm, #2014). A `.skill` file is a ZIP of the skill's
@@ -1128,21 +1128,21 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   not read, and a file from a newer jamovi archive version is refused. The format belongs to the Science field.
 
 - **3D Studio models** (by @YusufMntm, #1895). Legacy `.3ds` meshes now open on the 3D models donut and convert to
-  OBJ, GLB, glTF, STL, 3MF, PLY, SMD and preview pictures. Filee reads named objects, triangle meshes, UVs, smoothing
+  OBJ, GLB, glTF, STL, 3MF, PLY, SMD and preview pictures. AnyConvert reads named objects, triangle meshes, UVs, smoothing
   groups (for hard-edge normals), diffuse colours, transparency and diffuse texture files next to the model, turning
   Z-up scenes upright; keyframer animations, cameras and lights are skipped, and non-3DS files (such as Nintendo 3DS
-  ROMs) or damaged chunks are refused. Filee reads `.3ds` only and does not write it.
+  ROMs) or damaged chunks are refused. AnyConvert reads `.3ds` only and does not write it.
 
 - **Adobe Illustrator templates (.ait)** (by @YusufMntm, #1726). An `.ait` template is an Illustrator file inside, so
   it now opens on the vector donut and converts as an `.ai` does: PDF-compatible ones straight to PDF, PNG and the
-  other images, PostScript-based ones through Ghostscript. Filee reads `.ait` only and does not write it.
+  other images, PostScript-based ones through Ghostscript. AnyConvert reads `.ait` only and does not write it.
 
 - **Macro-enabled PowerPoint slide shows (.ppsm)** (by @YusufMntm, #1950). `.ppsm` files now open on the presentations
   donut and convert like `.pptm` and `.ppsx`: to PDF, pictures, DOCX, HWPX, Markdown and the other PowerPoint
   variants. Macros are never run; converting to a macro-free type such as PPTX removes them, and PPTM keeps them.
 
 - **Read Word backup copies (.wbk)** (by @YusufMntm, #1840). Word backup files (`.wbk`, written when "Always create
-  backup copy" is on) now open on the documents donut. Filee checks the first bytes to tell a DOCX backup (ZIP
+  backup copy" is on) now open on the documents donut. AnyConvert checks the first bytes to tell a DOCX backup (ZIP
   containing `word/document.xml`) from a Word 97–2003 DOC backup (OLE) and passes the unchanged copy on under that
   format, so DOCX backups convert out of the box and DOC backups convert through LibreOffice. Files that don't hold a
   Word document are refused with a clear reason.
@@ -1187,19 +1187,19 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **Janome embroidery designs (`.jef`) turn into PNG, JPG, PDF and SVG** (by @YusufMntm, #1716), like Tajima `.dst`
   designs already do: the stitches drawn as lines at the design's real size, each thread in its colour from Janome's
-  thread chart. Filee reads JEF but doesn't write it, and it doesn't make Wilcom `.emb` files. JEF is in the Design
+  thread chart. AnyConvert reads JEF but doesn't write it, and it doesn't make Wilcom `.emb` files. JEF is in the Design
   field.
 
 - **Blizzard textures (`.blp`)** (by @YusufMntm, #644). Warcraft III (BLP1: JPEG and palette) and World of Warcraft
   (BLP2: palette, DXT1/DXT3/DXT5 and uncompressed BGRA) textures now open on the images donut and convert to PNG, JPG,
-  TGA, DDS and the other image formats. Filee reads the largest mipmap and does not write BLP files; Warcraft III beta
+  TGA, DDS and the other image formats. AnyConvert reads the largest mipmap and does not write BLP files; Warcraft III beta
   BLP0 files with separate mipmap files are not supported.
 
 - **A ZIP of pictures becomes a CBZ, a RAR a CBR, as it is** (#1482). A comic in a ZIP or RAR is the same file as a
   CBZ or CBR under another name, so the **CBZ** preset now takes a ZIP and the new **CBR** preset (in the palette)
   takes a RAR, and both copy the file byte for byte with the comic extension: nothing is unpacked or packed again, and
   the original stays. An archive with no pictures in it, or one protected with a password, is refused with a reason.
-  Other files next to the pictures (`ComicInfo.xml`, a readme) are kept. Filee still doesn't write RAR: a CBR comes
+  Other files next to the pictures (`ComicInfo.xml`, a readme) are kept. AnyConvert still doesn't write RAR: a CBR comes
   only from your own RAR. CB7 and CBT become CBZ as before.
 
 - **Split and stack GeoTIFF bands** (by @YusufMntm, #155). Two presets in the Maps field: **Split bands** writes one
@@ -1217,12 +1217,12 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   Ollama the subtitles are saved untranslated, with a note saying why.
 
 - **Whisper subtitles on Linux and macOS, with a `whisper-cli` you installed** (by @eric-gpu, #1629). *Generate
-  subtitles (Whisper)* was greyed out with "Not available on this platform" everywhere but Windows. Filee still
+  subtitles (Whisper)* was greyed out with "Not available on this platform" everywhere but Windows. AnyConvert still
   downloads Whisper only on Windows, but on Linux and macOS a folder holding `whisper-cli` (from whisper.cpp, e.g.
   Homebrew's `whisper-cpp`) and a `ggml-*.bin` model can now be picked with *Use my copy…* in Settings → Engines, and
   video and audio turn into SRT subtitles or a TXT transcript as on Windows. Tested on Linux; macOS not yet.
 
-- **Whisper transcribes with the largest model it finds** (#1568, Windows). Filee used the `ggml-base.bin` it
+- **Whisper transcribes with the largest model it finds** (#1568, Windows). AnyConvert used the `ggml-base.bin` it
   downloads even when a larger model, such as `ggml-small.bin` or `ggml-medium.bin`, was next to it. Now the largest
   model file in Whisper's folders is used, multilingual models before English-only (`.en`) ones.
 
@@ -1279,20 +1279,20 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   film with every track and the chapters; MKV keeps the DVD subtitles, which are pictures, and the window says so for
   the other targets. The command line converts the longest title with every track and says when other titles are left
   out. Copy-protected (CSS) discs are refused, as are ISOs without a `VIDEO_TS` folder, which still extract as before.
-  It needs FFmpeg's `dvdvideo` demuxer: Filee's FFmpeg download for Windows and Linux has it, Homebrew's FFmpeg on
+  It needs FFmpeg's `dvdvideo` demuxer: AnyConvert's FFmpeg download for Windows and Linux has it, Homebrew's FFmpeg on
   macOS does not.
 
-- **Blu-ray picture subtitles to text** (by @YusufMntm, #1872). `.sup` (Blu-ray PGS) files are read by Filee and their
+- **Blu-ray picture subtitles to text** (by @YusufMntm, #1872). `.sup` (Blu-ray PGS) files are read by AnyConvert and their
   pictures recognized with Tesseract (or Apple Vision on a Mac) into SRT, ASS, WebVTT, TTML, SAMI, LRC, MicroDVD or
   text, in the preset's OCR language. Subtitle presets show the OCR language picker.
 
 - **Video codec tooltip** (#1482): it now says which videos are only rewrapped. With H.264 (VP9 for WebM), any video
   the new format can hold as it is; with HEVC or AV1, only a video already in that codec.
 
-- **FFmpeg 9.1** (by @adnan-bhaldar): the FFmpeg engine Filee downloads on Windows and Linux is now version 9.1.
+- **FFmpeg 9.1** (by @adnan-bhaldar): the FFmpeg engine AnyConvert downloads on Windows and Linux is now version 9.1.
 
 - **FFmpeg blocked by Smart App Control is named** (by @Marouane-elfadli, #1847). When Smart App Control or another
-  Windows security policy blocks the FFmpeg files Filee downloads, the Engines page shows *Blocked by Windows* and a
+  Windows security policy blocks the FFmpeg files AnyConvert downloads, the Engines page shows *Blocked by Windows* and a
   failed conversion says why, instead of a raw "Bad Image" error. FFmpeg still can't run while Windows blocks it.
 
 ### Documents and PDF
@@ -1305,12 +1305,12 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   Grayscale still gives a merged PDF in colour; that is left for later.
 
 - **HTML pages to PDF with Turkish and similar text** (#1957). When LibreOffice was installed, an HTML page whose text
-  Filee's own PDF engine can't draw (Turkish, Arabic, Indic scripts, …) went through LibreOffice's HTML import: it
+  AnyConvert's own PDF engine can't draw (Turkish, Arabic, Indic scripts, …) went through LibreOffice's HTML import: it
   ignored most of the page's stylesheet, printed text the page hides, and cut wide tables off at the page edge, so an
-  e-invoice lost its amounts column. Such a page now goes through Filee's HTML reader to a DOCX, with tables fitted
+  e-invoice lost its amounts column. Such a page now goes through AnyConvert's HTML reader to a DOCX, with tables fitted
   to the page, and LibreOffice makes the PDF from that. Merging several of them into one PDF gets the same pages.
 
-- **Word files with pictures Filee can't read** (#1923). On macOS and Linux, a Word document with an EMF or WMF
+- **Word files with pictures AnyConvert can't read** (#1923). On macOS and Linux, a Word document with an EMF or WMF
   picture failed as a whole with "no decode delegate for this image format", because those systems have no decoder
   for these formats. Converting to HWPX, PDF or DOCX now goes on without such a picture: a light grey box of the same
   size takes its place, the rest of the document comes out as before, and the log names the picture. A damaged
@@ -1329,7 +1329,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **Searchable PDFs of pages scanned at an angle convert to text** (by @YusufMntm, #1538). A PDF made with Searchable
   PDF from a page scanned or photographed a few degrees askew failed to convert to TXT with "The PDF contains no
-  text", although other PDF readers select its text: Tesseract writes each line along its slanted baseline, and Filee
+  text", although other PDF readers select its text: Tesseract writes each line along its slanted baseline, and AnyConvert
   only read level text. The recognized text now comes out line by line, also in Markdown without pictures and in a
   DOCX or HWPX made with "Recognize text". PDFs with visible text read as before.
 
@@ -1360,7 +1360,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   labels (`i, ii, 1, 2` or `A-1, A-2`); pages from a file without labels keep their own numbers.
 
 - **PDF dates under other calendars** (by @lightscape-jm, #1972). Under a regional format whose calendar isn't
-  Gregorian (Thailand, Saudi Arabia, Iran), every PDF Filee saved was dated with that calendar's year read as a
+  Gregorian (Thailand, Saudi Arabia, Iran), every PDF AnyConvert saved was dated with that calendar's year read as a
   Gregorian one (2569, 1448, 1405 in 2026), and in Saudi Arabia and Iran watermark, page numbers, password, rotate,
   crop, remove blank pages, compression and Remove metadata could fail with "Specified time is not supported in this
   calendar". Every PDF tool now writes the dates in the Gregorian calendar, as the PDF format wants. A PDF keeps the
@@ -1368,7 +1368,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **PDFs with a missing document-info entry** (by @YusufMntm, #1945). Merging or converting PDFs whose trailer `/Info`
   points at an object the file never defines (such as some Chinese railway e-invoices) failed with a null-value error.
-  Filee now ignores the dangling `/Info` reference in memory while opening the file, leaving the original untouched on
+  AnyConvert now ignores the dangling `/Info` reference in memory while opening the file, leaving the original untouched on
   disk.
 
 - **Merging into one PDF or a multi-page TIFF** (by @Marouane-elfadli): cancelling the merge marks the files as
@@ -1426,11 +1426,11 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   the chip inputs under Material You. On the Toolbar page, the focus ring after Edit Donut Size or Done shows only
   when you use the keyboard. Clicking outside a text box takes the focus off it (#1883).
 
-- **About page** (by @adnan-bhaldar): *Help Filee grow* has four tiles, Star, Report, Suggest and Sponsor. Report and
+- **About page** (by @adnan-bhaldar): *Help AnyConvert grow* has four tiles, Star, Report, Suggest and Sponsor. Report and
   Suggest open the bug report and the feature request form straight away.
 
 - **Network and History side by side on General** (by @adnan-bhaldar, #1915). In **Settings → General**, *Network* and
-  *Conversion history* now sit in two equal columns, like *Filee information* and *Updates* in About, instead of one
+  *Conversion history* now sit in two equal columns, like *AnyConvert information* and *Updates* in About, instead of one
   above the other with the right half empty. The proxy box fills its card. In a narrow window (under about 760 px
   wide) the cards stack as before and the proxy box keeps its old width.
 
@@ -1446,7 +1446,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **Large TIFFs that ImageMagick can't read convert on Windows** (by @wskakuj, #1598). Some TIFFs, such as
   high-resolution forestry maps, have strips that ImageMagick's TIFF reader rejects ("Read error on strip",
-  `TIFFFillStrip`), so they failed to convert to PDF or JPG. On Windows, Filee now reads such a TIFF with Windows' own
+  `TIFFFillStrip`), so they failed to convert to PDF or JPG. On Windows, AnyConvert now reads such a TIFF with Windows' own
   codec instead: every page, in order, with its resolution, as 8-bit RGB. TIFFs that read normally take the usual
   path, and a TIFF whose pages together hold more than 268 million pixels (256 × 1024 × 1024) is refused before
   anything is decoded. Linux and macOS are unchanged.
@@ -1462,7 +1462,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   off to leave the EXIF out, GPS included. Without ExifTool nothing changes; when ExifTool can't copy it, the picture
   still converts and the file shows a note.
 
-- **Icons (ICO) are much smaller** (#1783). Filee stored every size of an `.ico` as an uncompressed bitmap, so a 10 KB
+- **Icons (ICO) are much smaller** (#1783). AnyConvert stored every size of an `.ico` as an uncompressed bitmap, so a 10 KB
   PNG became a 362 KB icon. The 256 px size is now stored as PNG, as Windows does it since Vista; the smaller sizes
   stay bitmaps, which every program that reads icons opens. The same icon is now about a third of that size, most of
   it the 128 px size. Cursors (CUR) are written as before.
@@ -1474,20 +1474,20 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   could add instructions to the list FFmpeg joins the videos from. Those videos are now joined by encoding them;
   other names are copied as before.
 
-- **The macOS sign-in switch follows System Settings** (by @YusufMntm, #1940). Turning Filee off under Login Items &
+- **The macOS sign-in switch follows System Settings** (by @YusufMntm, #1940). Turning AnyConvert off under Login Items &
   Extensions > Allow in the Background now shows in Settings > General, and turning the switch on while macOS blocks
-  Filee says where to allow it.
+  AnyConvert says where to allow it.
 
-- **Filee Connect keeps a message the PC refused** (by @RubberDuck-OpenSourceTeam, #2017). A message sent from the
+- **AnyConvert Connect keeps a message the PC refused** (by @RubberDuck-OpenSourceTeam, #2017). A message sent from the
   phone while the connection was coming back was cleared even when the PC turned it down, with no error. It now
   stays in the box and the phone says the request failed.
 
-- **Fonts installed while Filee runs are found** (by @adgjmptw2, #2041). Filee read the installed fonts once, when it
-  started, so a font installed after the missing-fonts warning stayed on the warning until Filee was restarted. When a
-  document names a missing font, Filee now reads the installed fonts again once and checks it before warning.
+- **Fonts installed while AnyConvert runs are found** (by @adgjmptw2, #2041). AnyConvert read the installed fonts once, when it
+  started, so a font installed after the missing-fonts warning stayed on the warning until AnyConvert was restarted. When a
+  document names a missing font, AnyConvert now reads the installed fonts again once and checks it before warning.
 
 - **Cut a clip saves clips of many parts on Windows** (#2031). A clip of about 85 parts or more failed on Windows
-  before it started, because the instructions for FFmpeg were longer than Windows allows on a command line. Filee now
+  before it started, because the instructions for FFmpeg were longer than Windows allows on a command line. AnyConvert now
   hands FFmpeg a long clip's instructions in a file, as Merge videos already does, so a clip of any number of parts
   saves and plays in the preview. Only Windows needs the file: Linux and macOS keep the instructions on the command
   line, where an FFmpeg older than 7.0 (Ubuntu 24.04 and 22.04 ship 6.1 and 4.4) reads them too, and on Windows such
@@ -1501,7 +1501,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **Album art kept when a file has several pictures** (by @YusufMntm, #2046). Converting audio took the first picture
   in the file, so a FLAC with a small icon before its 1200×1200 front cover came out with only the icon, and WebP, BMP,
-  GIF and TIFF covers were dropped. Filee now keeps the front cover (or the largest picture), and turns covers that
+  GIF and TIFF covers were dropped. AnyConvert now keeps the front cover (or the largest picture), and turns covers that
   aren't JPEG or PNG into JPEG.
 
 - **Dots before the extension stay in the name** (#2051). With the usual `{name}` file name, `test.....m4a` converted
@@ -1514,7 +1514,7 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
 
 - **Long batches of camera RAW files no longer run out of memory** (#2076). Each RAW photo read left one full picture
   behind in ImageMagick's memory, so after a few hundred files every conversion failed with "cache resources
-  exhausted" until Filee was restarted. The memory is given back after each picture now.
+  exhausted" until AnyConvert was restarted. The memory is given back after each picture now.
 
 - **Table captions kept in TXT and Markdown** (by @RionHwang0, #2105). HTML to TXT, and e-books to TXT or Markdown,
   dropped the caption of a table. It is now written right before the table.
@@ -1554,11 +1554,11 @@ zh: 修复了 HTML 和 Word 转 PDF、PDF/A 表单值、PDF 页面编辑的书�
   end of the picture.
 
 - **Letters in other scripts on Linux** (#2128). The Linux package shipped a Skia graphics library without
-  fontconfig, so Filee couldn't find a font for a letter the chosen font lacks: Chinese, Japanese or Korean text in
-  CAD drawings, PDF watermarks and labels could show as empty boxes even with Noto CJK installed. Filee now uses
+  fontconfig, so AnyConvert couldn't find a font for a letter the chosen font lacks: Chinese, Japanese or Korean text in
+  CAD drawings, PDF watermarks and labels could show as empty boxes even with Noto CJK installed. AnyConvert now uses
   the system's fontconfig to find one.
 
-- **Han in Setup takes the interface language's shapes** (#2129). Filee's installer drew every Han character in the
+- **Han in Setup takes the interface language's shapes** (#2129). AnyConvert's installer drew every Han character in the
   same font, whatever its language: on a Korean Windows, Japanese and Chinese Setup showed Korean shapes, and on other
   Windows, Korean and Chinese showed Japanese ones. Setup now uses the interface language's font for Han, as the app
   does since 2.4.0.
@@ -1574,7 +1574,7 @@ ko: 새 형식: VTF, Gerber, JSON Canvas, G-code, Wisenet .nov, KuGou .krc, .nup
 ko: 새 언어: 몽골어
 ko: 변환한 뒤 원본을 휴지통으로 옮기는 옵션, 압축 정도를 매번 고르기, PDF/A 프리셋, PDF·동영상을 여러 개로 나누기
 ko: 소리 파일 자르기와 아이폰 벨소리(M4R), 동영상 합치기에 음악 넣기, 이미지 도넛에 PDF 합치기
-ko: 폴더를 다시 ZIP으로 묶고, 포터블 모드, 다운로드 프록시, Filee Connect(휴대폰과 주고받기)가 생겼어요
+ko: 폴더를 다시 ZIP으로 묶고, 포터블 모드, 다운로드 프록시, AnyConvert Connect(휴대폰과 주고받기)가 생겼어요
 ko: HWPX 줄바꿈, PPTX 제목 위치, Word 표 스타일, PDF/A 링크 등 여러 문제를 고쳤어요
 en: Security fixes: the installer no longer lets other programs abuse its admin rights, and crafted documents and archives can no longer exhaust memory or disk
 en: Preset gallery: browse and install presets other people shared, or share your own (Settings → Presets)
@@ -1583,7 +1583,7 @@ en: New formats: VTF, Gerber, JSON Canvas, G-code, Wisenet .nov, KuGou .krc, .nu
 en: New language: Mongolian
 en: Move the original to the Trash after converting, choose the compression each time, a PDF/A preset, and splitting PDFs and videos into parts
 en: Cut sounds and make iPhone ringtones (M4R), music under Merge videos, and Merge PDF on the images donut
-en: Folders zip again, plus portable mode, a proxy for Filee's downloads and Filee Connect for your phone
+en: Folders zip again, plus portable mode, a proxy for AnyConvert's downloads and AnyConvert Connect for your phone
 en: Fixes for HWPX line breaks, PPTX titles, Word table styles, PDF/A links and more
 zh: 安全修复：安装程序不再能被其他程序利用其管理员权限，构造的文档和压缩包也无法再耗尽内存或磁盘
 zh: 预设库：浏览并安装别人分享的预设，也可以分享自己的预设（设置 → 预设）
@@ -1592,33 +1592,33 @@ zh: 新格式：VTF、Gerber、JSON Canvas、G-code、Wisenet .nov、酷狗 .krc
 zh: 新语言：蒙古语
 zh: 转换后把原文件移到回收站、每次选择压缩程度、PDF/A 预设，以及把 PDF 和视频拆分成多个部分
 zh: 剪辑音频并制作 iPhone 铃声（M4R），合并视频时加入音乐，图片圆环上也有合并 PDF
-zh: 文件夹可以重新压缩为 ZIP，并新增便携模式、下载代理和 Filee Connect（与手机互传）
+zh: 文件夹可以重新压缩为 ZIP，并新增便携模式、下载代理和 AnyConvert Connect（与手机互传）
 zh: 修复了 HWPX 换行、PPTX 标题位置、Word 表格样式、PDF/A 链接等问题
 -->
 
 ### Security
 
-Fixes for three advisories: [GHSA-x2fp-2ch7-5fvx](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-x2fp-2ch7-5fvx) and [GHSA-vq2m-qq38-mxx3](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-vq2m-qq38-mxx3) (reported by @1ceS1amese, thank you), and [GHSA-vcp3-99h4-v3wx](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-vcp3-99h4-v3wx) (found in our own review). Please update.
+Fixes for three advisories: [GHSA-x2fp-2ch7-5fvx](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-x2fp-2ch7-5fvx) and [GHSA-vq2m-qq38-mxx3](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-vq2m-qq38-mxx3) (reported by @1ceS1amese, thank you), and [GHSA-vcp3-99h4-v3wx](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-vcp3-99h4-v3wx) (found in our own review). Please update.
 
 - **Setup and uninstall with admin rights:** when Setup or the uninstaller removes folders in your user profile, it no longer follows links or junctions placed there, so it can't be made to delete files elsewhere. The uninstaller now asks for admin rights before copying itself, and runs that copy only from a folder ordinary programs can't write to. The graphics libraries Setup loads are unpacked to a fresh folder each run and loaded by their full path.
-- **Files built to use up memory, disk or time:** spreadsheets, HWPX documents, MOBI e-books, deeply nested archives, re-zipped office files and PDF page contents that expand to far too much are now refused with a clear message instead of slowing Filee down or ending it. Pictures are read only by the image formats Filee needs.
+- **Files built to use up memory, disk or time:** spreadsheets, HWPX documents, MOBI e-books, deeply nested archives, re-zipped office files and PDF page contents that expand to far too much are now refused with a clear message instead of slowing AnyConvert down or ending it. Pictures are read only by the image formats AnyConvert needs.
 
 ### Preset gallery
 
-- **Presets other people made, ready to install** (#1530): **Settings → Presets → Preset gallery** shows presets shared on [filee.sh/presets](https://filee.sh/presets), each with pictures of what it does. Sort them by Hot, Best (today, this week, … all time) or New, and filter by kind, format and tag. Presets written in your language come first, and *Only in my language* hides the rest.
-- **Installing only adds.** A preset from the gallery comes in as a new preset next to yours and never replaces one. A shared donut opens only for files none of your donuts takes. Filee contacts filee.sh only while the gallery window is open.
+- **Presets other people made, ready to install** (#1530): **Settings → Presets → Preset gallery** shows presets shared on [anyconvert.sh/presets](https://anyconvert.sh/presets), each with pictures of what it does. Sort them by Hot, Best (today, this week, … all time) or New, and filter by kind, format and tag. Presets written in your language come first, and *Only in my language* hides the rest.
+- **Installing only adds.** A preset from the gallery comes in as a new preset next to yours and never replaces one. A shared donut opens only for files none of your donuts takes. AnyConvert contacts anyconvert.sh only while the gallery window is open.
 - **Warnings before you install:** a preset that replaces your originals, moves them or sends them to the Trash, overwrites files, writes or removes metadata, copies into a folder or needs a particular translation model says so first. One that replaces, moves or trashes your originals waits until you tick that you understand.
 - **Share your own:** **Export for the gallery…** on the same page checks the presets you tick the way the gallery checks them and saves a `preset.json`. Send it with 1 to 4 pictures through the submission form it opens. Passwords, folders, your own pictures and sounds, and names or places written into metadata are never part of a shared preset. Everything in the gallery is CC0: free to use, change and share, and the gallery still shows who shared it.
 
 ### Windows on ARM
 
-- **Native ARM64 downloads** (#236): the release page now has `Filee-2.5.0-win-arm64-Setup.exe` and `Filee-2.5.0-win-arm64-Portable.zip` next to the x64 files. They run natively on Snapdragon and other ARM PCs instead of under x64 emulation. An ARM64 install updates itself with the ARM64 Setup. An x64 install on an ARM PC stays x64: install the ARM64 Setup once to switch.
+- **Native ARM64 downloads** (#236): the release page now has `AnyConvert-2.5.0-win-arm64-Setup.exe` and `AnyConvert-2.5.0-win-arm64-Portable.zip` next to the x64 files. They run natively on Snapdragon and other ARM PCs instead of under x64 emulation. An ARM64 install updates itself with the ARM64 Setup. An x64 install on an ARM PC stays x64: install the ARM64 Setup once to switch.
 
 ### New tools and features
 
 - **Move the original to the Trash** (preset editor, output card; by @adnan-bhaldar, #1387): after a conversion to another format is complete, the original goes to the Recycle Bin / Trash, where you can restore it. It's off by default and never deletes for good. If the Trash refuses (a network drive, a file in use), the original stays and the result says so.
 - **Choose the compression each time** (by @Ugoyo, #1353): the four Compress tools can ask for the level when you drop files, with the size the files will roughly come to ("About 30.0 MB (70% smaller)"). It's on for them in new installs; elsewhere turn on *Ask every time* under the setting in the preset editor.
-- **PDF/A (archival)** (#1367): a new preset in the palette makes a PDF/A-2b of a PDF, or of anything Filee turns into PDF. The PDF/A box of a preset now works on every route, not only when LibreOffice writes the PDF. It needs Ghostscript; without it the result says the PDF isn't PDF/A. Links and markup that only lack the print flag are kept (by @SeoJCalive).
+- **PDF/A (archival)** (#1367): a new preset in the palette makes a PDF/A-2b of a PDF, or of anything AnyConvert turns into PDF. The PDF/A box of a preset now works on every route, not only when LibreOffice writes the PDF. It needs Ghostscript; without it the result says the PDF isn't PDF/A. Links and markup that only lack the print flag are kept (by @SeoJCalive).
 - **Split PDFs and videos into parts** (#1259): *Choose pages* and the PDF card have *Several pages per file*, every N pages or N equal parts. A video can be saved as *Several parts*, every N seconds or minutes or N equal parts, by stream copy, so it takes seconds and nothing is re-encoded (a part ends at a key frame). The command line has `--split-every` and `--split-parts`.
 - **Merge PDF:** *Use one paper size for all merged pages* fits every page to A4, Letter, A3 or the first page's size, centred and still vector (by @SeoJCalive). *Add a bookmark per source file* puts each file's bookmarks under its name (by @SeoJCalive). **Merge PDF** is back on the images donut's front, next to PDF, for new installs and *Reset to default* (#1413).
 - **PDF to XLSX on the PDF donut** (#1187, #1343): new installs and *Reset to default* get **XLSX** next to DOCX. Existing libraries can drag the XLSX chip onto the PDF donut in *Settings → Donut toolbar*.
@@ -1632,22 +1632,22 @@ Fixes for three advisories: [GHSA-x2fp-2ch7-5fvx](https://github.com/KnifeLemon/
 - **Picture sizes** (#1270): *Never enlarge* makes width × height a maximum box, one side can be left empty with *Keep aspect ratio*, and *Keep the size, lower only the quality* fits a size limit without scaling the picture down.
 - **Folders zip again** (by @Feraris20, #1345): the folders donut offers ZIP and One ZIP next to ISO again, and the folder preset editor 7Z and the TAR formats. A folders donut you changed is left as it is.
 - **UDF 2.01 for ISO images** (by @Feraris20, #1443): a choice next to Joliet in the ISO preset and `--iso-filesystem udf201`, for long names and files over 4 GB.
-- **Portable mode** (by @Feraris20, #1196): the portable ZIP, and a copy made with Setup's `/PORTABLE=1`, keep settings, presets, history, engines and logs in a `data` folder next to Filee. On its first start it offers to copy your existing data and leaves the original alone.
-- **Proxy for Filee's downloads** (*Settings → General → Network*, #879): engine downloads, update checks, OCR languages and links dragged from a browser go through it, and other programs keep their own connection. `http`, `https`, `socks4` and `socks5` work, with a user name and password if needed.
-- **Engines without internet** (#447): every engine card Filee can download has *Offline*, with *Install from downloaded files…*, *Save the files for another computer…* and *Copy download links*, and the command line has `filee engines download` and `filee engines install --from`.
-- **Engines page** (by @lightscape-jm, #867, and @adnan-bhaldar): every working engine is **Ready**, with a line saying which copy Filee uses and where, and status pills and dots have colours.
+- **Portable mode** (by @Feraris20, #1196): the portable ZIP, and a copy made with Setup's `/PORTABLE=1`, keep settings, presets, history, engines and logs in a `data` folder next to AnyConvert. On its first start it offers to copy your existing data and leaves the original alone.
+- **Proxy for AnyConvert's downloads** (*Settings → General → Network*, #879): engine downloads, update checks, OCR languages and links dragged from a browser go through it, and other programs keep their own connection. `http`, `https`, `socks4` and `socks5` work, with a user name and password if needed.
+- **Engines without internet** (#447): every engine card AnyConvert can download has *Offline*, with *Install from downloaded files…*, *Save the files for another computer…* and *Copy download links*, and the command line has `anyconvert engines download` and `anyconvert engines install --from`.
+- **Engines page** (by @lightscape-jm, #867, and @adnan-bhaldar): every working engine is **Ready**, with a line saying which copy AnyConvert uses and where, and status pills and dots have colours.
 - **WeasyPrint** (Windows; by @Ugoyo, #1403): an optional engine in *Settings → Engines* that prints HTML, Markdown and e-mails to PDF as a browser does. It loads only pictures beside the document.
-- **Filee Connect** (by @rohitLovesKrishna): send text and files between Filee and a phone on the same Wi-Fi, through a QR code or a PIN, with nothing going through the internet. New installs open it with Ctrl + Alt + click where there is no file (Option + Shift + click on macOS); others add the gesture *Modifier + mouse click (Filee Connect)* in *Settings → Shortcuts*.
+- **AnyConvert Connect** (by @rohitLovesKrishna): send text and files between AnyConvert and a phone on the same Wi-Fi, through a QR code or a PIN, with nothing going through the internet. New installs open it with Ctrl + Alt + click where there is no file (Option + Shift + click on macOS); others add the gesture *Modifier + mouse click (AnyConvert Connect)* in *Settings → Shortcuts*.
 - **Donut labels** (by @lightscape-jm, #870, #871, #872): names stay inside their slice and are shortened with "…" rather than run over. Slices can show icons (*Show*: Auto, Icon & text, Text only, Icon only), a group's ring grows with the donut, and its names follow the curve.
 - **Donut toolbar editor** (by @lightscape-jm, #873): *Edit Donut Size* shows the real donut on screen while you move the sliders, the sliders no longer stick, and groups open like folders.
 - **A gesture per face** (#195): each gesture in *Settings → Shortcuts* can open the donut on its front or its back (*Opens on*), for example Ctrl + drag for the front and Ctrl + Shift + drag for the back.
-- **Use the system font** (*Settings → Theme*, #1065): draw Filee in Segoe UI, San Francisco or your Linux desktop's font.
+- **Use the system font** (*Settings → Theme*, #1065): draw AnyConvert in Segoe UI, San Francisco or your Linux desktop's font.
 - **Translate:** Ukrainian, Persian, Vietnamese and Bengali are target languages (#1344).
 - **Save button feedback** (*Settings → Presets*; by @Feraris20, #1505): a green tick after saving or a red cross when it fails, with the reason beside it.
 - **Notifications** (by @Feraris20): error messages can be selected, scrolled and copied with a Copy button. Notifications that don't fit wait their turn with an "N more" count.
 - **Extraction presets** (by @SeoJCalive, #1091): the donut centre and the Available presets tooltip say when a preset will only do an ordinary conversion for these files.
 - **New language:** Монгол (Mongolian, by @xGARIDx), in the app and in Setup.
-- **macOS:** the menu bar icon is one colour that follows the menu bar, like the system icons; *Show the menu bar icon in colour* brings the old one back (#724). The disk image window shows where to drag Filee (by @SeoJCalive).
+- **macOS:** the menu bar icon is one colour that follows the menu bar, like the system icons; *Show the menu bar icon in colour* brings the old one back (#724). The disk image window shows where to drag AnyConvert (by @SeoJCalive).
 - **Linux:** a [Yazi](https://github.com/sxyazi/yazi) plugin in `installer/linux/yazi` converts from the terminal file manager (by @manish0467). INSTALL.txt lists the Arch Linux packages (by @manish0467).
 - **xplorer²** counts as a file manager for gestures (#1424).
 
@@ -1657,7 +1657,7 @@ Fixes for three advisories: [GHSA-x2fp-2ch7-5fvx](https://github.com/KnifeLemon/
 - **Gerber PCB layers** (by @Ugoyo): copper, mask, silkscreen and outline layers become SVG, vector PDF, pictures and DXF/DWG at their real size.
 - **JSON Canvas** (Obsidian `.canvas`; by @Ugoyo): boards become SVG, PDF and pictures in Obsidian's look, and Markdown of their text.
 - **G-code** (`.gcode`, `.gco`, `.ngc`; by @Ugoyo): the toolpath of a 3D print or CNC job from above or isometric, or the slicer's preview picture.
-- **GIMP `.xcf` and Paint.NET `.pdn`** (by @Ugoyo): read and written by Filee itself, merged as GIMP and Paint.NET show them, with layers kept between XCF, PDN and PSD.
+- **GIMP `.xcf` and Paint.NET `.pdn`** (by @Ugoyo): read and written by AnyConvert itself, merged as GIMP and Paint.NET show them, with layers kept between XCF, PDN and PSD.
 - **Windows animated cursors (`.ani`)** (by @Ugoyo, #1365) become animated GIF, APNG or WebP, or their first frame.
 - **Security camera recordings** (by @Ugoyo): Wisenet WAVE / Nx Witness exports (`.nov`; password-protected ones are refused with a clear message) and Hikvision SD-card recordings with mu-law sound.
 - **KuGou lyrics (`.krc`)** (by @cre8ive-marketing, #1296) convert to LRC, SRT and the other subtitle formats.
@@ -1693,17 +1693,17 @@ Fixes for three advisories: [GHSA-x2fp-2ch7-5fvx](https://github.com/KnifeLemon/
 <!-- update
 level: recommended
 ko: LibreOffice 엔진을 받을 때 "404 (Not Found)"로 실패하던 문제를 고쳤어요
-ko: 엔진 다운로드 주소가 사라져도 Filee 미러에서 받아요
+ko: 엔진 다운로드 주소가 사라져도 AnyConvert 미러에서 받아요
 en: Fixed the LibreOffice engine download failing with "404 (Not Found)"
-en: Engine downloads now come from Filee's mirror when their own link stops working
+en: Engine downloads now come from AnyConvert's mirror when their own link stops working
 zh: 修复了下载 LibreOffice 引擎时出现 "404 (Not Found)" 的问题
-zh: 引擎的下载链接失效时，改从 Filee 的镜像下载
+zh: 引擎的下载链接失效时，改从 AnyConvert 的镜像下载
 -->
 
 A fix for engine downloads, on top of 2.4.0.
 
-- **LibreOffice downloads again** (#1474). LibreOffice took version 26.2.6 out of its "stable" download folder when 26.2.7 came out, so installing LibreOffice in **Settings → Engines** failed with *"Response status code does not indicate success: 404 (Not Found)"* on Windows and macOS. Filee now downloads the same 26.2.6 build from LibreOffice's permanent archive.
-- **A backup for every engine download.** When an engine's own download link stops working, times out or serves a different file, Filee now takes the same file from its own mirror (`dl.filee.sh`). Every file is still checked against the checksum Filee was built with, so the mirror can only ever hand out that exact file.
+- **LibreOffice downloads again** (#1474). LibreOffice took version 26.2.6 out of its "stable" download folder when 26.2.7 came out, so installing LibreOffice in **Settings → Engines** failed with *"Response status code does not indicate success: 404 (Not Found)"* on Windows and macOS. AnyConvert now downloads the same 26.2.6 build from LibreOffice's permanent archive.
+- **A backup for every engine download.** When an engine's own download link stops working, times out or serves a different file, AnyConvert now takes the same file from its own mirror (`dl.anyconvert.sh`). Every file is still checked against the checksum AnyConvert was built with, so the mirror can only ever hand out that exact file.
 
 ## 2.4.0
 
@@ -1746,13 +1746,13 @@ zh: 新语言：孟加拉语、波斯语
 
 ### Security
 
-Fixes for two advisories, [GHSA-gw2f-hq9g-3jc2](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-gw2f-hq9g-3jc2) (reported by @indhuchocky-bit) and [GHSA-hfq7-46jj-38qw](https://github.com/KnifeLemon/Filee/security/advisories/GHSA-hfq7-46jj-38qw) (reported by @jojofox0815 and @indhuchocky-bit). Thank you both. Please update.
+Fixes for two advisories, [GHSA-gw2f-hq9g-3jc2](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-gw2f-hq9g-3jc2) (reported by @indhuchocky-bit) and [GHSA-hfq7-46jj-38qw](https://github.com/BSFrameWorks5253/AnyConvert/security/advisories/GHSA-hfq7-46jj-38qw) (reported by @jojofox0815 and @indhuchocky-bit). Thank you both. Please update.
 
-- **Updates:** from this version on, the updater checks a signature over the release's checksums with a key kept in Filee, and checks the publisher of the installer it downloaded.
+- **Updates:** from this version on, the updater checks a signature over the release's checksums with a key kept in AnyConvert, and checks the publisher of the installer it downloaded.
 - **Pictures and links in documents:** HTML, Markdown and Pandoc documents only take pictures and style sheets from their own folder, and network shares are refused. LibreOffice gets a copy without outside links, and its macro and link settings are fixed for each conversion. If a document has macros, you get a notice that they weren't run.
 - **Links dropped from a browser:** downloads refuse this computer and the local network on every redirect. A new setting, *Allow links to this computer and the local network*, lifts this if you need it.
 - **Downloaded files:** Mark of the Web now stays on downloads, unpacked files and converted results, and on an archive packed from marked files ("One ZIP" and the other pack-into-one presets).
-- **Files built to do damage:** documents, e-books and archives that unpack to far too much, or are nested far too deep, are refused with a clear message instead of filling the disk or memory or ending Filee.
+- **Files built to do damage:** documents, e-books and archives that unpack to far too much, or are nested far too deep, are refused with a clear message instead of filling the disk or memory or ending AnyConvert.
 - **Links on disk:** watch folders don't follow or convert symbolic links and junctions, and folder deletes and merges don't write through them.
 
 ### New tools and features
@@ -1767,7 +1767,7 @@ Fixes for two advisories, [GHSA-gw2f-hq9g-3jc2](https://github.com/KnifeLemon/Fi
 - **Show output format** (*Settings → Donut toolbar → Edit Donut Size*; by @lightscape-jm): turn it off to show only the slice names. It's on by default.
 - **New languages:** বাংলা (Bengali, by @fluentmoheshwar) and فارسی (Persian, by @nimazerobit).
 - **Engines page** (by @adnan-bhaldar): dragging an engine card is animated, with an outlined slot and a smaller copy that follows the pointer, and only the drag handle shows the move cursor. It follows *Reduce animations*.
-- **Settings → General** (by @adnan-bhaldar): the Settings folder card says what Filee keeps there, and each button of the Presets and toolbars card has an icon and a short description. *Clear history* and *Clear* on the Triggers page use the danger style.
+- **Settings → General** (by @adnan-bhaldar): the Settings folder card says what AnyConvert keeps there, and each button of the Presets and toolbars card has an icon and a short description. *Clear history* and *Clear* on the Triggers page use the danger style.
 - **Add background** (pictures, palette; by @lightscape-jm): set pictures on a gradient, a colour or a picture of your own, with padding, rounded corners, a soft shadow and a canvas shape.
 - **File list on the Home page** (by @arielsrossi): files dropped on the Home page collect in a list with previews. Drag them or use the keyboard to set their order, then choose an action. A merge started from the list keeps its order.
 - **Split PDF asks for the pages:** drop a PDF and type a range like `1-3, 8, 12-`, then choose one PDF or one file per page. Other PDF presets can turn on "Ask every time" too, and the command line has `--pages`.
@@ -1801,15 +1801,15 @@ Fixes for two advisories, [GHSA-gw2f-hq9g-3jc2](https://github.com/KnifeLemon/Fi
 - **Cut a clip** (by @SeoJCalive): a clip with music plays its preview again.
 - **Accent colours:** text on an accent fill now takes the colour with the better contrast, in every control and state. The default lavender and most accents now have dark text on buttons and checks.
 - **Donut toolbar** (by @lightscape-jm): changing profile or resetting while holding a slice can no longer remove or move the wrong preset.
-- **Selecting many files in Explorer:** the launches of one selection make one donut, and none of them are lost, also on macOS and Linux. On macOS and Linux one error can no longer lose the launches waiting in line or stop Filee from taking new ones (by @lightscape-jm).
+- **Selecting many files in Explorer:** the launches of one selection make one donut, and none of them are lost, also on macOS and Linux. On macOS and Linux one error can no longer lose the launches waiting in line or stop AnyConvert from taking new ones (by @lightscape-jm).
 - **Donut toolbar editor** (by @lightscape-jm): a drag whose release got lost ends instead of staying on screen and acting on the next press.
 - **Points to CSV** (by @mertkayacs): an attribute named like a geometry column (`wkt`, `shape`, …) no longer takes over the points' position when the CSV is read back.
 - **Logs** are kept for 14 days instead of 7, so a log is still there when you report a problem a week later.
 - **Theme** (by @adnan-bhaldar): the number box's up and down buttons have a rounded hover, and the toggle switch track stays round at any Softness.
-- **Windows on ARM64:** Filee draws with the graphics card by default, so it scrolls smoothly. Set `FILEE_RENDERING=auto` to go back to the old choice.
+- **Windows on ARM64:** AnyConvert draws with the graphics card by default, so it scrolls smoothly. Set `ANYCONVERT_RENDERING=auto` to go back to the old choice.
 - **Watch folders:** a file is converted once its data has arrived, and a file that failed gets one more try.
-- **Uninstaller:** it reaches the signed-in user's Filee and never reports success with Filee left behind.
-- **Fonts:** Han text is drawn in the font of the interface language, and Filee uses less memory while it waits in the tray, because fonts now load when needed.
+- **Uninstaller:** it reaches the signed-in user's AnyConvert and never reports success with AnyConvert left behind.
+- **Fonts:** Han text is drawn in the font of the interface language, and AnyConvert uses less memory while it waits in the tray, because fonts now load when needed.
 - **macOS:** a move after the release no longer starts a second drag. The *Ask every time* save dialog opens on the full-screen Space you're in instead of switching to the desktop, and Option+drag no longer ends Show Desktop (by @AzrielTheHellrazor).
 - **Linux:** Fedora 45 and GNOME 51 are supported (by @yanscholze). Hyprland window rules for the donut come with the package, and INSTALL.txt shows how to turn them on (by @manish0467).
 
@@ -1882,7 +1882,7 @@ zh: 修复了 Ubuntu 22.04 上 OCR → PDF 失败、DOCX → PDF 卡住、动图
 
 ### Command line
 
-- `filee engines` lists, installs and removes the optional engines; `formats` and `presets` take `--json`.
+- `anyconvert engines` lists, installs and removes the optional engines; `formats` and `presets` take `--json`.
 
 ### Fixes
 
@@ -1891,7 +1891,7 @@ zh: 修复了 Ubuntu 22.04 上 OCR → PDF 失败、DOCX → PDF 卡住、动图
 - Removing an engine in use no longer leaves it half deleted; interrupted downloads leave no partial files.
 - PDF → Word keeps ruled tables whose text runs past a cell, table-of-contents leaders and line spacing.
 - macOS: the donut opens and flips while another app holds Secure Input; the donut window class is restored.
-- Windows on ARM: `FILEE_RENDERING=gpu`, `vulkan` or `wgl` to try the GPU on Snapdragon PCs.
+- Windows on ARM: `ANYCONVERT_RENDERING=gpu`, `vulkan` or `wgl` to try the GPU on Snapdragon PCs.
 - The installer shows the new rounded logo, and its "What's new" pictures as still images.
 
 ## 2.2.0
@@ -1917,7 +1917,7 @@ en: Resize to an exact width and height, or enlarge pictures to a minimum short 
 en: A size limit in MB, and ready-made presets for email, Discord, WhatsApp and Instagram
 en: Undo a conversion on Home, choose where to save each time, and the window remembers its size and place
 en: Split archives (.001), .dav and .m4s videos, .fon fonts, Garmin FIT, .ini and .sql files: 268 formats in all
-en: DWG and DXF in black and white or grayscale, and Filee in German
+en: DWG and DXF in black and white or grayscale, and AnyConvert in German
 en: Fixed long calibre conversions stopping after 10 minutes, a stuttering mouse while converting, and spaces in Chinese OCR text
 en: Fixed engines not installing when AppData is on another drive, the donut missing over full-screen apps on macOS, and more
 zh: 编辑图片：每次在窗口中选择尺寸、格式和旋转方向
@@ -1950,7 +1950,7 @@ es: Cambia el tamaño a un ancho y un alto exactos, o amplía las imágenes hast
 es: Un límite de tamaño en MB y ajustes listos para correo, Discord, WhatsApp e Instagram
 es: Deshaz una conversión desde Inicio, elige dónde guardar cada vez, y la ventana recuerda su tamaño y posición
 es: Archivos divididos (.001), vídeos .dav y .m4s, fuentes .fon, Garmin FIT, archivos .ini y .sql: 268 formatos en total
-es: DWG y DXF en blanco y negro o escala de grises, y Filee en alemán
+es: DWG y DXF en blanco y negro o escala de grises, y AnyConvert en alemán
 es: Corregidas las conversiones largas de calibre que se cortaban a los 10 minutos, los tirones del ratón al convertir y los espacios en el texto chino del OCR
 es: Corregidos los motores que no se instalaban con AppData en otra unidad, el menú circular que no salía sobre apps a pantalla completa en macOS, y más
 hi: इमेज संपादित करें: हर बार एक विंडो में आकार, फ़ॉर्मैट और घुमाव चुनें
@@ -2005,7 +2005,7 @@ pt-BR: Redimensione para largura e altura exatas, ou amplie imagens até um lado
 pt-BR: Um limite de tamanho em MB e predefinições prontas para e-mail, Discord, WhatsApp e Instagram
 pt-BR: Desfaça uma conversão no Início, escolha onde salvar toda vez, e a janela lembra o tamanho e a posição
 pt-BR: Arquivos divididos (.001), vídeos .dav e .m4s, fontes .fon, Garmin FIT, arquivos .ini e .sql: 268 formatos no total
-pt-BR: DWG e DXF em preto e branco ou tons de cinza, e o Filee em alemão
+pt-BR: DWG e DXF em preto e branco ou tons de cinza, e o AnyConvert em alemão
 pt-BR: Corrigidos conversões longas do calibre interrompidas após 10 minutos, o mouse travando durante a conversão e espaços no texto chinês do OCR
 pt-BR: Corrigidos motores que não instalavam com o AppData em outra unidade, o menu circular sumido sobre apps em tela cheia no macOS, e mais
 de: Bilder bearbeiten: Größe, Format und Drehung jedes Mal in einem Fenster wählen
@@ -2016,7 +2016,7 @@ de: Auf genaue Breite und Höhe skalieren oder Bilder bis zu einer Mindestlänge
 de: Ein Größenlimit in MB und fertige Vorlagen für E-Mail, Discord, WhatsApp und Instagram
 de: Konvertierungen auf der Startseite rückgängig machen, den Speicherort jedes Mal wählen, und das Fenster merkt sich Größe und Position
 de: Geteilte Archive (.001), .dav- und .m4s-Videos, .fon-Schriften, Garmin FIT, .ini- und .sql-Dateien: insgesamt 268 Formate
-de: DWG und DXF in Schwarzweiß oder Graustufen, und Filee spricht jetzt Deutsch
+de: DWG und DXF in Schwarzweiß oder Graustufen, und AnyConvert spricht jetzt Deutsch
 de: Behoben: lange calibre-Konvertierungen brachen nach 10 Minuten ab, die Maus ruckelte beim Konvertieren, Leerzeichen in chinesischem OCR-Text
 de: Behoben: Module ließen sich nicht installieren, wenn AppData auf einem anderen Laufwerk liegt, das Ringmenü fehlte über Vollbild-Apps unter macOS, und mehr
 th: แก้ไขรูปภาพ: เลือกขนาด ฟอร์แมต และการหมุนในหน้าต่างได้ทุกครั้ง
@@ -2050,7 +2050,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   GIF, BMP, TIFF or ICO), **Resize** (original size, percent, long edge or width, with the first picture's size before
   and after), **Rotate**, **Flip**, **Grayscale**, and **Quality** for JPG, WEBP, AVIF and HEIC. Enter converts, Esc
   closes. The results are ordinary conversions named `{name}_edited`, and the window opens with your last choices next
-  time. Kept in the same format, a picture Filee can only read (camera RAW, DICOM …) is written as PNG. The window
+  time. Kept in the same format, a picture AnyConvert can only read (camera RAW, DICOM …) is written as PNG. The window
   doesn't offer the new exact width × height or minimum short edge; those are in the preset editor. An updated library
   gets the slice after Half size when that slice is still on the front and the front has room.
 - **Pixelate / blur.** The slice after Edit pictures covers parts of a picture (names, faces, phone numbers in a
@@ -2058,7 +2058,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   in the Crop window. Choose **Pixelate** or **Blur** and a strength. **Enter** saves, **Esc** closes, **Delete**
   removes the selected frame, **R** clears them all, **P** / **B** switch the cover, **+** / **−** change the strength,
   and Ctrl+Z / Ctrl+Y undo and redo. With several pictures, **Hide & Next** and **Skip** go through them, and the
-  frames carry on to the next picture. Each picture is saved as `{name}_hidden` in its own format (PNG for one Filee can
+  frames carry on to the next picture. Each picture is saved as `{name}_hidden` in its own format (PNG for one AnyConvert can
   only read). The covered parts can't be brought back from the result: pixelate averages squares and blur averages
   before it blurs, both at least 2 % of the picture's shorter side, and the small previews a file keeps of the original
   (EXIF thumbnail, Photoshop and XMP previews) are removed. Animated and multi-page pictures can't be opened. An
@@ -2067,7 +2067,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   an ID card as one JPG to upload. Drop two or more pictures on the slice and the merge order window opens with a
   layout card: **Top to bottom** or **Side by side**, **Same width** (**Same height**) so the edges line up, a **Gap**
   in pixels, and a **Background** colour or **Transparent** (white for JPG). Your choices are kept in the preset. The
-  result is named after the first picture, `{name}_merged`, in its format (PNG when Filee can only read it), and the
+  result is named after the first picture, `{name}_merged`, in its format (PNG when AnyConvert can only read it), and the
   preset's resize, quality and size limit apply to it. A merge over 200 megapixels is refused with its size. The slice
   is on the back of the images donut before Merge PDF, in GIF's place; GIF stays in the preset list and on the video
   donut. An updated library gets it in a free slot of that face, else in GIF's place, unless you laid the face out
@@ -2094,7 +2094,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   edited or overwritten since is never moved. With *Replace the original*, the originals are already in the Recycle
   Bin / Trash and stay there. Conversions from before 2.2.0, and results that are a folder, have no Undo.
 - **Ask every time** (issue #521, by @cre8ive-marketing). A preset's **Save to** can be *Ask every time*. From the
-  donut, Filee then asks for a file name (one result) or a folder (several results, once for the whole batch),
+  donut, AnyConvert then asks for a file name (one result) or a folder (several results, once for the whole batch),
   starting in the source's folder; Cancel converts nothing. Watch folders and the command line save next to the source,
   and files dragged from a browser still go to the download folder.
 - **Profile order** (issue #522). Settings → Donut toolbar has **Move up** / **Move down** arrows under the profile
@@ -2123,7 +2123,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   turn into a black block. Grayscale darkens light lines, such as yellow, enough to read. PDF and SVG stay vector.
 - **What a preset takes** (issue #548, by @SeoJCalive). In Settings → Donut toolbar, hovering a chip under *Available
   presets* shows what it makes and which formats it takes, by kind; hold Shift for the whole list.
-- **German** (by @deinzooshop). Filee and Setup speak German, and pick it when Windows, macOS or Linux is set to German
+- **German** (by @deinzooshop). AnyConvert and Setup speak German, and pick it when Windows, macOS or Linux is set to German
   (Germany, Austria, Switzerland …). A language picked in Settings stays as it is.
 
 ### Improved
@@ -2148,7 +2148,7 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   space; spaces next to Latin letters and digits stay, and Korean keeps its spaces.
 - A long calibre conversion (a 300 MB CHM → PDF) was stopped after 10 minutes (issue #651). calibre now runs as long as
   it shows progress, and is stopped only after 10 minutes without any, with a message saying so.
-- On Windows, the mouse could stutter or freeze while Filee converted, and Filee could crash when quitting (issues
+- On Windows, the mouse could stutter or freeze while AnyConvert converted, and AnyConvert could crash when quitting (issues
   #511, #528, by @cre8ive-marketing). The gesture hook now answers first, and every engine runs at a lower priority.
 - LibreOffice and calibre failed to install when a folder on the way, such as `AppData\Local`, was moved to another
   drive through a link (Windows Installer error 1620; issue #527, by @cre8ive-marketing). When Windows Installer still
@@ -2162,19 +2162,19 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   pictures count.
 - A picture resized small and saved as ICO held larger sizes blown up from it. It now holds that size and the smaller
   ones.
-- A Setup file cut short by an unfinished download said "Filee is not installed in …" as if it were the uninstaller
-  (issue #599). It now says the file is incomplete and to download it again from filee.sh.
-- On Windows, apps that cover the desktop with their own icon layer hid the desktop from Filee, so the drag gesture
+- A Setup file cut short by an unfinished download said "AnyConvert is not installed in …" as if it were the uninstaller
+  (issue #599). It now says the file is incomplete and to download it again from anyconvert.sh.
+- On Windows, apps that cover the desktop with their own icon layer hid the desktop from AnyConvert, so the drag gesture
   and the selection shortcut did nothing there (by @Cafunw). Windows that belong to the desktop now count as the
   desktop.
-- On macOS, a Finder alias dropped on the donut or selected in Finder was refused; Filee converts the file it points
+- On macOS, a Finder alias dropped on the donut or selected in Finder was refused; AnyConvert converts the file it points
   to, as it does with Windows shortcuts (by @mendax-iitm).
 - On macOS, the donut didn't show when dragging over a full-screen window, such as full-screen Finder (issue #251, by
   @mendax-iitm).
-- On Linux, Filee crashed at start with `FILEE_USE_WAYLAND=1` (native Wayland) (by @mahaveergurjar).
+- On Linux, AnyConvert crashed at start with `ANYCONVERT_USE_WAYLAND=1` (native Wayland) (by @mahaveergurjar).
 - On KDE Plasma with Wayland, the donut opened from the file manager's menu could appear on another Activity or
-  virtual desktop and switch to it (issue #557, by @cre8ive-marketing). After updating Filee, upgrade the KWin script
-  as installer/linux/INSTALL.txt says (`--upgrade` instead of `--install`), then turn "Filee donut" off and on again in
+  virtual desktop and switch to it (issue #557, by @cre8ive-marketing). After updating AnyConvert, upgrade the KWin script
+  as installer/linux/INSTALL.txt says (`--upgrade` instead of `--install`), then turn "AnyConvert donut" off and on again in
   System Settings → Window Management → KWin Scripts.
 - On Linux, the flip arrow in the donut's hub hint showed as a box. The donut draws it now, the same on every system
   (issue #554, by @cre8ive-marketing).
@@ -2182,14 +2182,14 @@ tr: AppData başka bir sürücüdeyken dönüştürme motorlarının kurulamamas
   calendar whose time zones have offsets in seconds failed to convert (by @Stamina9).
 - vCard: a name with a long run of combining accents was written with a line over the 75-byte limit (by @Stamina9).
 - In Watch folders, a rule that was off read "On Off" beside its switch (issue #524, by @cre8ive-marketing).
-- `filee watch --help` gave 2 seconds as the default settle time everywhere; on Linux and macOS it's 5 (by
+- `anyconvert watch --help` gave 2 seconds as the default settle time everywhere; on Linux and macOS it's 5 (by
   @Blackspirits).
 
 ## 2.1.0
 
 <!-- update
 level: recommended
-ko: Windows용 파일에 코드 서명이 들어가서 스마트 앱 컨트롤이나 백신이 Filee를 막는 일이 줄어요
+ko: Windows용 파일에 코드 서명이 들어가서 스마트 앱 컨트롤이나 백신이 AnyConvert를 막는 일이 줄어요
 ko: 스캔본과 그림의 글자를 인식(OCR)해서 검색되는 PDF와 편집할 수 있는 문서로 만들어요
 ko: 사진·동영상·오디오를 압축하고 합치고 정보를 지울 수 있고, 동영상에서 클립을 잘라 낼 수 있어요
 ko: PDF 페이지를 편집하고, 어떤 PDF에든 워터마크·쪽 번호·암호를 넣을 수 있어요
@@ -2198,9 +2198,9 @@ ko: PDF로 저장하기 전에 스프레드시트 페이지를 배치하고, 저
 ko: 원본 바꾸기를 켜면 결과가 원본 자리에 들어가고 원본은 휴지통으로 가요
 ko: FITS 천체 사진, iCalendar, HAR, USM 게임 동영상, 자수·플로터 파일을 지원하고 CAD 레이아웃마다 PDF 한 쪽을 만들어요
 ko: 프랑스어, 번체 중국어, 네팔어, 태국어, 튀르키예어, 유럽 포르투갈어와 Material You 테마, 창 크기 조절을 지원해요
-ko: Linux에서는 Filee 안에서 업데이트하고, GNOME·Hyprland Wayland에서 끌기 제스처를 쓸 수 있어요(실험 기능)
+ko: Linux에서는 AnyConvert 안에서 업데이트하고, GNOME·Hyprland Wayland에서 끌기 제스처를 쓸 수 있어요(실험 기능)
 ko: 중국어 텍스트가 한글로 읽히던 문제, Word 기호가 빠지던 문제, 트레이에서 창이 두 개 뜨던 문제 등을 고쳤어요
-en: Windows files are now code-signed, so Smart App Control and antivirus programs block Filee less often
+en: Windows files are now code-signed, so Smart App Control and antivirus programs block AnyConvert less often
 en: Recognize text in scans and pictures (OCR): searchable PDFs and documents you can edit
 en: Compress, merge and clean up photos, videos and audio, and cut a clip out of a video
 en: Edit PDF pages, and add a watermark, page numbers or a password to any PDF
@@ -2209,9 +2209,9 @@ en: Lay out spreadsheet pages before saving a PDF, and choose the AutoCAD versio
 en: Replace the original: the result takes its place and the original goes to the Recycle Bin
 en: FITS astrophotos, iCalendar, HAR, USM game videos, embroidery and plotter files, and a PDF page per CAD layout
 en: French, Traditional Chinese, Nepali, Thai, Turkish and European Portuguese, a Material You theme and window zoom
-en: Linux: updates from inside Filee, and drag gestures on GNOME and Hyprland Wayland (experimental)
+en: Linux: updates from inside AnyConvert, and drag gestures on GNOME and Hyprland Wayland (experimental)
 en: Fixed Chinese text read as Korean, missing Word symbols, a second window from the tray and more
-zh: Windows 文件现已带有代码签名，智能应用控制和杀毒软件拦截 Filee 的情况会更少
+zh: Windows 文件现已带有代码签名，智能应用控制和杀毒软件拦截 AnyConvert 的情况会更少
 zh: 识别扫描件和图片中的文字（OCR），生成可搜索的 PDF 和可编辑的文档
 zh: 可以压缩、合并照片、视频和音频并清除其元数据，还能从视频中剪出片段
 zh: 可以编辑 PDF 页面，并为任意 PDF 添加水印、页码或密码
@@ -2220,9 +2220,9 @@ zh: 保存为 PDF 前可以排版电子表格页面，还可以选择保存的 A
 zh: 替换原文件：结果放到原文件的位置，原文件移到回收站
 zh: 支持 FITS 天文照片、iCalendar、HAR、USM 游戏视频、刺绣和绘图仪文件，CAD 的每个布局各成一页 PDF
 zh: 新增法语、繁体中文、尼泊尔语、泰语、土耳其语和欧洲葡萄牙语界面，以及 Material You 主题和窗口缩放
-zh: Linux：可在 Filee 内直接更新，并支持 GNOME 和 Hyprland Wayland 上的拖动手势（实验性）
+zh: Linux：可在 AnyConvert 内直接更新，并支持 GNOME 和 Hyprland Wayland 上的拖动手势（实验性）
 zh: 修复了中文文本被读成韩文、Word 符号丢失、从托盘打开两个窗口等问题
-pl: Pliki dla Windows są teraz podpisane cyfrowo, więc Inteligentna kontrola aplikacji i antywirusy rzadziej blokują Filee
+pl: Pliki dla Windows są teraz podpisane cyfrowo, więc Inteligentna kontrola aplikacji i antywirusy rzadziej blokują AnyConvert
 pl: Rozpoznawanie tekstu w skanach i obrazach (OCR): przeszukiwalne pliki PDF i dokumenty do edycji
 pl: Kompresja, łączenie i czyszczenie zdjęć, wideo i dźwięku oraz wycinanie klipu z wideo
 pl: Edycja stron PDF oraz znak wodny, numery stron lub hasło w każdym pliku PDF
@@ -2231,9 +2231,9 @@ pl: Układ stron arkusza przed zapisem do PDF i wybór wersji AutoCAD przy zapis
 pl: Zastąp oryginał: wynik zajmuje jego miejsce, a oryginał trafia do Kosza
 pl: Zdjęcia astronomiczne FITS, iCalendar, HAR, filmy z gier USM, pliki hafciarskie i plotterowe oraz strona PDF na każdy układ CAD
 pl: Język francuski, chiński tradycyjny, nepalski, tajski, turecki i portugalski europejski, motyw Material You i powiększanie okien
-pl: Linux: aktualizacje z poziomu Filee i gesty przeciągania w GNOME i Hyprland na Wayland (eksperymentalne)
+pl: Linux: aktualizacje z poziomu AnyConvert i gesty przeciągania w GNOME i Hyprland na Wayland (eksperymentalne)
 pl: Poprawiono chiński tekst odczytywany jako koreański, znikające symbole z Worda, drugie okno z zasobnika i więcej
-es: Los archivos de Windows ahora están firmados, así que Control inteligente de aplicaciones y los antivirus bloquean Filee con menos frecuencia
+es: Los archivos de Windows ahora están firmados, así que Control inteligente de aplicaciones y los antivirus bloquean AnyConvert con menos frecuencia
 es: Reconoce el texto de escaneos e imágenes (OCR): PDF con búsqueda y documentos editables
 es: Comprime, une y limpia fotos, vídeos y audio, y recorta un clip de un vídeo
 es: Edita páginas de PDF y añade una marca de agua, números de página o una contraseña a cualquier PDF
@@ -2242,9 +2242,9 @@ es: Prepara las páginas de una hoja de cálculo antes de guardarla en PDF, y el
 es: Reemplazar el original: el resultado ocupa su lugar y el original va a la Papelera
 es: Astrofotos FITS, iCalendar, HAR, vídeos de juegos USM, archivos de bordado y de plóter, y una página de PDF por presentación de CAD
 es: Francés, chino tradicional, nepalí, tailandés, turco y portugués europeo, un tema Material You y zoom de ventanas
-es: Linux: actualizaciones desde Filee y gestos de arrastre en GNOME e Hyprland con Wayland (experimental)
+es: Linux: actualizaciones desde AnyConvert y gestos de arrastre en GNOME e Hyprland con Wayland (experimental)
 es: Corregidos el texto chino leído como coreano, los símbolos de Word que faltaban, una segunda ventana desde la bandeja y más
-hi: Windows की फ़ाइलें अब कोड-साइन की हुई हैं, इसलिए स्मार्ट ऐप कंट्रोल और एंटीवायरस Filee को कम रोकते हैं
+hi: Windows की फ़ाइलें अब कोड-साइन की हुई हैं, इसलिए स्मार्ट ऐप कंट्रोल और एंटीवायरस AnyConvert को कम रोकते हैं
 hi: स्कैन और चित्रों का टेक्स्ट पहचानें (OCR): खोजने योग्य PDF और संपादन योग्य दस्तावेज़
 hi: फ़ोटो, वीडियो और ऑडियो को कंप्रेस करें, जोड़ें और उनका मेटाडेटा हटाएँ, और वीडियो से क्लिप काटें
 hi: PDF के पेज संपादित करें, और किसी भी PDF में वॉटरमार्क, पेज नंबर या पासवर्ड जोड़ें
@@ -2253,7 +2253,7 @@ hi: PDF सहेजने से पहले स्प्रेडशीट �
 hi: मूल फ़ाइल बदलें: परिणाम उसकी जगह लेता है और मूल फ़ाइल रीसायकल बिन में जाती है
 hi: FITS खगोल फ़ोटो, iCalendar, HAR, USM गेम वीडियो, कढ़ाई और प्लॉटर फ़ाइलें, और हर CAD लेआउट का एक PDF पेज
 hi: फ़्रेंच, पारंपरिक चीनी, नेपाली, थाई, तुर्की और यूरोपीय पुर्तगाली भाषाएँ, Material You थीम और विंडो ज़ूम
-hi: Linux: Filee के अंदर से अपडेट, और GNOME व Hyprland Wayland पर ड्रैग जेस्चर (प्रायोगिक)
+hi: Linux: AnyConvert के अंदर से अपडेट, और GNOME व Hyprland Wayland पर ड्रैग जेस्चर (प्रायोगिक)
 hi: चीनी टेक्स्ट का कोरियाई पढ़ा जाना, Word के गायब चिह्न, ट्रे से दूसरी विंडो खुलना और कई गड़बड़ियाँ ठीक की गईं
 ja: Windows 版のファイルにコード署名が付き、スマート アプリ コントロールやウイルス対策ソフトに止められにくくなりました
 ja: スキャンや画像の文字を認識（OCR）して、検索できる PDF や編集できる文書にできます
@@ -2264,9 +2264,9 @@ ja: PDF に保存する前に表計算のページをレイアウトでき、保
 ja: 元のファイルを置き換える：結果がその場所に入り、元のファイルはごみ箱へ移ります
 ja: FITS の天体写真、iCalendar、HAR、USM のゲーム動画、刺しゅう・プロッターのファイルに対応し、CAD のレイアウトごとに PDF のページを作ります
 ja: フランス語、繁体字中国語、ネパール語、タイ語、トルコ語、ヨーロッパ・ポルトガル語、Material You テーマ、ウィンドウの拡大・縮小に対応しました
-ja: Linux：Filee の中から更新でき、GNOME と Hyprland の Wayland でドラッグ操作が使えます（試験的）
+ja: Linux：AnyConvert の中から更新でき、GNOME と Hyprland の Wayland でドラッグ操作が使えます（試験的）
 ja: 中国語のテキストが韓国語として読まれる問題、Word の記号が消える問題、タスクトレイから二つ目のウィンドウが開く問題などを修正しました
-ru: Файлы для Windows теперь подписаны, поэтому Интеллектуальное управление приложениями и антивирусы реже блокируют Filee
+ru: Файлы для Windows теперь подписаны, поэтому Интеллектуальное управление приложениями и антивирусы реже блокируют AnyConvert
 ru: Распознавание текста на сканах и картинках (OCR): PDF с поиском и редактируемые документы
 ru: Сжатие, объединение и очистка фото, видео и аудио, а также вырезание клипа из видео
 ru: Редактирование страниц PDF, а также водяной знак, номера страниц или пароль для любого PDF
@@ -2275,9 +2275,9 @@ ru: Разметка страниц таблицы перед сохранени
 ru: Заменить оригинал: результат занимает его место, а оригинал отправляется в Корзину
 ru: Астрофото FITS, iCalendar, HAR, игровые видео USM, файлы вышивки и плоттера, а также страница PDF на каждый лист CAD
 ru: Французский, традиционный китайский, непальский, тайский, турецкий и европейский португальский, тема Material You и масштаб окон
-ru: Linux: обновления прямо из Filee и жесты перетаскивания в GNOME и Hyprland на Wayland (экспериментально)
+ru: Linux: обновления прямо из AnyConvert и жесты перетаскивания в GNOME и Hyprland на Wayland (экспериментально)
 ru: Исправлены чтение китайского текста как корейского, пропадающие символы Word, второе окно из трея и другое
-ar: أصبحت ملفات Windows موقّعة رقميًا، فيقلّ حظر التحكم الذكي في التطبيقات وبرامج مكافحة الفيروسات لـ Filee
+ar: أصبحت ملفات Windows موقّعة رقميًا، فيقلّ حظر التحكم الذكي في التطبيقات وبرامج مكافحة الفيروسات لـ AnyConvert
 ar: التعرّف على النص في المستندات الممسوحة والصور (OCR): ملفات PDF قابلة للبحث ومستندات قابلة للتحرير
 ar: ضغط الصور والفيديو والصوت ودمجها وتنظيفها، واقتطاع مقطع من فيديو
 ar: تحرير صفحات PDF، وإضافة علامة مائية أو أرقام صفحات أو كلمة مرور إلى أي ملف PDF
@@ -2286,9 +2286,9 @@ ar: تنسيق صفحات جدول البيانات قبل حفظه بصيغة P
 ar: استبدال الأصل: تأخذ النتيجة مكانه وينتقل الأصل إلى سلة المحذوفات
 ar: صور الفلك FITS وiCalendar وHAR وفيديوهات الألعاب USM وملفات التطريز والراسمات، وصفحة PDF لكل تخطيط CAD
 ar: الفرنسية والصينية التقليدية والنيبالية والتايلاندية والتركية والبرتغالية الأوروبية، ومظهر Material You وتكبير النوافذ
-ar: Linux: التحديث من داخل Filee، وإيماءات السحب في GNOME وHyprland على Wayland (تجريبي)
+ar: Linux: التحديث من داخل AnyConvert، وإيماءات السحب في GNOME وHyprland على Wayland (تجريبي)
 ar: إصلاح قراءة النص الصيني كأنه كوري، واختفاء رموز Word، وفتح نافذة ثانية من منطقة الإعلام، وغير ذلك
-pt-BR: Os arquivos para Windows agora são assinados, então o Controle Inteligente de Aplicativos e os antivírus bloqueiam o Filee com menos frequência
+pt-BR: Os arquivos para Windows agora são assinados, então o Controle Inteligente de Aplicativos e os antivírus bloqueiam o AnyConvert com menos frequência
 pt-BR: Reconheça o texto de digitalizações e imagens (OCR): PDFs pesquisáveis e documentos editáveis
 pt-BR: Comprima, junte e limpe fotos, vídeos e áudio, e corte um trecho de um vídeo
 pt-BR: Edite páginas de PDF e adicione marca d'água, números de página ou senha a qualquer PDF
@@ -2297,9 +2297,9 @@ pt-BR: Organize as páginas de uma planilha antes de salvar em PDF e escolha a v
 pt-BR: Substituir o original: o resultado fica no lugar dele e o original vai para a Lixeira
 pt-BR: Astrofotos FITS, iCalendar, HAR, vídeos de jogos USM, arquivos de bordado e de plotter, e uma página de PDF por layout de CAD
 pt-BR: Francês, chinês tradicional, nepalês, tailandês, turco e português europeu, um tema Material You e zoom das janelas
-pt-BR: Linux: atualizações dentro do Filee e gestos de arrastar no GNOME e no Hyprland com Wayland (experimental)
+pt-BR: Linux: atualizações dentro do AnyConvert e gestos de arrastar no GNOME e no Hyprland com Wayland (experimental)
 pt-BR: Corrigidos texto chinês lido como coreano, símbolos do Word que sumiam, uma segunda janela pela bandeja e mais
-tr: Windows dosyaları artık kod imzalı; Akıllı Uygulama Denetimi ve antivirüs programları Filee'yi daha seyrek engeller
+tr: Windows dosyaları artık kod imzalı; Akıllı Uygulama Denetimi ve antivirüs programları AnyConvert'yi daha seyrek engeller
 tr: Tarama ve görsellerdeki metinleri tanıyın (OCR): aranabilir PDF'ler ve düzenlenebilir belgeler oluşturun
 tr: Fotoğraf, video ve sesleri sıkıştırın, birleştirin, üstverilerini temizleyin ve videodan klip kesin
 tr: PDF sayfalarını düzenleyin; herhangi bir PDF'ye filigran, sayfa numarası veya parola ekleyin
@@ -2308,18 +2308,18 @@ tr: PDF olarak kaydetmeden önce elektronik tablo sayfalarını yerleştirin ve 
 tr: Orijinali değiştirin: sonuç dosya orijinalin yerini alır ve orijinal Geri Dönüşüm Kutusu'na gider
 tr: FITS uzay fotoğrafları, iCalendar, HAR, USM oyun videoları, nakış ve çizici dosyaları ile CAD yerleşimi başına bir PDF sayfası
 tr: Fransızca, Geleneksel Çince, Nepalce, Tayca, Türkçe ve Avrupa Portekizcesi dil desteği, Material You teması ve pencere yakınlaştırma
-tr: Linux: Filee içinden doğrudan güncelleme ve GNOME ile Hyprland Wayland üzerinde sürükleme hareketleri (deneysel)
+tr: Linux: AnyConvert içinden doğrudan güncelleme ve GNOME ile Hyprland Wayland üzerinde sürükleme hareketleri (deneysel)
 tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden iki pencere açılması gibi sorunlar düzeltildi
 -->
 
 ### New
 
-- **Signed for Windows** (issue #333). 2.1.0 is the first Filee whose Windows files are code-signed, with a Certum
-  open source certificate issued to "Open Source Developer MYEONGGU KIM". `Filee-2.1.0-win-Setup.exe`, the portable
-  zip's files, `Filee.exe`, `filee-cli.exe`, the uninstaller and the bundled programs and libraries that came unsigned
+- **Signed for Windows** (issue #333). 2.1.0 is the first AnyConvert whose Windows files are code-signed, with a Certum
+  open source certificate issued to "Open Source Developer MYEONGGU KIM". `AnyConvert-2.1.0-win-Setup.exe`, the portable
+  zip's files, `AnyConvert.exe`, `anyconvert-cli.exe`, the uninstaller and the bundled programs and libraries that came unsigned
   (rhwp, 7-Zip and most libraries) carry that signature; files their makers signed (.NET, ImageMagick, the Microsoft
   C++ runtime …) keep their own. Smart App Control and other Application Control policies, which could refuse to load
-  parts of an unsigned Filee, let it start, antivirus programs flag it less often, and Windows names the publisher
+  parts of an unsigned AnyConvert, let it start, antivirus programs flag it less often, and Windows names the publisher
   instead of "Unknown publisher". SmartScreen can still warn about a new release until it has been downloaded enough
   ("More info" → "Run anyway"). macOS packages stay ad-hoc signed and not notarized.
 - **Text recognition (OCR)** (issue #288, by @cre8ive-marketing; Apple Vision by @smjrifle). Scans and pictures become
@@ -2330,7 +2330,7 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
   donut, so add it in Settings → Donut toolbar. Pages that already have text are copied as they are, and a PDF with
   text on every page is left as it is, with a note. Bookmarks and form fields of a scanned PDF don't come along.
   - On Windows, **Tesseract** is a new engine in Settings → Engines (offered, not installed for you). On Linux and
-    macOS, Filee uses the system's Tesseract (`sudo apt install tesseract-ocr`, `brew install tesseract`).
+    macOS, AnyConvert uses the system's Tesseract (`sudo apt install tesseract-ocr`, `brew install tesseract`).
   - On macOS, **Apple Vision** reads the text with nothing to download. Languages it can't read (Hindi, Nepali, Greek
     …) need Tesseract.
 - **Everyday media tools** (by @cre8ive-marketing). Eight new presets:
@@ -2365,7 +2365,7 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
   options for every PDF a preset writes, whatever it is made from: a **Watermark** text ("DRAFT"), large and light
   grey across each page; **Page numbers** ("3 / 10" at the bottom); and a **Password to open** (AES-256). With *Merge
   into one PDF* the pages are numbered through. The watermark and the numbers can't be selected or searched, and a
-  PDF/A can't have a password. The password is saved with the preset in Filee's settings, but left out of the history
+  PDF/A can't have a password. The password is saved with the preset in AnyConvert's settings, but left out of the history
   and of Settings → General → Export.
 - **PDF tables to Excel** (issue #267, by @cre8ive-marketing). The XLSX preset now takes PDFs: every table drawn with
   lines becomes its own sheet, with merged cells, borders, column widths, and numbers, amounts, percentages and dates
@@ -2424,10 +2424,10 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
     version. Objects the version doesn't have (multileaders, meshes …) are left out with a note. Before 2007, Korean,
     Chinese or Japanese text is saved in the code page that fits it. A 2007 DWG is saved as 2004, which AutoCAD 2007
     opens.
-- **Material You** (by @gtxPrime). Settings → Theme → *Theme style* has *Filee Soft* (as before) and *Material You*,
+- **Material You** (by @gtxPrime). Settings → Theme → *Theme style* has *AnyConvert Soft* (as before) and *Material You*,
   with Material 3 surfaces toned from your accent colour. The accent colours come as vibrant swatches and pastel
   presets.
-- **Window size** (by @flexeykinDev). Settings → Theme → *Window size* makes everything in Filee's windows larger or
+- **Window size** (by @flexeykinDev). Settings → Theme → *Window size* makes everything in AnyConvert's windows larger or
   smaller (70 to 180 %), with Reset. In any window, Ctrl + mouse wheel and Ctrl + plus / minus do the same, and
   Ctrl + 0 goes back to 100 % (⌘ on a Mac). The donut and the toasts keep their size.
 - **Preset tabs** (issue #343, by @SeoJCalive). *Available presets* in Settings → Donut toolbar is split into tabs:
@@ -2439,24 +2439,24 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
   (Microsoft's, the project's, or Google Fonts). Nothing is downloaded or installed for you. Fonts embedded in the
   document, or with a look-alike installed (Calibri → Carlito), don't count. The command line reports them too.
 - **Choose files on Home** (by @gtxPrime). Double-click the drop zone to pick files; the donut opens at the pointer.
-- **Updates on Linux** (by @manish0467). A Filee installed with `install.sh` downloads and installs new versions
+- **Updates on Linux** (by @manish0467). A AnyConvert installed with `install.sh` downloads and installs new versions
   itself, as on Windows: it checks the download against the release's checksums, closes, installs and starts again,
   and your settings, presets, history and engines stay. If the install fails, the previous version is put back and
-  Filee says so. To get 2.1.0 over 2.0.0, unpack the package and run `./install.sh --upgrade`, which keeps the engines
+  AnyConvert says so. To get 2.1.0 over 2.0.0, unpack the package and run `./install.sh --upgrade`, which keeps the engines
   you downloaded (without `--upgrade`, an existing install is still never overwritten).
 - **Wayland** (experimental).
-  - **GNOME** (by @yanscholze). On GNOME Shell 45 to 50, `install.sh` adds the Shell extension "Filee donut at the
+  - **GNOME** (by @yanscholze). On GNOME Shell 45 to 50, `install.sh` adds the Shell extension "AnyConvert donut at the
     cursor". Turn it on in Extensions (sign out and in again if it doesn't show), then hold Ctrl and drag a file in
     Files. No `input` group or root is needed. Selection shortcuts, Hold, and flipping the donut during a drag don't
-    work there. `install.sh` and updates keep the extension current, and Settings → Shortcuts says when Filee is
+    work there. `install.sh` and updates keep the extension current, and Settings → Shortcuts says when AnyConvert is
     waiting for it or when the running extension belongs to another version (sign out and in again).
-  - **Hyprland** (by @mahaveergurjar). The drag gesture 2.0.0 brought to KDE (`FILEE_WAYLAND_GESTURES=1` and the
-    `input` group) works on Hyprland too, with a few window rules. `FILEE_USE_WAYLAND=1` runs Filee as a native Wayland
+  - **Hyprland** (by @mahaveergurjar). The drag gesture 2.0.0 brought to KDE (`ANYCONVERT_WAYLAND_GESTURES=1` and the
+    `input` group) works on Hyprland too, with a few window rules. `ANYCONVERT_USE_WAYLAND=1` runs AnyConvert as a native Wayland
     app instead of through XWayland. installer/linux/INSTALL.txt has the steps.
 - **macOS disk image** (issue #379). Next to the tar.gz, each macOS package comes as a `.dmg` too: open it and drag
-  Filee to Applications. The `filee` command still comes with the tar.gz's `install.sh`, and the first start still
+  AnyConvert to Applications. The `anyconvert` command still comes with the tar.gz's `install.sh`, and the first start still
   goes through Privacy & Security → Open Anyway.
-- **Languages.** Filee speaks French (by @devohmycode), Traditional Chinese, also for Hong Kong and Macau (by
+- **Languages.** AnyConvert speaks French (by @devohmycode), Traditional Chinese, also for Hong Kong and Macau (by
   @LouisChen-TW), Nepali (by @smjrifle), Thai, with its own font (by @Sudo-Bannawat), Turkish, in Setup too (by
   @xmetropolicex), and European Portuguese, next to Brazilian Portuguese (by @Blackspirits). It picks them when
   Windows, macOS or Linux does: a PC set to Portugal gets European Portuguese, one set to Brazil Brazilian, and a
@@ -2464,7 +2464,7 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
 
 ### Improved
 
-- **Large spreadsheets to PDF.** XLSX, XLS, ODS and CSV going to PDF or pictures through Filee's built-in route are
+- **Large spreadsheets to PDF.** XLSX, XLS, ODS and CSV going to PDF or pictures through AnyConvert's built-in route are
   drawn far faster: a 65-page workbook takes 25 seconds instead of 24 minutes, and the progress bar no longer stalls
   halfway.
 - **Rows to repeat at top** (issue #407, by @cre8ive-marketing). XLSX → PDF repeats the rows a sheet sets in Page
@@ -2506,15 +2506,15 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
   the donut for mixed files and failed once per companion. A Shapefile now goes into the ZIP with its companion files,
   and a selected set counts as one file (by @KAPPI1925).
 - Double-clicking the tray icon could open two main windows (Windows).
-- After quitting Filee from the tray, the mouse stuttered for about five seconds (issue #358).
+- After quitting AnyConvert from the tray, the mouse stuttered for about five seconds (issue #358).
 - Shortcuts (issue #450): the recorder couldn't take Space or Enter, so even Ctrl+Alt+Space couldn't be recorded again.
   Hold and the keyboard shortcut didn't work on files selected on the desktop. Hold never fired when it used the same
   keys and button as Drag. A keyboard shortcut is now judged by the window in front, not by where the pointer is. When
   *Start at sign-in* doesn't stick (security software, for example), the switch says so.
 - On macOS, the Accessibility alert showed at every start after an update or reinstall (issues #316, #426). It shows
-  once, and the reminder says to remove Filee from the list with − and add it again with +. `install.sh` clears the
-  download flag on Filee.app and replaces a `filee` link left behind by an app moved to the Trash.
-- On KDE Plasma with Wayland, the donut could open behind the file manager (by @Perricheno). After updating Filee,
+  once, and the reminder says to remove AnyConvert from the list with − and add it again with +. `install.sh` clears the
+  download flag on AnyConvert.app and replaces a `anyconvert` link left behind by an app moved to the Trash.
+- On KDE Plasma with Wayland, the donut could open behind the file manager (by @Perricheno). After updating AnyConvert,
   upgrade the KWin script: the `kpackagetool6` line in installer/linux/INSTALL.txt with `--upgrade` instead of
   `--install`, then the reconfigure line (`qdbus6`, `qdbus-qt6` or `qdbus`, depending on the distribution).
 - On macOS, one press of the flip key while dragging could flip the donut twice, back to the face it started on (issue
@@ -2531,14 +2531,14 @@ tr: Çince metnin Korece okunması, eksik Word simgeleri ve sistem tepsisinden i
   and stayed when you chose another donut (issues #425, #427, by @cre8ive-marketing). The count shows both faces
   (`10 · 9`), every search box has an ×, and the preset search empties when you switch donuts.
 - **Security** (by @Bddgc): before the built-in updater runs a downloaded installer, it checks that Windows trusts its
-  signature and that the publisher who signed the running Filee signed it too. From 2.1.0 on, an installer signed by
+  signature and that the publisher who signed the running AnyConvert signed it too. From 2.1.0 on, an installer signed by
   anyone else, or not at all, is deleted and you're sent to the download page instead.
 
 ## 2.0.0
 
 <!-- update
 level: recommended
-ko: Filee 전용 Windows 설치 프로그램으로 바뀌었어요. 설정, 프리셋, 변환 엔진은 그대로 남아요
+ko: AnyConvert 전용 Windows 설치 프로그램으로 바뀌었어요. 설정, 프리셋, 변환 엔진은 그대로 남아요
 ko: 브라우저의 그림이나 파일 링크를 원형 툴바로 바로 끌어 놓을 수 있어요
 ko: 원형 툴바에 뒷면이 생겼어요. Tab 키나 마우스 휠로 뒤집어요
 ko: 자르기가 새로워졌어요. 그림 위에서 A를 눌러 그 자리에서 비율을 골라요
@@ -2548,7 +2548,7 @@ ko: 강조색을 자유롭게 고르고 원형 툴바를 반투명하게 만들 
 ko: 스페인어, 힌디어, 일본어, 러시아어, 아랍어, 브라질 포르투갈어를 지원해요
 ko: PDF의 표가 Word·한글 표로, Word 수식이 한글 수식으로 바뀌어요
 ko: 전자책·SVG·3D 모델·이메일의 보안 문제와 여러 오류를 고쳤어요
-en: Filee's own Windows installer; your settings, presets and engines stay as they are
+en: AnyConvert's own Windows installer; your settings, presets and engines stay as they are
 en: Drag pictures and file links from a web browser straight onto the donut
 en: The donut has a back face: press Tab or turn the mouse wheel to flip it
 en: A new crop tool: press A over the picture to pick a ratio right there
@@ -2558,7 +2558,7 @@ en: Any accent colour, and a see-through donut
 en: Spanish, Hindi, Japanese, Russian, Arabic and Brazilian Portuguese
 en: Tables in PDFs become real Word tables, and Arabic or Hindi documents become proper PDFs
 en: Security fixes for e-books, SVG, 3D models and e-mails, and many bug fixes
-zh: 改用 Filee 自己的 Windows 安装程序，设置、预设和转换引擎保持不变
+zh: 改用 AnyConvert 自己的 Windows 安装程序，设置、预设和转换引擎保持不变
 zh: 可以把浏览器中的图片或文件链接直接拖到环形工具栏上
 zh: 环形工具栏有了背面，按 Tab 键或滚动鼠标滚轮即可翻转
 zh: 全新的裁剪工具，在图片上按 A 即可就地选择比例
@@ -2568,7 +2568,7 @@ zh: 可以任选强调色，并让环形工具栏半透明
 zh: 新增西班牙语、印地语、日语、俄语、阿拉伯语和巴西葡萄牙语界面
 zh: PDF 中的表格可转为真正的 Word 表格，阿拉伯语和印地语文档也能正确转为 PDF
 zh: 修复了电子书、SVG、3D 模型和电子邮件的安全问题以及许多错误
-pl: Własny instalator Filee dla Windows; ustawienia, ustawienia wstępne i silniki zostają bez zmian
+pl: Własny instalator AnyConvert dla Windows; ustawienia, ustawienia wstępne i silniki zostają bez zmian
 pl: Obrazy i linki do plików można przeciągać z przeglądarki prosto na pasek-pierścień
 pl: Pasek-pierścień ma drugą stronę: obróć go klawiszem Tab lub kółkiem myszy
 pl: Nowe kadrowanie: naciśnij A nad obrazem, aby wybrać proporcje na miejscu
@@ -2578,7 +2578,7 @@ pl: Dowolny kolor akcentu i półprzezroczysty pasek-pierścień
 pl: Język hiszpański, hindi, japoński, rosyjski, arabski i portugalski brazylijski
 pl: Tabele z PDF stają się prawdziwymi tabelami Worda, a dokumenty po arabsku i w hindi poprawnymi plikami PDF
 pl: Poprawki bezpieczeństwa dla e-booków, SVG, modeli 3D i e-maili oraz wiele innych poprawek
-es: Instalador propio de Filee para Windows; tu configuración, ajustes preestablecidos y motores se mantienen
+es: Instalador propio de AnyConvert para Windows; tu configuración, ajustes preestablecidos y motores se mantienen
 es: Arrastra imágenes y enlaces a archivos desde el navegador directamente al menú circular
 es: El menú circular tiene reverso: dale la vuelta con Tab o con la rueda del ratón
 es: Nueva herramienta de recorte: pulsa A sobre la imagen para elegir la proporción ahí mismo
@@ -2588,7 +2588,7 @@ es: Cualquier color de acento y un menú circular translúcido
 es: Español, hindi, japonés, ruso, árabe y portugués de Brasil
 es: Las tablas de los PDF pasan a ser tablas de Word, y los documentos en árabe o hindi salen bien en PDF
 es: Correcciones de seguridad para libros electrónicos, SVG, modelos 3D y correos, y muchos errores corregidos
-hi: Windows के लिए Filee का अपना इंस्टॉलर; आपकी सेटिंग, प्रीसेट और इंजन वैसे ही रहते हैं
+hi: Windows के लिए AnyConvert का अपना इंस्टॉलर; आपकी सेटिंग, प्रीसेट और इंजन वैसे ही रहते हैं
 hi: ब्राउज़र से चित्र या फ़ाइल के लिंक सीधे डोनट पर खींचें
 hi: डोनट का अब पिछला हिस्सा भी है: Tab दबाएँ या माउस व्हील घुमाकर पलटें
 hi: नया क्रॉप टूल: चित्र पर A दबाकर वहीं अनुपात चुनें
@@ -2598,7 +2598,7 @@ hi: कोई भी एक्सेंट रंग चुनें और ड�
 hi: स्पैनिश, हिन्दी, जापानी, रूसी, अरबी और ब्राज़ीलियाई पुर्तगाली भाषाएँ
 hi: PDF की तालिकाएँ Word की असली तालिकाएँ बनती हैं, और हिन्दी या अरबी दस्तावेज़ सही PDF बनते हैं
 hi: ई-बुक, SVG, 3D मॉडल और ईमेल की सुरक्षा समस्याएँ और कई गड़बड़ियाँ ठीक की गईं
-ja: Filee 独自の Windows インストーラーになりました。設定・プリセット・変換エンジンはそのままです
+ja: AnyConvert 独自の Windows インストーラーになりました。設定・プリセット・変換エンジンはそのままです
 ja: ブラウザーから画像やファイルへのリンクをドーナツメニューに直接ドラッグできます
 ja: ドーナツメニューに裏面ができました。Tab キーかマウスホイールで裏返せます
 ja: トリミングが新しくなりました。画像の上で A を押すとその場で比率を選べます
@@ -2608,7 +2608,7 @@ ja: 好きなアクセントカラーを選び、ドーナツメニューを半�
 ja: スペイン語、ヒンディー語、日本語、ロシア語、アラビア語、ブラジルポルトガル語に対応しました
 ja: PDF の表が Word の表になり、アラビア語やヒンディー語の文書も正しく PDF にできます
 ja: 電子書籍・SVG・3D モデル・メールのセキュリティ問題と多くの不具合を修正しました
-ru: Собственный установщик Filee для Windows; настройки, пресеты и движки сохраняются
+ru: Собственный установщик AnyConvert для Windows; настройки, пресеты и движки сохраняются
 ru: Картинки и ссылки на файлы можно перетаскивать из браузера прямо на круговое меню
 ru: У кругового меню есть обратная сторона: переверните его клавишей Tab или колесом мыши
 ru: Новая обрезка: нажмите A над картинкой и выберите пропорции прямо там
@@ -2618,7 +2618,7 @@ ru: Любой акцентный цвет и полупрозрачное кр�
 ru: Испанский, хинди, японский, русский, арабский и бразильский португальский
 ru: Таблицы из PDF становятся настоящими таблицами Word, а документы на арабском и хинди правильно конвертируются в PDF
 ru: Исправления безопасности для электронных книг, SVG, 3D-моделей и писем, а также много других исправлений
-ar: مثبّت Filee الخاص لنظام Windows، مع بقاء إعداداتك والإعدادات المسبقة والمحركات كما هي
+ar: مثبّت AnyConvert الخاص لنظام Windows، مع بقاء إعداداتك والإعدادات المسبقة والمحركات كما هي
 ar: اسحب الصور وروابط الملفات من المتصفح مباشرةً إلى القائمة الدائرية
 ar: للقائمة الدائرية وجه آخر: اقلبها بمفتاح Tab أو بعجلة الفأرة
 ar: أداة اقتصاص جديدة: اضغط A فوق الصورة لاختيار نسبة الأبعاد في مكانها
@@ -2628,7 +2628,7 @@ ar: اختر أي لون مميّز واجعل القائمة الدائرية �
 ar: الإسبانية والهندية واليابانية والروسية والعربية والبرتغالية البرازيلية
 ar: تتحول جداول PDF إلى جداول Word حقيقية، وتُحوَّل المستندات العربية والهندية إلى PDF بشكل صحيح
 ar: إصلاحات أمنية للكتب الإلكترونية وSVG والنماذج ثلاثية الأبعاد ورسائل البريد، وإصلاح أخطاء كثيرة
-pt-BR: Instalador próprio do Filee para Windows; suas configurações, predefinições e motores continuam como estão
+pt-BR: Instalador próprio do AnyConvert para Windows; suas configurações, predefinições e motores continuam como estão
 pt-BR: Arraste imagens e links de arquivos do navegador direto para o menu circular
 pt-BR: O menu circular tem um verso: vire-o com Tab ou com a roda do mouse
 pt-BR: Nova ferramenta de recorte: pressione A sobre a imagem para escolher a proporção ali mesmo
@@ -2638,7 +2638,7 @@ pt-BR: Qualquer cor de destaque e um menu circular translúcido
 pt-BR: Espanhol, hindi, japonês, russo, árabe e português do Brasil
 pt-BR: Tabelas de PDF viram tabelas de verdade no Word, e documentos em árabe ou hindi viram PDFs corretos
 pt-BR: Correções de segurança para e-books, SVG, modelos 3D e e-mails, e muitos outros erros corrigidos
-tr: Filee'nin kendi Windows yükleyicisi; ayarlarınız, ön ayarlarınız ve motorlarınız aynen korunur
+tr: AnyConvert'nin kendi Windows yükleyicisi; ayarlarınız, ön ayarlarınız ve motorlarınız aynen korunur
 tr: Web tarayıcısından resimleri ve dosya bağlantılarını doğrudan halkanın üzerine sürükleyin
 tr: Halkanın bir arka yüzü var: çevirmek için Tab tuşuna basın veya fare tekerleğini döndürün
 tr: Yeni bir kırpma aracı: tam oradayken oran seçmek için görselin üzerinde A tuşuna basın
@@ -2652,24 +2652,24 @@ tr: E-kitaplar, SVG, 3B modeller ve e-postalar için güvenlik düzeltmeleri ve 
 
 ### New
 
-- **Filee's own installer** (Windows). `Filee-<version>-win-Setup.exe` is now Filee's own installer instead of an Inno
-  Setup one; the download names stay the same. It is one card in Filee's look, in every app language (Windows' display
+- **AnyConvert's own installer** (Windows). `AnyConvert-<version>-win-Setup.exe` is now AnyConvert's own installer instead of an Inno
+  Setup one; the download names stay the same. It is one card in AnyConvert's look, in every app language (Windows' display
   language first): **Install**, and **Options** for the language, folder, desktop icon, Explorer menu, starting at
-  sign-in, `filee` on the PATH and the engines to download. While it installs, it shows this version's What's new
-  slides. It installs over Filee 1.x, also from the built-in updater: same folder, your choices and one entry in Apps &
+  sign-in, `anyconvert` on the PATH and the engines to download. While it installs, it shows this version's What's new
+  slides. It installs over AnyConvert 1.x, also from the built-in updater: same folder, your choices and one entry in Apps &
   Features, with settings, presets and engines kept. The uninstaller asks whether to delete your settings (kept unless
   you say so). Setup checks its files before changing anything and puts everything back if an install fails halfway.
   The usual switches still work (`/SILENT`, `/VERYSILENT`, `/SUPPRESSMSGBOXES`, `/NORESTART`, `/DIR=`, `/LANG=`,
-  `/TASKS=`, `/MERGETASKS=`, `/NOICONS`, `/CURRENTUSER`, `/LOG`), and `/NOLAUNCH` doesn't start Filee at the end.
+  `/TASKS=`, `/MERGETASKS=`, `/NOICONS`, `/CURRENTUSER`, `/LOG`), and `/NOLAUNCH` doesn't start AnyConvert at the end.
   Tools that unpacked the old Setup with innounp need the portable zip now.
-- **What's new.** The first time Filee starts after an update, a small window shows the new features as short animated
-  slides (Previous / Next, ← / →, Esc). About → "What's new in Filee 2.0" opens them again. With "Reduce animations"
+- **What's new.** The first time AnyConvert starts after an update, a small window shows the new features as short animated
+  slides (Previous / Next, ← / →, Esc). About → "What's new in AnyConvert 2.0" opens them again. With "Reduce animations"
   each slide is a still picture.
 - **Files from a web browser.** Hold the shortcut key and drag a picture, a link to a file or a download out of
   Chrome, Edge, Firefox or Safari: the donut opens as it does for your own files, and dropping on a slice saves the
   file and converts it. The Home drop zone takes the same drags. Settings → General → "Files dragged from a browser"
   sets where they are saved (Downloads unless you choose another folder) and can keep only the converted file. A badge
-  over the progress ring shows the download. Filee downloads a link itself, without your browser's sign-in, so a file
+  over the progress ring shows the download. AnyConvert downloads a link itself, without your browser's sign-in, so a file
   behind a sign-in has to be saved from the browser first. Web pages, programs and scripts are refused, and nothing is
   run. Attachments dragged out of Outlook and files dragged out of a ZIP in Explorer open the donut too.
 - **The donut's back face** (issue #195). Every donut has a second set of up to 12 slices. While the donut is open,
@@ -2713,7 +2713,7 @@ tr: E-kitaplar, SVG, 3B modeller ve e-postalar için güvenlik düzeltmeleri ve 
 - **Theme** (accent picker by @Mustafa1p, donut opacity by @gtxPrime, `theme.json` by @AkiVonAkira). Settings →
   Theme has a colour picker with a hex field next to the accent swatches, and *Donut toolbar opacity* (10 to 100 %,
   issue #276). Softness rounds the donut's slices too (issue #206). A `theme.json` next to `settings.json` can replace
-  Filee's page, surface, text and status colours (docs/CUSTOM-THEMES.md).
+  AnyConvert's page, surface, text and status colours (docs/CUSTOM-THEMES.md).
 - **Reset one donut** (issue #205). *Reset to default* next to *Delete profile* in Settings → Donut toolbar puts a
   built-in donut back as it came, front and back. Your other donuts and your presets stay as they are.
 - **Recent conversions** (by @gtxPrime). Home has a search box over the list, thumbnails of pictures, and *Open file*
@@ -2731,13 +2731,13 @@ tr: E-kitaplar, SVG, 3B modeller ve e-postalar için güvenlik düzeltmeleri ve 
 - **A subfolder only when needed** (issue #259, by @flexeykinDev). With "A subfolder", *Only when a file becomes
   several* saves a single result next to the original and keeps the subfolder for files that become several (a PDF
   split into pages).
-- **Dock and menu bar** (macOS, issue #132, by @SeoJCalive). Settings → General → *Show Filee in the Dock* and *Show
-  Filee in the menu bar*. With both off, opening Filee again brings up its window.
-- **macOS 13** (by @yoamzil). Filee runs on macOS 13 Ventura, not only 14 and newer.
+- **Dock and menu bar** (macOS, issue #132, by @SeoJCalive). Settings → General → *Show AnyConvert in the Dock* and *Show
+  AnyConvert in the menu bar*. With both off, opening AnyConvert again brings up its window.
+- **macOS 13** (by @yoamzil). AnyConvert runs on macOS 13 Ventura, not only 14 and newer.
 - **Linux** packages are no longer a preview.
-- **KDE Plasma on Wayland** (experimental, by @IPedrax). With `FILEE_WAYLAND_GESTURES=1`, the drag gesture works on KDE
+- **KDE Plasma on Wayland** (experimental, by @IPedrax). With `ANYCONVERT_WAYLAND_GESTURES=1`, the drag gesture works on KDE
   Plasma 6 on Wayland. installer/linux/INSTALL.txt has the steps (the `input` group and a KWin script) and the limits.
-- **Languages.** Filee speaks Spanish (by @danielcastro-dev), Hindi (by @adnan-bhaldar), Japanese (by @sh-ayu),
+- **Languages.** AnyConvert speaks Spanish (by @danielcastro-dev), Hindi (by @adnan-bhaldar), Japanese (by @sh-ayu),
   Russian (by @allamitsamara-cmd), Arabic, right to left in every window and in Setup (by @Mustafa1p), and Brazilian
   Portuguese, also for Portuguese from Portugal (by @RaulSKKS). It picks them when Windows, macOS or Linux does. Hindi,
   Japanese and Arabic bring their own fonts, so they show on systems without one.
@@ -2767,7 +2767,7 @@ tr: E-kitaplar, SVG, 3B modeller ve e-postalar için güvenlik düzeltmeleri ve 
 - **Engines without the Visual C++ Redistributable** (Windows, issue #248). rhwp, unhwp and LibreOffice now come with
   the runtime files they need, so HWP conversions no longer fail with "exit -1073741515" on a PC without them. When
   such a file is missing anyway, the message says what to install.
-- **Automatic language** (by @flexeykinDev). Filee follows the display language you chose in Windows, not the
+- **Automatic language** (by @flexeykinDev). AnyConvert follows the display language you chose in Windows, not the
   language Windows was installed in.
 
 ### Fixed
@@ -2781,11 +2781,11 @@ tr: E-kitaplar, SVG, 3B modeller ve e-postalar için güvenlik düzeltmeleri ve 
 - An empty file (0 bytes, such as a DOCX made with "New" in Explorer) failed with "Central Directory corrupt". The
   message now says the file is empty, and an empty PDF no longer breaks a merge (issue #157).
 - Some DOCX files (from Tencent Docs, for example) failed with "source file could not be loaded" through LibreOffice.
-  Filee tries again from a cleaned-up copy (issue #141).
-- On macOS, Finder replacements such as QSpace Pro couldn't hand files to Filee, and a donut opened from another
+  AnyConvert tries again from a cleaned-up copy (issue #141).
+- On macOS, Finder replacements such as QSpace Pro couldn't hand files to AnyConvert, and a donut opened from another
   launch could close at once (issue #160).
 - With FFmpeg installed, audio presets counted as available for pictures, which would have made silent files.
-- The donut could sit on a frosted rectangle (issue #269). Filee now takes away a backdrop another program puts on its
+- The donut could sit on a frosted rectangle (issue #269). AnyConvert now takes away a backdrop another program puts on its
   windows, and the log says how transparent windows are drawn.
 - On Linux and macOS, converting a document to PDF that names a font that isn't installed could break other
   conversions running at the same time.
@@ -2807,8 +2807,8 @@ ko: 일부 SVG가 변환되지 않던 문제와 드롭다운 오류를 고쳤어
 en: Convert PDF to PowerPoint, or to a smaller PDF
 en: Save every frame of a video as pictures
 en: Encode video faster on the graphics chip
-en: Filee gives memory back after conversions and stays light in the tray
-en: Choose whether closing the window keeps Filee in the tray or quits
+en: AnyConvert gives memory back after conversions and stays light in the tray
+en: Choose whether closing the window keeps AnyConvert in the tray or quits
 en: Polish translation
 en: Fixed some SVGs that couldn't be converted and an error in dropdowns
 zh: 可以将 PDF 转为 PowerPoint，或压缩为更小的 PDF
@@ -2821,8 +2821,8 @@ zh: 修复了部分 SVG 无法转换的问题和下拉列表的错误
 pl: Konwersja PDF do PowerPointa lub do mniejszego PDF
 pl: Zapis każdej klatki wideo jako obrazów
 pl: Szybsze kodowanie wideo na karcie graficznej
-pl: Filee oddaje pamięć po konwersjach i mniej obciąża zasobnik
-pl: Wybór, czy zamknięcie okna zostawia Filee w zasobniku, czy je zamyka
+pl: AnyConvert oddaje pamięć po konwersjach i mniej obciąża zasobnik
+pl: Wybór, czy zamknięcie okna zostawia AnyConvert w zasobniku, czy je zamyka
 pl: Język polski
 pl: Naprawiono niektóre pliki SVG, których nie dało się przekonwertować, i błąd w listach rozwijanych
 -->
@@ -2844,13 +2844,13 @@ pl: Naprawiono niektóre pliki SVG, których nie dało się przekonwertować, i 
 - **Hardware video encoding** (issue #100). *Use hardware acceleration (graphics chip)* in a video preset encodes
   H.264 and HEVC with NVENC, Quick Sync, AMF, VideoToolbox or VA-API: much faster and lighter on power, slightly larger
   at the same quality. Without a usable chip, the video is encoded as before. Off by default.
-- **Closing the window** (issue #111). The first time you close the main window, Filee asks whether to keep running in
+- **Closing the window** (issue #111). The first time you close the main window, AnyConvert asks whether to keep running in
   the tray or quit, with "Don't ask again". Settings → General → "When I close the window" changes it later.
-- **Request a format** (issue #117). When you bring files Filee can't read to the donut, or a conversion fails for
+- **Request a format** (issue #117). When you bring files AnyConvert can't read to the donut, or a conversion fails for
   that reason, *Request this format* opens a GitHub form with the extension filled in (only the extension, never a
   file name). Encrypted or copy-protected (DRM) files can't be converted, whatever their format.
 - **Ubuntu 22.04** (issue #102). The Linux packages run on Ubuntu 22.04 and newer again, global gestures included.
-- **Polish** (by @rafek1241). Filee speaks Polish, and picks it when Windows, macOS or Linux does.
+- **Polish** (by @rafek1241). AnyConvert speaks Polish, and picks it when Windows, macOS or Linux does.
 - **Other file managers** (issue #124). Gestures set to "File managers and desktop" also start over Files, Directory
   Opus, Total Commander, XYplorer, OneCommander, Q-Dir and FreeCommander, not only Explorer.
 - **calibre for e-book PDFs** (issue #127). With calibre installed and moved above the HWPX writer in Settings →
@@ -2858,12 +2858,12 @@ pl: Naprawiono niektóre pliki SVG, których nie dało się przekonwertować, i 
 
 ### Improved
 
-- **Memory** (issue #119). Half a minute after the last conversion Filee gives the memory back: Task Manager shows it
+- **Memory** (issue #119). Half a minute after the last conversion AnyConvert gives the memory back: Task Manager shows it
   at a few tens of MB in the tray instead of several hundred. Closing the main window releases it; it opens again where
   and on the page you left it.
-- **Running as administrator** (issue #99). Explorer can't drop files on a Filee that runs as administrator or use its
-  menu. Filee now notices it, says so on Home, and offers *Restart without administrator rights*. A second launch that
-  can't reach the running Filee says why instead of quitting silently.
+- **Running as administrator** (issue #99). Explorer can't drop files on a AnyConvert that runs as administrator or use its
+  menu. AnyConvert now notices it, says so on Home, and offers *Restart without administrator rights*. A second launch that
+  can't reach the running AnyConvert says why instead of quitting silently.
 
 ### Fixed
 
@@ -2872,7 +2872,7 @@ pl: Naprawiono niektóre pliki SVG, których nie dało się przekonwertować, i 
 - Pressing Ctrl+Space twice in a dropdown, or Ctrl+clicking the selected item, showed an error (issue #107).
 - Long e-books to PDF stopped at 95 % after two minutes (issue #127): the time limit now grows with the text, up to
   an hour.
-- "Retry gestures" could leave gestures dead while Filee said they were running (by @leishifu666).
+- "Retry gestures" could leave gestures dead while AnyConvert said they were running (by @leishifu666).
 - calibre couldn't be downloaded on macOS and Linux: it now comes from calibre's own server.
 
 ## 1.11.0
@@ -2928,7 +2928,7 @@ zh: 修复了 HWP 转 PDF 时表格内的表格位置偏下的问题
   - With LibreOffice: ClarisWorks, MacWrite, T602, Pocket Word and flat OpenDocument files are read, OTT, OTS, OTP,
     FODT and XLT written, SVG → EMF/WMF and one PDF page → SVG.
   - E-books: KEPUB for Kobo readers, built in.
-- **Sponsor.** "Sponsor" in the sidebar and the About page opens the ways to support Filee (GitHub Sponsors, Patreon,
+- **Sponsor.** "Sponsor" in the sidebar and the About page opens the ways to support AnyConvert (GitHub Sponsors, Patreon,
   Ko-fi, PayPal, Fairy), and sponsors are thanked on the About page.
 
 ### Changed
@@ -2940,8 +2940,8 @@ zh: 修复了 HWP 转 PDF 时表格内的表格位置偏下的问题
 ### Fixed
 
 - **Desktop icons that stopped reacting to clicks.** After a conversion through the donut, a Ctrl+drag that brought no
-  files (selecting icons on the desktop, dragging a folder) could leave Filee's invisible drag window over the desktop,
-  catching clicks until Filee quit. A donut opened from Explorer's menu on Windows 10 also closes with Esc and clicks
+  files (selecting icons on the desktop, dragging a folder) could leave AnyConvert's invisible drag window over the desktop,
+  catching clicks until AnyConvert quit. A donut opened from Explorer's menu on Windows 10 also closes with Esc and clicks
   elsewhere again.
 - **Tables inside a table cell in HWP → PDF** (issue #49). A table placed in a table cell was drawn too low, over the
   paragraph below it, when the file was HWP (HWPX was fine).
@@ -2954,15 +2954,15 @@ zh: 修复了 HWP 转 PDF 时表格内的表格位置偏下的问题
 level: recommended
 ko: 서명·도장·로고의 단색 배경을 투명하게 만드는 "배경 제거" 프리셋이 생겼어요
 ko: 자동 변환 폴더에서 하위 폴더의 파일은 결과도 같은 하위 폴더에 저장돼요
-ko: Filee가 켜지는 중에 연 파일이나 업데이트 요청이 사라지던 문제를 고쳤어요
+ko: AnyConvert가 켜지는 중에 연 파일이나 업데이트 요청이 사라지던 문제를 고쳤어요
 ko: 보안 업데이트: PDF 처리에 쓰는 .NET 암호화 라이브러리를 최신 버전으로 바꿨어요
 en: A "Remove background" preset makes the plain backdrop of signatures, stamps and logos transparent
 en: Watch folders keep the subfolders of their files in the output folder
-en: Files opened, or an update started, while Filee is still starting are no longer lost
+en: Files opened, or an update started, while AnyConvert is still starting are no longer lost
 en: Security update: the .NET cryptography library used for PDFs is updated
 zh: 新增"去除背景"预设，可将签名、印章、标志的纯色背景变为透明
 zh: 自动转换文件夹会在输出中保留文件所在的子文件夹
-zh: 修复了 Filee 启动过程中打开的文件或更新请求丢失的问题
+zh: 修复了 AnyConvert 启动过程中打开的文件或更新请求丢失的问题
 zh: 安全更新：处理 PDF 所用的 .NET 加密库已更新
 -->
 
@@ -2978,13 +2978,13 @@ zh: 安全更新：处理 PDF 所用的 .NET 加密库已更新
 
 - **Watch folders keep subfolders** (issue #72, by @SeoJCalive). With "Include subfolders", files from
   `Inbox\2025\scans` now go to `converted\2025\scans` instead of all into `converted` (where files of the same name
-  became `a (2).pdf`), the way originals are already moved. `filee watch` does the same.
+  became `a (2).pdf`), the way originals are already moved. `anyconvert watch` does the same.
 
 ### Fixed
 
-- **Starting Filee again while it is still starting.** Files opened from the right-click menu or Send To, or the
-  installer's request to close Filee for an update, were lost when Filee took more than a few seconds to start (a
-  slow or busy computer). They now wait until Filee is ready.
+- **Starting AnyConvert again while it is still starting.** Files opened from the right-click menu or Send To, or the
+  installer's request to close AnyConvert for an update, were lost when AnyConvert took more than a few seconds to start (a
+  slow or busy computer). They now wait until AnyConvert is ready.
 - **Security update.** The .NET cryptography library PDFsharp uses (System.Security.Cryptography.Pkcs) is updated to
   10.0.13, which fixes two denial-of-service advisories (CVE-2026-84008, CVE-2026-70162).
 
@@ -3014,7 +3014,7 @@ zh: 更新通知会显示重要程度和更新内容
 - **Update notices say how much an update matters.** The card names the update required, recommended or optional and
   lists what it changes in one line each, in the app's language (for someone a few versions behind, every version in
   between). Optional updates no longer bring up the card, only the sidebar button; required ones show it every time
-  Filee starts.
+  AnyConvert starts.
 - **LibreOffice for Word and Excel → PDF** (issue #66). Settings → Engines → "When LibreOffice is installed" has two
   new switches, off by default: "Word documents → PDF" (DOCX, DOC, ODT, RTF, laid out as in Word, with Chinese and
   Japanese punctuation rules) and "Spreadsheets → PDF" (XLSX, XLS, ODS, CSV, with the workbook's print area and page
@@ -3024,10 +3024,10 @@ zh: 更新通知会显示重要程度和更新内容
 
 - **Excel page breaks** (issue #67). XLSX → PDF starts a new page where a page break was set in Excel (Page Layout →
   Breaks), with frozen header rows repeated at the top. This works without LibreOffice.
-- **Fonts for every language in PDFs** (issue #64). Markdown, text, HTML and other documents Filee turns into PDF used
+- **Fonts for every language in PDFs** (issue #64). Markdown, text, HTML and other documents AnyConvert turns into PDF used
   Korean fonts, so Chinese text mixed two fonts character by character. Chinese (Simplified or Traditional) and
   Japanese text now gets a Chinese or Japanese font already on the computer (e.g. Microsoft YaHei), and text in other
-  scripts (Russian, Greek, Thai, Arabic, …) a font that has all its characters. Filee does not download or ship fonts.
+  scripts (Russian, Greek, Thai, Arabic, …) a font that has all its characters. AnyConvert does not download or ship fonts.
 - **한글 boxes and equations in PDFs** (issue #65). In HWP / HWPX → PDF:
   - Boxes inside a text box (the "보기" box of an exam paper) came out narrow, with their content clipped and pictures
     shrunk. They now have the size 한글 shows.
@@ -3044,7 +3044,7 @@ zh: 更新通知会显示重要程度和更新内容
   the progress card in the bottom-right corner, the card appeared twice.
 - **Blank PDF pages with variable fonts** (issue #61). A Word or 한글 document whose font is installed as a variable
   OpenType font with CFF2 outlines, such as Source Han Serif VF (思源宋体 VF), became a PDF without text. Such a font is
-  now replaced by a similar font already on the computer (e.g. SimSun for Simplified Chinese serif text). Filee does
+  now replaced by a similar font already on the computer (e.g. SimSun for Simplified Chinese serif text). AnyConvert does
   not download or ship fonts.
 
 ## 1.10.1
@@ -3056,7 +3056,7 @@ zh: 更新通知会显示重要程度和更新内容
   - **Cut the blank space above and below each page.** The pages follow each other without wide white gaps; about
     4 mm stays around the content.
   - **Split into several images when the stack is too tall for the format.** JPG holds up to 65,500 px and WebP
-    16,383 px. Instead of shrinking the long image to fit, Filee writes several (name_1, name_2, …), split between
+    16,383 px. Instead of shrinking the long image to fit, AnyConvert writes several (name_1, name_2, …), split between
     pages, at full size.
 - **Resize to a width.** "Set the width" next to "Scale by percent" and "Limit the long edge" makes images, and long
   images, a given number of pixels wide (e.g. 800 or 1200). Smaller images are left as they are.
@@ -3080,10 +3080,10 @@ zh: 更新通知会显示重要程度和更新内容
   in black. Only photos over about 36 megapixels (48 MP phone cameras) are scaled down, to the largest picture H.264
   and VP9 players decode. Animated GIF/WebP and PDF pages still become a moving video or a slideshow.
 - **MOV ↔ MP4 without quality loss.** When the new format can hold the video and sound as they are, like an iPhone
-  video (HEVC or H.264 with AAC) going from MOV to MP4, Filee now only rewraps them instead of re-encoding: nothing
+  video (HEVC or H.264 with AAC) going from MOV to MP4, AnyConvert now only rewraps them instead of re-encoding: nothing
   is lost, HDR and 10-bit colour stay, and it takes seconds. The same goes for MKV, WebM and TS. Choosing a smaller
   size (e.g. 720p), another audio bitrate or quality **Small** still re-encodes.
-- **Save images as HEIC** (with FFmpeg). Any image Filee reads → HEIC, the format iPhones take photos in: about a
+- **Save images as HEIC** (with FFmpeg). Any image AnyConvert reads → HEIC, the format iPhones take photos in: about a
   quarter of a JPG's size at the same quality, stored in 512-pixel tiles like a phone photo, upright, with the colour
   profile and Exif kept. The **HEIC** preset is on the Presets page (quality 80); add it to a donut to use it.
   Transparent areas are filled with the preset's background colour.
@@ -3092,7 +3092,7 @@ zh: 更新通知会显示重要程度和更新内容
 
 ### New
 
-- **Engine updates.** When a Filee update brings a newer version of an engine you downloaded (FFmpeg, LibreOffice,
+- **Engine updates.** When a AnyConvert update brings a newer version of an engine you downloaded (FFmpeg, LibreOffice,
   Pandoc, Ghostscript, calibre), a card in the bottom-right corner says so once per version, and Settings → Engines
   shows "New version" with an **Update** button. Engines you never installed are left alone, and the card follows
   "Check for updates automatically".
@@ -3114,9 +3114,9 @@ zh: 更新通知会显示重要程度和更新内容
 
 ### New
 
-- **Sponsor Filee.** Filee stays free; if it helps you, you can now support its development. **Sponsor** sits at the
+- **Sponsor AnyConvert.** AnyConvert stays free; if it helps you, you can now support its development. **Sponsor** sits at the
   bottom of the navigation next to **GitHub**, above the version, and on the About page next to Star and Report. It
-  opens Fairy when Filee is in Korean (Korean cards and easy-pay) and GitHub Sponsors in other languages.
+  opens Fairy when AnyConvert is in Korean (Korean cards and easy-pay) and GitHub Sponsors in other languages.
 
 ## 1.8.0
 
@@ -3149,8 +3149,8 @@ zh: 更新通知会显示重要程度和更新内容
 
 ### Documentation
 
-- docs/ENGINES.md said Filee never uses engines installed on the computer. It does, as the last choice after a copy
-  you picked and Filee's own: that is how FFmpeg and Ghostscript are found on macOS. The order is now described.
+- docs/ENGINES.md said AnyConvert never uses engines installed on the computer. It does, as the last choice after a copy
+  you picked and AnyConvert's own: that is how FFmpeg and Ghostscript are found on macOS. The order is now described.
 
 ## 1.7.2
 
@@ -3167,25 +3167,25 @@ zh: 更新通知会显示重要程度和更新内容
 
 - Moving the pointer from one slice of the donut to another no longer makes the slice it left flash in the accent
   colour as its highlight fades.
-- After Filee sat unused for a long time, the donut could take seconds to appear or open without its animation. A
+- After AnyConvert sat unused for a long time, the donut could take seconds to appear or open without its animation. A
   frame the animation waited for could get lost; the donut now asks again and, if frames still don't come, shows
   itself fully open.
 - With "Reduce animations" following Windows, a moment when Windows reported animations off (a remote session,
-  waking from sleep) could switch them off in Filee until the setting was changed. Filee reads the Windows setting
+  waking from sleep) could switch them off in AnyConvert until the setting was changed. AnyConvert reads the Windows setting
   again whenever the donut or the main window opens.
 
 ## 1.7.0
 
 ### macOS and Linux (preview)
 
-- Filee runs on macOS 14 or later (Apple silicon and Intel) and on Linux (x64 and ARM64). Download the package for
+- AnyConvert runs on macOS 14 or later (Apple silicon and Intel) and on Linux (x64 and ARM64). Download the package for
   your system from this release and run `install.sh` in it. These are previews: the macOS app isn't notarized yet,
   so macOS asks you to allow it once under System Settings → Privacy & Security.
-- macOS: hold Option and drag files to open the donut. Filee asks for the Accessibility permission the gesture needs
-  and starts it as soon as you switch Filee on. "Convert with Filee" is in Finder's right-click menu.
+- macOS: hold Option and drag files to open the donut. AnyConvert asks for the Accessibility permission the gesture needs
+  and starts it as soon as you switch AnyConvert on. "Convert with AnyConvert" is in Finder's right-click menu.
 - Linux: the drag gesture works in an X11 session (on Ubuntu, "Ubuntu on Xorg" on the login screen). On Wayland, use
   the drop zone and the right-click action in Nautilus, Nemo, Thunar or Dolphin.
-- FFmpeg and Ghostscript come from Homebrew on macOS and from your distribution's packages on Linux. Filee finds them
+- FFmpeg and Ghostscript come from Homebrew on macOS and from your distribution's packages on Linux. AnyConvert finds them
   by itself.
 
 ### New
@@ -3226,7 +3226,7 @@ zh: 更新通知会显示重要程度和更新内容
 ### Fixes
 
 - Converting audio to Opus or Ogg Vorbis now keeps the album art. FFmpeg can't put a picture into those files, so
-  Filee writes it the way they store pictures (a METADATA_BLOCK_PICTURE tag); title, artist and the other tags stay
+  AnyConvert writes it the way they store pictures (a METADATA_BLOCK_PICTURE tag); title, artist and the other tags stay
   too. Matroska audio (MKA) gets the album art as a cover attachment.
 
 ## 1.5.1
@@ -3236,20 +3236,20 @@ zh: 更新通知会显示重要程度和更新内容
 - Sometimes, after Ctrl+drag opened the donut, the format under the dragged files didn't light up and dropping
   didn't pick it, until a while later. The donut's animation could wait forever for a frame that never came; it now
   starts again after a quarter of a second.
-- Each drag over the donut writes one line to the log (`%APPDATA%\Filee\logs`), so if a donut ever ignores a drag
+- Each drag over the donut writes one line to the log (`%APPDATA%\AnyConvert\logs`), so if a donut ever ignores a drag
   again, the log shows whether the drag reached it.
 
 ## 1.5.0
 
 ### FFmpeg, calibre and the others you already have are used by themselves
 
-- Filee now finds FFmpeg, calibre, Pandoc, Ghostscript and LibreOffice that are already on your PC, without asking
+- AnyConvert now finds FFmpeg, calibre, Pandoc, Ghostscript and LibreOffice that are already on your PC, without asking
   you to download them: on the PATH (Scoop's shims included) or where their installers put them (LibreOffice,
   calibre and Ghostscript under Program Files). Settings → Engines shows "Found on this PC" and the folder.
-- If that copy is older than the version Filee is tested with, Settings → Engines recommends an update. It keeps
+- If that copy is older than the version AnyConvert is tested with, Settings → Engines recommends an update. It keeps
   working; most conversions don't need the newest version.
-- Order: a copy you chose with **Use my copy…**, then Filee's own download (if you installed it), then one found on
-  the PC. **Install** is still there if you'd rather use Filee's tested copy. **Check again** searches again after
+- Order: a copy you chose with **Use my copy…**, then AnyConvert's own download (if you installed it), then one found on
+  the PC. **Install** is still there if you'd rather use AnyConvert's tested copy. **Check again** searches again after
   you install something.
 
 ### One multi-page TIFF
@@ -3270,12 +3270,12 @@ zh: 更新通知会显示重要程度和更新内容
 ### Updates install themselves
 
 - In an installed copy, **Update** (bottom of the menu, tray menu, the update notice, Settings → General) now
-  downloads the new installer inside Filee, checks it against the release's SHA-256 file and runs it without the setup
-  wizard. Setup closes Filee, updates it, keeps your settings and engines and starts Filee again. Windows asks for
+  downloads the new installer inside AnyConvert, checks it against the release's SHA-256 file and runs it without the setup
+  wizard. Setup closes AnyConvert, updates it, keeps your settings and engines and starts AnyConvert again. Windows asks for
   administrator rights once.
 - The sidebar, tray menu, Settings → General and the notice show the download progress.
 - If the download or the installer fails (no connection, a file that doesn't match its checksum, an installer
-  that won't start), Filee tells you, and after OK it opens filee.sh so you can download the new version there.
+  that won't start), AnyConvert tells you, and after OK it opens anyconvert.sh so you can download the new version there.
 - The portable copy still opens the release page: download the new ZIP and unpack it over the old folder.
 - Updating **to** 1.4.0 from an older version still goes the old way. From 1.4.0 on, it's one click.
 
@@ -3293,16 +3293,16 @@ zh: 更新通知会显示重要程度和更新内容
   preset (photos, videos, PDFs, archive conversions).
 - Not when several files become one (merged PDF, several files packed into one ZIP): that file has no single original.
 - The per-preset option from 1.3.1 stays, for keeping dates with some presets only.
-- The `filee` command follows the default save location and this switch too.
+- The `anyconvert` command follows the default save location and this switch too.
 
 ### Use the engines you already have
 
 - Settings → Engines → **Use my copy…** next to FFmpeg, calibre, Pandoc, Ghostscript and LibreOffice. Pick the
-  program (`ffmpeg.exe`, `ebook-convert.exe`, `pandoc.exe`, `gswin64c.exe` or `soffice.exe`) and Filee uses it
+  program (`ffmpeg.exe`, `ebook-convert.exe`, `pandoc.exe`, `gswin64c.exe` or `soffice.exe`) and AnyConvert uses it
   instead of downloading its own. **Stop using it** goes back.
 - FFmpeg needs `ffprobe.exe` in the same folder (most builds have both). Picking a build's main folder finds its
   `bin` folder too.
-- The `filee` command uses the same copies.
+- The `anyconvert` command uses the same copies.
 
 ## 1.3.1
 
@@ -3326,17 +3326,17 @@ zh: 更新通知会显示重要程度和更新内容
 
 ## 1.3.0
 
-### The `filee` command line
+### The `anyconvert` command line
 
-- Setup can add the `filee` command to PATH. `filee convert` converts files, wildcards (`*.heic`) and folders with
-  `--to <format>` or one of your presets; `filee watch` converts files that land in a folder; `filee formats` and
-  `filee presets` list what's available.
+- Setup can add the `anyconvert` command to PATH. `anyconvert convert` converts files, wildcards (`*.heic`) and folders with
+  `--to <format>` or one of your presets; `anyconvert watch` converts files that land in a folder; `anyconvert formats` and
+  `anyconvert presets` list what's available.
 - `--json` prints the result for scripts. Exit codes: 0 all converted, 1 some failed, 2 wrong arguments or a missing
-  file, 3 nothing to convert. Guide: https://filee.sh/cli/
+  file, 3 nothing to convert. Guide: https://anyconvert.sh/cli/
 
 ### Watch folders
 
-- A new **Watch folders** page: files that land in a folder you choose are converted while Filee runs, once
+- A new **Watch folders** page: files that land in a folder you choose are converted while AnyConvert runs, once
   downloads and copies are complete. Keep the originals, or move them to an `originals` folder so the folder works
   like an inbox.
 
@@ -3346,5 +3346,5 @@ zh: 更新通知会显示重要程度和更新内容
 
 ### Fixes
 
-- Ctrl+drag stopped working after the Photos app had been opened, until Filee was restarted. The donut now stays on
+- Ctrl+drag stopped working after the Photos app had been opened, until AnyConvert was restarted. The donut now stays on
   top of other windows.

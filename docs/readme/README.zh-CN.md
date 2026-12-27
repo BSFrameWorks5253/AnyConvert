@@ -251,5 +251,5 @@ MIT，© 2026 AnyConvert 和 AnyConvert 贡献者。
 随附的第三方组件遵循各自的许可证，详见 [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md)。
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Star history" width="600"></a>
 </p>

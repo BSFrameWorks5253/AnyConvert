@@ -267,7 +267,7 @@ AnyConvert رایگان است و رایگان خواهد ماند.
 بخش‌های شخص ثالث همراه دارای مجوزهای مختص خود هستند که در [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md) فهرست شده‌اند.
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Star history" width="600"></a>
 </p>
 
 </div>

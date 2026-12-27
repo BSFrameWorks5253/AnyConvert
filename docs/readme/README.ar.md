@@ -270,5 +270,5 @@ MIT، © 2026 AnyConvert والمساهمون في AnyConvert.
 </div>
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Star history" width="600"></a>
 </p>

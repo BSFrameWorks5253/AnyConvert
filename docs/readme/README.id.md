@@ -252,5 +252,5 @@ Didistribusikan di bawah lisensi MIT, © 2026 AnyConvert dan kontributor AnyConv
 Komponen pihak ketiga yang disertakan memiliki lisensinya masing-masing yang dapat dilihat pada [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md).
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Riwayat bintang GitHub" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Riwayat bintang GitHub" width="600"></a>
 </p>

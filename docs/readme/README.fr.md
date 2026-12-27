@@ -262,5 +262,5 @@ MIT, © 2026 AnyConvert et les contributeurs de AnyConvert.
 Les composants tiers inclus conservent leurs propres licences, répertoriées dans [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md).
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Star history" width="600"></a>
 </p>

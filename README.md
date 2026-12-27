@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://anyconvert.app"><b>Website</b></a> ·
-  <a href="https://github.com/AnyConvert/AnyConvert/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/BSFrameWorks5253/AnyConvert/releases/latest"><b>Download</b></a> ·
   <a href="https://www.linkedin.com/company/anyconvert-sh/"><b>LinkedIn</b></a> ·
   <a href="https://www.instagram.com/anyconvert.app/"><b>Instagram</b></a> ·
   <a href="https://www.youtube.com/@anyconvert-sh"><b>YouTube</b></a> ·
@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AnyConvert/AnyConvert/actions/workflows/ci.yml"><img src="https://github.com/AnyConvert/AnyConvert/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/AnyConvert/AnyConvert/releases/latest"><img src="https://img.shields.io/github/v/release/AnyConvert/AnyConvert?color=7F77DD&label=release" alt="Latest release"></a>
-  <a href="https://github.com/AnyConvert/AnyConvert/releases"><img src="https://img.shields.io/github/downloads/AnyConvert/AnyConvert/total?color=1D9E75" alt="Downloads"></a>
+  <a href="https://github.com/BSFrameWorks5253/AnyConvert/actions/workflows/ci.yml"><img src="https://github.com/BSFrameWorks5253/AnyConvert/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/BSFrameWorks5253/AnyConvert/releases/latest"><img src="https://img.shields.io/github/v/release/AnyConvert/AnyConvert?color=7F77DD&label=release" alt="Latest release"></a>
+  <a href="https://github.com/BSFrameWorks5253/AnyConvert/releases"><img src="https://img.shields.io/github/downloads/AnyConvert/AnyConvert/total?color=1D9E75" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3C3489" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Linux-x64%20%7C%20ARM64-3C3489" alt="Linux x64 | ARM64">
   <img src="https://img.shields.io/badge/macOS-preview-534AB7" alt="macOS preview">
@@ -84,7 +84,7 @@
 
 ## Install
 
-Download from [Releases](https://github.com/AnyConvert/AnyConvert/releases/latest).
+Download from [Releases](https://github.com/BSFrameWorks5253/AnyConvert/releases/latest).
 
 <a href="https://apps.microsoft.com/detail/XPDCN05L89WS0C?referrer=appbadge&cid=github&mode=full"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store" width="200"></a>
 
@@ -223,7 +223,7 @@ the `anyconvert` command from the editor.
 Build with the .NET 10 SDK on Windows, macOS or Linux:
 
 ```bash
-git clone https://github.com/AnyConvert/AnyConvert.git
+git clone https://github.com/BSFrameWorks5253/AnyConvert.git
 cd AnyConvert
 pwsh build/fetch-engines.ps1 -Only rhwp,pandoc   # optional engines
 dotnet run --project src/AnyConvert.App
@@ -261,30 +261,26 @@ It connects to the internet only:
 - to download a link you drag onto AnyConvert from a browser.
 - when you click a link, which opens your web browser.
 
-## Sponsor
+## Development & Release Scripts
 
-AnyConvert is free and stays free.
-If you'd like to support it, pick whichever way suits you ([Fairy](https://anyconvert.app) takes Korean cards and easy-pay).
+```powershell
+# Run in development mode (Debug + Avalonia DevTools)
+.\scripts\dev.ps1
 
-**Your name or logo here.**
-Monthly backers are listed here by name, and sponsors get their logo here and on AnyConvert's About page.
-One-time supporters can ask to be listed too.
+# Build and run in production mode (Release)
+.\scripts\prod.ps1
 
-<!-- sponsors: src/AnyConvert.App/Assets/Sponsors/sponsors.json -->
+# Open GUI release builder (auto +1 or custom version), build Releases\AnyConvert-V_<version>.exe, and upload to GitHub Releases
+.\scripts\release.ps1
+```
 
-<p align="center">
-  <a href="https://github.com/sponsors/AnyConvert"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
-  <a href="https://patreon.com/AnyConvert"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
-  <a href="https://ko-fi.com/anyconvert"><img src="https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
-  <a href="https://paypal.me/anyconvert"><img src="https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"></a>
-  <a href="https://anyconvert.app"><img src="https://img.shields.io/badge/Fairy-2E9E6B?style=for-the-badge" alt="Fairy"></a>
-</p>
+See [docs/STRUCTURE.md](docs/STRUCTURE.md) for the full folder layout including the per-pair `ConvertLogics/` module, and [scripts/README.md](scripts/README.md) for all script options.
 
 ## License
 
-MIT, © 2026 AnyConvert contributors and AnyConvert contributors.
+MIT, © 2026 AnyConvert contributors (see [LICENSE](LICENSE)).
 Bundled third-party components keep their own licenses, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 <p align="center">
-  <a href="https://star-history.com/#AnyConvert/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=AnyConvert/AnyConvert&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#BSFrameWorks5253/AnyConvert&Date"><img src="https://api.star-history.com/svg?repos=BSFrameWorks5253/AnyConvert&type=Date" alt="Star history" width="600"></a>
 </p>

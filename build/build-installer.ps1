@@ -89,13 +89,13 @@ elseif (-not $PublishDir) {
     }
     Invoke-Checked 'dotnet publish' {
         dotnet publish (Join-Path $root 'src\AnyConvert.App\AnyConvert.App.csproj') -c Release -r $Runtime --self-contained `
-            "-p:Version=$Version" -p:PublishReadyToRun=true -p:AnyConvertRelease=true @native -o $PublishDir
+            "-p:Version=$Version" -p:PublishReadyToRun=true -p:AnyConvertRelease=true -p:UseSharedCompilation=false @native -o $PublishDir
     }
     # The command line, in the same folder so it shares the runtime and the engines (anyconvert-cli.exe). Its name can't
     # be anyconvert.exe next to AnyConvert.exe, so the "anyconvert" command is cli\anyconvert.cmd, which Setup can put on PATH.
     Invoke-Checked 'dotnet publish (cli)' {
         dotnet publish (Join-Path $root 'src\AnyConvert.Cli\AnyConvert.Cli.csproj') -c Release -r $Runtime --self-contained `
-            "-p:Version=$Version" -p:PublishReadyToRun=true -p:AnyConvertRelease=true @native -o $PublishDir
+            "-p:Version=$Version" -p:PublishReadyToRun=true -p:AnyConvertRelease=true -p:UseSharedCompilation=false @native -o $PublishDir
     }
     # Native debug symbols from NuGet packages (libSkiaSharp.pdb, libHarfBuzzSharp.pdb: ~105 MB) are useless to users.
     # AnyConvert.App's publish removes them, but publishing the command line into the same folder brings them back.
