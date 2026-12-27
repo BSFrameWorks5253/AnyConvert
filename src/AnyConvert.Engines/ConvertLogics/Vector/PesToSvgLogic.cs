@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Vector;
+
+/// <summary>Conversion logic script for PES → SVG.</summary>
+public sealed class PesToSvgLogic : ConversionPairLogicBase
+{
+    public override string From => "pes";
+    public override string To => "svg";
+    public override FormatCategory Category => FormatCategory.Vector;
+    public override string DisplayName => "PES to SVG";
+}

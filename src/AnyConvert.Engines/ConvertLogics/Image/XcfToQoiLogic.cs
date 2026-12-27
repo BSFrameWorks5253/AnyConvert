@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Image;
+
+/// <summary>Conversion logic script for GIMP (XCF) → QOI.</summary>
+public sealed class XcfToQoiLogic : ConversionPairLogicBase
+{
+    public override string From => "xcf";
+    public override string To => "qoi";
+    public override FormatCategory Category => FormatCategory.Image;
+    public override string DisplayName => "GIMP (XCF) to QOI";
+}

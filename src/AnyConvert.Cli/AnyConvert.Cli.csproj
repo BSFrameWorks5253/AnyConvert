@@ -1,0 +1,33 @@
+<!--
+  AnyConvert.Cli: the "anyconvert" command line. Converts files and watches folders without the tray app, with the same
+  engines, presets and settings. Published next to AnyConvert.exe as anyconvert-cli.exe (one runtime for both); the installer
+  puts a "anyconvert" shim on PATH (cli\anyconvert.cmd).
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>anyconvert-cli</AssemblyName>
+    <RootNamespace>AnyConvert.Cli</RootNamespace>
+    <ApplicationIcon>..\AnyConvert.App\Assets\Icons\anyconvert.ico</ApplicationIcon>
+    <!-- The Recycle Bin is IFileOperation, a COM interface (AnyConvert.Platform.Windows). -->
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AnyConvert.Core\AnyConvert.Core.csproj" />
+    <ProjectReference Include="..\AnyConvert.Engines\AnyConvert.Engines.csproj" />
+    <!-- "Replace the original" moves originals to the Recycle Bin / Trash (MoveToTrash), as the app does. -->
+    <ProjectReference Include="..\AnyConvert.Platform.Windows\AnyConvert.Platform.Windows.csproj" />
+    <ProjectReference Include="..\AnyConvert.Platform.Linux\AnyConvert.Platform.Linux.csproj" />
+    <ProjectReference Include="..\AnyConvert.Platform.MacOS\AnyConvert.Platform.MacOS.csproj" />
+  </ItemGroup>
+
+  <!-- Error messages and built-in preset names, in English (the app's translation file). -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\AnyConvert.App\Assets\i18n\en.json" LogicalName="AnyConvert.Cli.en.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AnyConvert.Cli.Tests" />
+  </ItemGroup>
+</Project>

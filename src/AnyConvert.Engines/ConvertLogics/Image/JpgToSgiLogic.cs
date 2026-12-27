@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Image;
+
+/// <summary>Conversion logic script for JPG → SGI.</summary>
+public sealed class JpgToSgiLogic : ConversionPairLogicBase
+{
+    public override string From => "jpg";
+    public override string To => "sgi";
+    public override FormatCategory Category => FormatCategory.Image;
+    public override string DisplayName => "JPG to SGI";
+}

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>AnyConvert.Platform.Linux</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AnyConvert.Core\AnyConvert.Core.csproj" />
+    <PackageReference Include="Tomlyn" />
+    <InternalsVisibleTo Include="AnyConvert.Platform.Tests" />
+  </ItemGroup>
+</Project>

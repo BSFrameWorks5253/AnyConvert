@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007AFF" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="10" y="10" width="236" height="236" rx="60" ry="60" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="10" y="10" width="236" height="236" rx="60" ry="60" fill="url(#bg)" />
+    <ellipse cx="128" cy="22" rx="165" ry="112" fill="url(#sheen)" />
+    <ellipse cx="128" cy="230" rx="90" ry="70" fill="#7DD3FC" fill-opacity="0.25" />
+  </g>
+  <rect x="13" y="13" width="230" height="230" rx="57" ry="57" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="3" />
+  <g fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round">
+    <path d="M 69 100 A 65 65 0 0 1 184 95" />
+    <path d="M 187 156 A 65 65 0 0 1 72 161" />
+  </g>
+  <g fill="#FFFFFF">
+    <polygon points="196,115 162,102 192,76" />
+    <polygon points="60,141 94,154 64,180" />
+    <polygon points="128,110 146,128 128,146 110,128" />
+  </g>
+</svg>

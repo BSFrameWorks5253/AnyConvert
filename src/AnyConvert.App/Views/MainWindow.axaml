@@ -1,0 +1,86 @@
+<!-- Main window = settings: navigation on the left, current page on the right. Closing hides to the tray. -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:AnyConvert.App.ViewModels"
+        xmlns:views="using:AnyConvert.App.Views"
+        x:Class="AnyConvert.App.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="AnyConvert"
+        Icon="avares://AnyConvert/Assets/Icons/anyconvert.ico"
+        Width="1080" Height="760" MinWidth="820" MinHeight="560"
+        WindowStartupLocation="CenterScreen"
+        TransparencyLevelHint="AcrylicBlur, Mica, Transparent"
+        Background="Transparent">
+  <Grid ColumnDefinitions="Auto,*" Background="{DynamicResource GlassPageBrush}">
+    <!-- Navigation: floating Liquid Glass capsule -->
+    <Border Classes="navpane" Width="{Binding NavWidth}" ClipToBounds="True"
+            Margin="14,14,0,14" CornerRadius="24"
+            Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource SubtleBorderBrush}" BorderThickness="1"
+            BoxShadow="{DynamicResource CardShadow}">
+      <DockPanel Margin="{Binding NavPadding}">
+        <StackPanel DockPanel.Dock="Top" Classes="navheader" Orientation="Horizontal" Spacing="11" Margin="4,2,4,14">
+          <Image Source="avares://AnyConvert/Assets/Icons/anyconvert.png" Width="36" Height="36" VerticalAlignment="Center" />
+          <StackPanel VerticalAlignment="Center" IsVisible="{Binding !IsNavCollapsed}">
+            <TextBlock Text="AnyConvert" FontSize="17" FontWeight="Bold" LetterSpacing="-0.3" />
+            <TextBlock Classes="caption" Text="{DynamicResource app.tagline}" Opacity="0.85" />
+          </StackPanel>
+        </StackPanel>
+        <!-- Bottom: the running version, and a download button when a newer release is out. -->
+        <StackPanel DockPanel.Dock="Bottom" Spacing="8" Margin="4,12,4,0">
+          <!-- Collapsed: update button only (with tooltip) -->
+          <StackPanel Spacing="8" IsVisible="{Binding IsNavCollapsed}">
+            <Button Classes.accent="{Binding !Updates.IsOptional}" Padding="8,6" HorizontalAlignment="Stretch"
+                    Command="{Binding DownloadUpdateCommand}" IsVisible="{Binding Updates.IsUpdateAvailable}"
+                    ToolTip.Tip="{Binding UpdateTip}" ToolTip.Placement="Right">
+              <PathIcon Width="14" Height="14" Data="{StaticResource Icon.Download}" />
+            </Button>
+          </StackPanel>
+          <!-- Expanded -->
+          <StackPanel Spacing="8" IsVisible="{Binding !IsNavCollapsed}">
+            <!-- Accent for required and recommended updates, plain for optional ones -->
+            <Button x:Name="UpdateButton" Classes.accent="{Binding !Updates.IsOptional}" HorizontalAlignment="Stretch"
+                    HorizontalContentAlignment="Stretch"
+                    Command="{Binding DownloadUpdateCommand}" IsVisible="{Binding Updates.IsUpdateAvailable}"
+                    ToolTip.Tip="{Binding UpdateTip}">
+              <Grid ColumnDefinitions="Auto,*">
+                <PathIcon Width="14" Height="14" Margin="0,0,8,0" Data="{StaticResource Icon.Download}" />
+                <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{Binding UpdateText}" TextTrimming="CharacterEllipsis" />
+              </Grid>
+            </Button>
+            <Border Background="{DynamicResource SurfaceAltBrush}" CornerRadius="8" Padding="10,5" HorizontalAlignment="Left">
+              <TextBlock x:Name="VersionLabel" Classes="caption" FontWeight="SemiBold" Text="{Binding VersionText}" />
+            </Border>
+          </StackPanel>
+        </StackPanel>
+        <!-- Collapse / expand: sits just above the update / GitHub / Sponsor group; the logo and name stay at the top -->
+        <Button DockPanel.Dock="Bottom" Classes="icon navtoggle" Margin="0,8,0,0" Command="{Binding ToggleNavCommand}"
+                ToolTip.Tip="{Binding NavToggleTip}" ToolTip.Placement="Right" AutomationProperties.Name="{Binding NavToggleTip}">
+          <PathIcon Width="17" Height="17" Data="{StaticResource Icon.Sidebar}" />
+        </Button>
+        <ListBox Classes="nav" ItemsSource="{Binding Items}" SelectedItem="{Binding SelectedItem}">
+          <ListBox.ItemTemplate>
+            <DataTemplate x:DataType="vm:NavItem">
+              <!-- Fills the whole row, so the tooltip (collapsed only) shows anywhere on it -->
+              <Border Background="Transparent" Padding="12,9" ToolTip.Tip="{Binding Tip}" ToolTip.Placement="Right"
+                      AutomationProperties.Name="{Binding Title}">
+                <StackPanel Classes="navitem" Orientation="Horizontal" Spacing="12">
+                  <PathIcon Classes="navicon" Width="17" Height="17" Data="{Binding Icon}" />
+                  <TextBlock Text="{Binding Title}" VerticalAlignment="Center" IsVisible="{Binding ShowTitle}" />
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </DockPanel>
+    </Border>
+
+    <!-- Page -->
+    <ScrollViewer Grid.Column="1" x:Name="PageScroller" VerticalScrollBarVisibility="{Binding PageScroll}">
+      <ContentControl Classes="page" Content="{Binding CurrentPage}" Margin="36,28,36,34" MaxWidth="1040" HorizontalAlignment="Stretch" />
+    </ScrollViewer>
+    <!-- Export… / Import… ask what to include on a card over the whole window (see LibraryPartsCard). -->
+    <views:LibraryPartsCard x:Name="PartsCard" Grid.ColumnSpan="2" />
+    <!-- The update progress dialog is a card too while this window is up (see UpdateProgressCard). -->
+    <views:UpdateProgressCard x:Name="UpdateCard" Grid.ColumnSpan="2" />
+  </Grid>
+</Window>

@@ -1,0 +1,19 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AnyConvert.Setup.App"
+             Name="AnyConvert Setup"
+             RequestedThemeVariant="Default">
+  <!-- Light or dark follows Windows (RequestedThemeVariant="Default"), like AnyConvert's "System" theme. -->
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://AnyConvert.Setup/Views/StateViews.axaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme />
+    <StyleInclude Source="avares://AnyConvert.Setup/Styles/Soft.axaml" />
+    <StyleInclude Source="avares://AnyConvert.Setup/Styles/Setup.axaml" />
+  </Application.Styles>
+</Application>

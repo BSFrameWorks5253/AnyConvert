@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Subtitle;
+
+/// <summary>Conversion logic script for Blu-ray subtitles (SUP) → LRC.</summary>
+public sealed class SupToLrcLogic : ConversionPairLogicBase
+{
+    public override string From => "sup";
+    public override string To => "lrc";
+    public override FormatCategory Category => FormatCategory.Subtitle;
+    public override string DisplayName => "Blu-ray subtitles (SUP) to LRC";
+}

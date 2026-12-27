@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Audio;
+
+/// <summary>Conversion logic script for M4A → CAF.</summary>
+public sealed class M4aToCafLogic : ConversionPairLogicBase
+{
+    public override string From => "m4a";
+    public override string To => "caf";
+    public override FormatCategory Category => FormatCategory.Audio;
+    public override string DisplayName => "M4A to CAF";
+}

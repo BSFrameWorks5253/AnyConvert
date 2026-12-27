@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Document;
+
+/// <summary>Conversion logic script for ODT → EML.</summary>
+public sealed class OdtToEmlLogic : ConversionPairLogicBase
+{
+    public override string From => "odt";
+    public override string To => "eml";
+    public override FormatCategory Category => FormatCategory.Document;
+    public override string DisplayName => "ODT to EML";
+}

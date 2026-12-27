@@ -1,0 +1,5 @@
+; Exports of the Explorer context-menu COM server (see AnyConvertExplorerMenu.c).
+LIBRARY AnyConvertExplorerMenu
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

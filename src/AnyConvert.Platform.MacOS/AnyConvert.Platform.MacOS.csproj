@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>AnyConvert.Platform.MacOS</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AnyConvert.Core\AnyConvert.Core.csproj" />
+    <InternalsVisibleTo Include="AnyConvert.Platform.Tests" />
+  </ItemGroup>
+</Project>

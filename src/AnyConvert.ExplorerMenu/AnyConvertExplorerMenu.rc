@@ -1,0 +1,40 @@
+// Version information of the Explorer context-menu DLL. build/build-explorer-menu.ps1 passes the app version as
+// ANYCONVERT_VERSION_MAJOR/MINOR/PATCH and ANYCONVERT_VERSION_TEXT.
+
+#include <winver.h>
+
+#ifndef ANYCONVERT_VERSION_MAJOR
+#define ANYCONVERT_VERSION_MAJOR 0
+#define ANYCONVERT_VERSION_MINOR 0
+#define ANYCONVERT_VERSION_PATCH 0
+#define ANYCONVERT_VERSION_TEXT "0.0.0"
+#endif
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION ANYCONVERT_VERSION_MAJOR, ANYCONVERT_VERSION_MINOR, ANYCONVERT_VERSION_PATCH, 0
+PRODUCTVERSION ANYCONVERT_VERSION_MAJOR, ANYCONVERT_VERSION_MINOR, ANYCONVERT_VERSION_PATCH, 0
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "AnyConvert contributors"
+            VALUE "FileDescription", "AnyConvert File Explorer context menu"
+            VALUE "FileVersion", ANYCONVERT_VERSION_TEXT
+            VALUE "InternalName", "AnyConvertExplorerMenu"
+            VALUE "LegalCopyright", "Copyright (c) AnyConvert contributors. MIT License."
+            VALUE "OriginalFilename", "AnyConvertExplorerMenu.dll"
+            VALUE "ProductName", "AnyConvert"
+            VALUE "ProductVersion", ANYCONVERT_VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

@@ -1,0 +1,12 @@
+using AnyConvert.Core.Formats;
+
+namespace AnyConvert.Engines.ConvertLogics.Archive;
+
+/// <summary>Conversion logic script for BZ2 → ISO.</summary>
+public sealed class Bz2ToIsoLogic : ConversionPairLogicBase
+{
+    public override string From => "bz2";
+    public override string To => "iso";
+    public override FormatCategory Category => FormatCategory.Archive;
+    public override string DisplayName => "BZ2 to ISO";
+}

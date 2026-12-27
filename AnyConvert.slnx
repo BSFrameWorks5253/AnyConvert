@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AnyConvert.Core/AnyConvert.Core.csproj" />
+    <Project Path="src/AnyConvert.Engines/AnyConvert.Engines.csproj" />
+    <Project Path="src/AnyConvert.Platform.Windows/AnyConvert.Platform.Windows.csproj" />
+    <Project Path="src/AnyConvert.Platform.Linux/AnyConvert.Platform.Linux.csproj" />
+    <Project Path="src/AnyConvert.Platform.MacOS/AnyConvert.Platform.MacOS.csproj" />
+    <Project Path="src/AnyConvert.App/AnyConvert.App.csproj" />
+    <Project Path="src/AnyConvert.Cli/AnyConvert.Cli.csproj" />
+    <Project Path="src/AnyConvert.Setup/AnyConvert.Setup.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AnyConvert.Core.Tests/AnyConvert.Core.Tests.csproj" />
+    <Project Path="tests/AnyConvert.Engines.Tests/AnyConvert.Engines.Tests.csproj" />
+    <Project Path="tests/AnyConvert.App.Tests/AnyConvert.App.Tests.csproj" />
+    <Project Path="tests/AnyConvert.Cli.Tests/AnyConvert.Cli.Tests.csproj" />
+    <Project Path="tests/AnyConvert.Platform.Tests/AnyConvert.Platform.Tests.csproj" />
+    <Project Path="tests/AnyConvert.Setup.Tests/AnyConvert.Setup.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path=".editorconfig" />
+  </Folder>
+</Solution>
