@@ -147,7 +147,11 @@
 
   <ScrollViewer x:Name="EditorScroller" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
     <Grid ColumnDefinitions="*,20,340" RowDefinitions="Auto,*" MinWidth="700" Width="{Binding #EditorScroller.Viewport.Width}" HorizontalAlignment="Left">
-      <TextBlock Grid.ColumnSpan="3" Classes="h1" Text="{DynamicResource theme.title}" Margin="0,0,0,18" />
+      <DockPanel Grid.ColumnSpan="3" Margin="0,0,0,18">
+        <Button DockPanel.Dock="Right" Command="{Binding ResetToDefaultCommand}" VerticalAlignment="Center"
+                Content="{DynamicResource theme.reset}" />
+        <TextBlock Classes="h1" Text="{DynamicResource theme.title}" VerticalAlignment="Center" />
+      </DockPanel>
 
       <StackPanel Grid.Row="1" Spacing="16">
         <!-- Theme Style: AnyConvert Soft vs Material You -->

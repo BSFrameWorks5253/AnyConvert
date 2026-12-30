@@ -15,8 +15,36 @@ namespace AnyConvert.Engines.Media;
 /// <summary>Plays clips and reads a video's sound for the clip window.</summary>
 public static partial class ClipPreview
 {
-    /// <summary>Frames per second of the preview.</summary>
-    public const int Fps = 25;
+    /// <summary>Default frames per second of the preview when the source frame rate is unknown.</summary>
+    public const int Fps = 30;
+
+    /// <summary>Picks a smooth preview frame rate matched to the source video (clamped to 24–60 fps).</summary>
+    private static int ResolvePreviewFps(VideoStreamInfo? video)
+    {
+        if (video?.FrameRate is { } rate && rate > 1 && !double.IsNaN(rate) && !double.IsInfinity(rate))
+            return Math.Clamp((int)Math.Round(rate), 24, 60);
+        return Fps;
+    }
+
+    /// <summary>
+    /// Waits until <paramref name="deadline"/> with sub-millisecond accuracy on Windows (coarse Task.Delay sleeps in
+    /// ~15.6 ms timer ticks, which makes video playback stutter).
+    /// </summary>
+    private static async Task WaitUntilAsync(Stopwatch clock, TimeSpan deadline, CancellationToken ct)
+    {
+        var remaining = deadline - clock.Elapsed;
+        if (remaining > TimeSpan.FromMilliseconds(16))
+            await Task.Delay(remaining - TimeSpan.FromMilliseconds(12), ct).ConfigureAwait(false);
+        while (!ct.IsCancellationRequested && clock.Elapsed < deadline)
+        {
+            var left = deadline - clock.Elapsed;
+            if (left > TimeSpan.FromMilliseconds(2))
+                Thread.Sleep(1);
+            else
+                Thread.SpinWait(64);
+        }
+        ct.ThrowIfCancellationRequested();
+    }
 
     /// <summary>Samples per second the loudness is read at: enough for a timeline, little to read.</summary>
     private const int PeakRate = 2000;
@@ -99,10 +127,11 @@ public static partial class ClipPreview
         var frameHeight = 0;
         Process? decoder = null, player = null;
         Task pump = Task.CompletedTask;
+        var previewFps = ResolvePreviewFps(video);
         try
         {
             if (video is not null)
-                pictures = Start(ffmpeg, MediaEncoding.ClipPreviewVideo(input, clip, video, height, Fps, out width, out frameHeight, seek, scratch),
+                pictures = Start(ffmpeg, MediaEncoding.ClipPreviewVideo(input, clip, video, height, previewFps, out width, out frameHeight, seek, scratch),
                     stdin: false);
             if ((info.Audio is not null || clip.Music is not null) && Player() is { } ffplay)
             {
@@ -125,7 +154,7 @@ public static partial class ClipPreview
                         break;
                     if (played > 0)
                         onFrame([], 0, 0, played);
-                    await Task.Delay(TimeSpan.FromSeconds(1.0 / Fps), stop.Token).ConfigureAwait(false);
+                    await Task.Delay(TimeSpan.FromSeconds(1.0 / previewFps), stop.Token).ConfigureAwait(false);
                 }
             }
             else
@@ -139,13 +168,13 @@ public static partial class ClipPreview
                     if (!await ReadFully(pictures.StandardOutput.BaseStream, frame, stop.Token).ConfigureAwait(false))
                         break;
                     clock ??= Stopwatch.StartNew();
-                    var due = delay + TimeSpan.FromSeconds((double)n / Fps);
+                    var due = delay + TimeSpan.FromSeconds((double)n / previewFps);
                     var wait = due - clock.Elapsed;
                     if (wait > TimeSpan.Zero)
-                        await Task.Delay(wait, stop.Token).ConfigureAwait(false);
-                    else if (wait < TimeSpan.FromSeconds(-0.2))
-                        continue; // behind: skip a picture rather than run late
-                    onFrame(frame, width, frameHeight, (double)n / Fps);
+                        await WaitUntilAsync(clock, due, stop.Token).ConfigureAwait(false);
+                    else if (wait < TimeSpan.FromSeconds(-0.06))
+                        continue; // behind: skip a frame immediately to stay tightly synced with audio
+                    onFrame(frame, width, frameHeight, (double)n / previewFps);
                 }
             }
             // The sound may still be playing its last moment.

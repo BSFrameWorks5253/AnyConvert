@@ -1621,8 +1621,15 @@ public sealed partial class ClipWindowViewModel : ObservableObject, IDisposable
                 : _playFrames[_playFrame] = new WriteableBitmap(new PixelSize(width, height), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Opaque);
             using var buffer = bitmap.Lock();
             var row = width * 4;
-            for (var y = 0; y < height; y++)
-                Marshal.Copy(pixels, y * row, buffer.Address + y * buffer.RowBytes, row);
+            if (buffer.RowBytes == row)
+            {
+                Marshal.Copy(pixels, 0, buffer.Address, row * height);
+            }
+            else
+            {
+                for (var y = 0; y < height; y++)
+                    Marshal.Copy(pixels, y * row, buffer.Address + y * buffer.RowBytes, row);
+            }
         }
         Dispatcher.UIThread.Post(() =>
         {
@@ -1631,7 +1638,7 @@ public sealed partial class ClipWindowViewModel : ObservableObject, IDisposable
             SetPreview(bitmap, own: false);
             IsBuffering = false;
             Playhead = sourceTime;
-        });
+        }, DispatcherPriority.Render);
     }
 
     // ───────────────────────── Saving ─────────────────────────

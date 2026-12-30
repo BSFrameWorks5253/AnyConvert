@@ -21,7 +21,7 @@ public sealed class ThemeService(IPlatformServices platform)
 
     /// <summary>Accent swatches offered in the Theme page.</summary>
     public static readonly IReadOnlyList<string> Swatches =
-        ["#7F77DD", "#1D9E75", "#D85A30", "#378ADD", "#D4537E", "#BA7517", "#639922", "#5F5E5A"];
+        ["#007AFF", "#4F46E5", "#06B6D4", "#10B981", "#F43F5E", "#F97316", "#8B5CF6", "#64748B"];
 
     /// <summary>Curated theme preset with coordinated light and dark accent colours.</summary>
     public sealed record ThemePreset(string Key, string LightHex, string DarkHex)
@@ -31,9 +31,15 @@ public sealed class ThemeService(IPlatformServices platform)
         public Color ActiveColor(bool isDark) => isDark ? DarkColor : LightColor;
     }
 
-    /// <summary>Curated pastel and monochrome presets offered in the Theme page.</summary>
+    /// <summary>Curated presets offered in the Theme page.</summary>
     public static readonly IReadOnlyList<ThemePreset> Presets =
     [
+        new("ocean", "#007AFF", "#0A84FF"),
+        new("indigo", "#4F46E5", "#818CF8"),
+        new("cyan", "#0891B2", "#22D3EE"),
+        new("emerald", "#059669", "#34D399"),
+        new("sunset", "#EA580C", "#FB923C"),
+        new("violet", "#7C3AED", "#A78BFA"),
         new("monochrome", "#1F1E1D", "#F1EFE8"),
         new("lavender", "#7F77DD", "#BCAEE5"),
         new("peach", "#E07A70", "#F29B91"),

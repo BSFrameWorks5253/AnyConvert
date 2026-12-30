@@ -261,6 +261,36 @@ public sealed partial class ThemePageViewModel : ObservableObject, IDisposable
             Style = match;
     }
 
+    [RelayCommand]
+    private void ResetToDefault()
+    {
+        _settingPresetOrMode = true;
+        try
+        {
+            var soft = Styles.FirstOrDefault(s => s.Value == ThemeStyle.Soft);
+            if (soft != null)
+                Style = soft;
+            var defaultAccent = Color.Parse(SoftPalette.DefaultAccent);
+            Accent = defaultAccent;
+            AccentHex = SoftPalette.DefaultAccent;
+            CornerRadius = SoftPalette.DefaultCornerRadius;
+            DonutOpacity = 100;
+            Save(t =>
+            {
+                t.Style = ThemeStyle.Soft;
+                t.PresetKey = "ocean";
+                t.Accent = SoftPalette.DefaultAccent;
+                t.CornerRadius = SoftPalette.DefaultCornerRadius;
+            });
+            _store.Settings.Donut.Opacity = 1.0;
+            DonutLookSave.Schedule(_store);
+        }
+        finally
+        {
+            _settingPresetOrMode = false;
+        }
+    }
+
     partial void OnAccentChanged(Color value)
     {
         var hex = $"#{value.R:X2}{value.G:X2}{value.B:X2}";
